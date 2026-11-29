@@ -1,17 +1,17 @@
 # Growth scoreboard (auto-generated)
-Taken: 2026-11-28T15:35 UTC
+Taken: 2026-11-29T15:37 UTC
 
-**Subscribers:** 1  |  **Total views:** 1201  |  **Videos:** 4
+**Subscribers:** 1  |  **Total views:** 1480  |  **Videos:** 4
 
 ## Long-form
 | Title | Views/day | Views | Watch min | Avg view % | Subs + | Subs/1k |
 |---|---|---|---|---|---|---|
-| Costco Barely Profits From Its Products. So How Does It Make | 6.5 | 20 | 15 | 23.09 | 0 | 0.0 |
+| Costco Barely Profits From Its Products. So How Does It Make | 4.9 | 20 | 24 | 16.75 | 0 | 0.0 |
 
 ## Shorts
 | Title | Views/day | Views | Watch min | Avg view % | Subs + | Subs/1k |
 |---|---|---|---|---|---|---|
-| Why Costco's $1.50 hot dog never gets more expensive #Shorts | 635.2 | 1286 | – | – | – | – |
-| 84 million people pay Costco before buying anything #Shorts | 38.1 | 39 | – | – | – | – |
-| Costco barely profits from the stuff it sells #Shorts | 36.4 | 110 | 13 | 52.129999999999995 | 0 | 0.0 |
+| Why Costco's $1.50 hot dog never gets more expensive #Shorts | 425.6 | 1288 | 91 | 51.84000000000001 | 0 | 0.0 |
+| 84 million people pay Costco before buying anything #Shorts | 32.1 | 65 | – | – | – | – |
+| Costco barely profits from the stuff it sells #Shorts | 27.3 | 110 | 25 | 72.08 | 0 | 0.0 |
 

@@ -1,7 +1,7 @@
 {
-  "taken": "2026-11-28T15:35:30.543255+00:00",
+  "taken": "2026-11-29T15:37:55.171452+00:00",
   "channel": {
-    "viewCount": "1201",
+    "viewCount": "1480",
     "subscriberCount": "1",
     "hiddenSubscriberCount": false,
     "videoCount": "4"
@@ -14,13 +14,13 @@
       "published": "2026-11-27T15:00:13Z",
       "privacy": "public",
       "duration": "PT32S",
-      "viewCount": 39,
+      "viewCount": 65,
       "likeCount": 1,
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
       "is_short": true,
-      "views_per_day": 38.1
+      "views_per_day": 32.1
     },
     {
       "id": "a_d5UtHcAhY",
@@ -28,13 +28,22 @@
       "published": "2026-11-26T15:00:18Z",
       "privacy": "public",
       "duration": "PT33S",
-      "viewCount": 1286,
+      "viewCount": 1288,
       "likeCount": 6,
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
+      "views": 1049,
+      "estimatedMinutesWatched": 91,
+      "averageViewDuration": 17,
+      "averageViewPercentage": 51.84000000000001,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 5,
+      "shares": 0,
       "is_short": true,
-      "views_per_day": 635.2
+      "views_per_day": 425.6,
+      "subs_per_1k_views": 0.0
     },
     {
       "id": "1rxAWSK_xIU",
@@ -47,16 +56,16 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
-      "views": 72,
-      "estimatedMinutesWatched": 13,
-      "averageViewDuration": 19,
-      "averageViewPercentage": 52.129999999999995,
+      "views": 103,
+      "estimatedMinutesWatched": 25,
+      "averageViewDuration": 27,
+      "averageViewPercentage": 72.08,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 1,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 36.4,
+      "views_per_day": 27.3,
       "subs_per_1k_views": 0.0
     },
     {
@@ -70,16 +79,16 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 1,
-      "views": 8,
-      "estimatedMinutesWatched": 15,
-      "averageViewDuration": 116,
-      "averageViewPercentage": 23.09,
+      "views": 18,
+      "estimatedMinutesWatched": 24,
+      "averageViewDuration": 84,
+      "averageViewPercentage": 16.75,
       "subscribersGained": 0,
       "subscribersLost": 0,
-      "likes": 1,
+      "likes": 2,
       "shares": 0,
       "is_short": false,
-      "views_per_day": 6.5,
+      "views_per_day": 4.9,
       "subs_per_1k_views": 0.0
     }
   ]
