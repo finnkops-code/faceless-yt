@@ -1,0 +1,589 @@
+{
+  "slug": "003-how-mcdonalds-makes-money",
+  "title": "McDonald's Makes More From Rent Than From Burgers",
+  "title_options": [
+    "McDonald's Makes More From Rent Than From Burgers",
+    "95% of McDonald's Aren't Run by McDonald's. Here's Why",
+    "Why McDonald's Is Really a $10.4 Billion Landlord"
+  ],
+  "growth_notes": "Stats (30-11-2026, 5 days in): the Short 'Why Costco's $1.50 hot dog never gets more expensive' is the clear winner at 308 views/day (1,288 views, 52.7% viewed) - about 15x the other two Costco Shorts (~21 views/day). 'Costco barely profits from the stuff it sells' has the best retention (71.7%). The Costco long-form is weak: 4 views/day and only 15.9% average view (80 s of 8:25), so viewers leave in the first 1.5 minutes. Subs per 1k = 0 everywhere (1 subscriber total). Amazon (002) has been rendered but is not yet in the stats, so title framing is not testable yet. What to copy: one concrete, everyday object + a counter-intuitive price/profit fact (hot dog). What to avoid: a slow company-level opening. ONE thing tested: the cold open. Instead of opening on a company-wide number (Costco: '$9 billion'), this video opens on a single everyday purchase (you buy a burger -> the money mostly doesn't go to McDonald's) and lands the paradox (rent > own-restaurant food sales) within 25 seconds, with the first chart before 1:30. Compare average view % and the 30-second retention against Costco. Title keeps the short statement-paradox style of the best-retaining Short. Topic: famous brand with a fresh news hook (Q3 2026: US comparable sales -0.2%, falling guest counts, 'intervention on value').",
+  "pinned_comment": "Would you rather own a McDonald's restaurant, or the land underneath it? Tell me why.",
+  "description": "McDonald's collected $10.4 billion in rent from franchisees in 2025, more than the $9.7 billion of food sold in the 2,039 restaurants it runs itself. About 95% of its 45,356 restaurants are franchised, and the franchise side kept 84 cents of every dollar as margin. We break down McDonald's 2025 annual report and Q3 2026 results: rent vs royalties, the 20-year franchise deal, why menu prices keep rising, and whether the landlord model can last as US traffic slips.",
+  "tags": [
+    "mcdonalds",
+    "how mcdonalds makes money",
+    "mcdonalds business model",
+    "mcdonalds real estate",
+    "franchise business model",
+    "mcdonalds franchise",
+    "fast food prices",
+    "business explained",
+    "mcdonalds earnings",
+    "how companies make money",
+    "business case study",
+    "big mac",
+    "price tag physics"
+  ],
+  "category_id": "27",
+  "thumbnail": {
+    "text": "IT'S A LANDLORD",
+    "highlight": "LANDLORD",
+    "photo_query": "McDonald's restaurant exterior",
+    "variants": [
+      {
+        "style": "number",
+        "number": "$10.4 BILLION",
+        "label": "in rent from franchisees, 2025"
+      },
+      {
+        "style": "band",
+        "text": "Only 2,039 of 45,356 are theirs",
+        "highlight": "2,039"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "chapter": "The burger",
+      "narration": "You order a burger and fries at McDonald's. You tap your card, you grab your tray, and you assume that money goes to McDonald's. Mostly, it doesn't. And here's the strange part. Last year, McDonald's the company collected more money in rent than it made from every burger, fry and coffee sold in the restaurants it runs itself. Ten point four billion dollars, just in rent. So who is actually selling you that burger? And why does the most famous restaurant brand on Earth behave like a landlord?",
+      "visuals": [
+        "burger fries tray",
+        "fast food counter order",
+        "card payment terminal"
+      ],
+      "images": [
+        "commons:McDonald's Big Mac",
+        "commons:McDonald's restaurant interior"
+      ],
+      "callouts": [
+        {
+          "at": "Ten point four billion",
+          "text": "$10.4 billion",
+          "label": "rent collected, 2025"
+        }
+      ]
+    },
+    {
+      "title_card": "McDonald's sells burgers. It earns rent.",
+      "kicker": "The paradox",
+      "narration": "To understand why, you have to stop looking at the menu and start looking at the ground the restaurant stands on. Because the business hiding under those golden arches is one of the most profitable machines in modern retail, and it has surprisingly little to do with how good the fries are. It starts with a simple question: who actually owns the restaurant you just walked into? The answer is probably not who you think.",
+      "visuals": [
+        "restaurant building exterior",
+        "drive through window",
+        "suburban street restaurant"
+      ],
+      "images": [
+        "commons:McDonald's restaurant"
+      ]
+    },
+    {
+      "chapter": "Who runs your McDonald's",
+      "narration": "At the end of twenty twenty-five there were forty-five thousand, three hundred and fifty-six McDonald's restaurants around the world. Guess how many McDonald's actually runs itself. Two thousand and thirty-nine. That's it. Roughly ninety-five percent of all McDonald's restaurants are run by independent owners, the franchisees. They hire the crew, buy the beef, pay for the fryers and the electricity. When you pay for your meal, the money lands in their till first. So how does McDonald's get its cut?",
+      "visuals": [
+        "restaurant kitchen fryer",
+        "fast food crew kitchen",
+        "cash register restaurant"
+      ],
+      "images": [
+        "commons:McDonald's kitchen",
+        "commons:McDonald's drive-through"
+      ],
+      "callouts": [
+        {
+          "at": "forty-five thousand, three hundred",
+          "text": "45,356",
+          "label": "McDonald's restaurants, end 2025"
+        },
+        {
+          "at": "Two thousand and thirty-nine",
+          "text": "2,039",
+          "label": "run by McDonald's itself"
+        },
+        {
+          "at": "Roughly ninety-five percent",
+          "text": "95%",
+          "label": "run by franchisees"
+        }
+      ]
+    },
+    {
+      "narration": "Start with the big picture. McDonald's total revenue last year was twenty-six point nine billion dollars. Notice that's not the value of all the food sold under its name. It's only what reaches the company. Just under ten billion came from the restaurants McDonald's runs itself. A much bigger slice, sixteen and a half billion, came from franchisees paying McDonald's. And when you open up that franchise slice, it splits into three very different pieces.",
+      "visuals": [
+        "restaurant dining room",
+        "burger meal table",
+        "fast food queue"
+      ],
+      "images": [
+        "commons:McDonald's restaurant interior"
+      ],
+      "callouts": [
+        {
+          "at": "twenty-six point nine billion",
+          "text": "$26.9 billion",
+          "label": "total revenue, 2025"
+        }
+      ],
+      "chart": {
+        "type": "hbar",
+        "title": "Where McDonald's revenue came from, 2025",
+        "labels": [
+          "Franchisee payments",
+          "Own restaurants' sales",
+          "Other"
+        ],
+        "values": [
+          16.5,
+          9.7,
+          0.6
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Franchisee payments",
+        "source": "McDonald's 10-K, 2025"
+      }
+    },
+    {
+      "chapter": "The landlord",
+      "narration": "First, initial fees, which barely matter: eighty-eight million dollars. Then royalties, a cut of every sale, worth six billion dollars. And then there's rent. Ten point four billion. The biggest line in McDonald's franchise income isn't for the brand, the recipes or the advertising. It's for the building. Put it next to the food McDonald's sells in its own restaurants, nine point seven billion dollars, and the picture flips. The landlord business is bigger than the burger business.",
+      "visuals": [
+        "restaurant building exterior",
+        "commercial property street",
+        "parking lot restaurant"
+      ],
+      "images": [
+        "commons:McDonald's restaurant at night"
+      ],
+      "callouts": [
+        {
+          "at": "eighty-eight million dollars",
+          "text": "$88 million",
+          "label": "initial franchise fees"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Rent vs. burgers, 2025",
+        "subtitle": "Franchise rent and royalties vs. sales of McDonald's own restaurants",
+        "labels": [
+          "Royalties",
+          "Own restaurants' sales",
+          "Rent"
+        ],
+        "values": [
+          6.0,
+          9.7,
+          10.4
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Rent",
+        "source": "McDonald's 10-K, 2025"
+      }
+    },
+    {
+      "narration": "This wasn't an accident. In its early years, McDonald's learned that selling franchise rights alone made very little money. So it changed the deal. McDonald's would control the land and the building, and the franchisee would rent it back. Today McDonald's owns about fifty-six percent of the land and around eighty percent of the buildings under its restaurants, in the markets it runs directly. A franchisee isn't just buying the right to sell Big Macs. They're signing up to be McDonald's tenant. But owning property isn't the clever part. The clever part is how the rent is calculated.",
+      "visuals": [
+        "construction site building",
+        "land plot aerial",
+        "keys handover contract"
+      ],
+      "images": [
+        "commons:McDonald's restaurant construction"
+      ],
+      "callouts": [
+        {
+          "at": "fifty-six percent of the",
+          "text": "56%",
+          "label": "of the land, owned"
+        },
+        {
+          "at": "eighty percent of the",
+          "text": "80%",
+          "label": "of the buildings, owned"
+        }
+      ]
+    },
+    {
+      "chapter": "Rent that grows",
+      "narration": "A normal landlord charges a fixed amount. McDonald's charges a percentage of the restaurant's sales, with a minimum it collects no matter what. If a restaurant has a great year, the rent goes up with it. If it has a terrible year, McDonald's still gets its minimum. And these aren't short leases. A franchise typically runs for twenty years. Add up only the minimum rent that existing franchisees have already signed for, and you get thirty-one point five billion dollars of future rent, promised on paper before a single extra burger is sold.",
+      "visuals": [
+        "contract signing pen",
+        "calendar pages",
+        "office desk documents"
+      ],
+      "images": [
+        "commons:McDonald's restaurant"
+      ],
+      "callouts": [
+        {
+          "at": "for twenty years",
+          "text": "20 years",
+          "label": "typical franchise term"
+        },
+        {
+          "at": "thirty-one point five billion",
+          "text": "$31.5 billion",
+          "label": "minimum future rent already signed"
+        }
+      ]
+    },
+    {
+      "narration": "So why would anyone sign that deal? Because what the franchisee gets is a machine that's hard to build alone. A brand that people recognise in more than a hundred countries. A menu that's already tested. Suppliers, training, and national advertising that franchisees pay into as a share of their sales. For a lot of owners, that's worth paying rent forever. But revenue is one thing. Profit is where this gets almost unfair, and there's one number in the annual report that shows it perfectly.",
+      "visuals": [
+        "restaurant manager counter",
+        "delivery truck unloading",
+        "billboard roadside"
+      ],
+      "images": [
+        "commons:McDonald's Times Square"
+      ],
+      "callouts": [
+        {
+          "at": "more than a hundred countries",
+          "text": "100+",
+          "label": "countries with McDonald's"
+        }
+      ]
+    },
+    {
+      "chapter": "The margin gap",
+      "narration": "Take the restaurants McDonald's runs itself. After paying for food, packaging, staff and occupancy, the company kept a margin of one point four billion dollars. About fifteen cents on every dollar of sales. Now the franchise side. After its own costs on those buildings, McDonald's kept thirteen point nine billion dollars. That's eighty-four cents of every dollar franchisees paid it. Same brand, same burgers, completely different economics. In fact, franchised restaurants deliver about ninety percent of McDonald's restaurant profit.",
+      "visuals": [
+        "restaurant kitchen grill",
+        "food packaging counter",
+        "office building exterior"
+      ],
+      "images": [
+        "commons:McDonald's French fries"
+      ],
+      "callouts": [
+        {
+          "at": "About fifteen cents",
+          "text": "14.7%",
+          "label": "margin, own restaurants"
+        },
+        {
+          "at": "eighty-four cents",
+          "text": "84.2%",
+          "label": "margin, franchise income"
+        },
+        {
+          "at": "about ninety percent",
+          "text": "~90%",
+          "label": "of restaurant margin from franchises"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Restaurant margins, 2025",
+        "labels": [
+          "Own restaurants",
+          "Franchised"
+        ],
+        "values": [
+          1.4,
+          13.9
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Franchised",
+        "source": "McDonald's 10-K, 2025"
+      }
+    },
+    {
+      "narration": "That gap is the whole business. Running a restaurant gives McDonald's a restaurant margin, like any burger chain. Being the landlord and the brand gives it a margin almost ten times bigger. If you like seeing the hidden machinery behind the things you buy every day, that's what Price Tag Physics does every week, so subscribe and you won't miss the next one. Because this model has a catch. And this year, that catch is starting to show on the menu board.",
+      "visuals": [
+        "menu board restaurant",
+        "restaurant counter evening",
+        "burger close up"
+      ],
+      "images": [
+        "commons:McDonald's menu board"
+      ],
+      "callouts": [
+        {
+          "at": "almost ten times bigger",
+          "text": "10x",
+          "label": "franchise vs own-restaurant margin"
+        }
+      ]
+    },
+    {
+      "chapter": "The price on the board",
+      "narration": "Here's what that means for what you pay. Rent and royalties are a percentage of sales. So McDonald's earns more when the total bill gets bigger, whether that's from more customers or from higher prices. The franchisee, who sets the menu prices, also pays for the beef, the wages and the cooking oil. When those costs rise, prices go up, and McDonald's percentage rises right along with them. The company's income is tied to sales. The franchisee's income is tied to whatever is left after the costs.",
+      "visuals": [
+        "menu board prices",
+        "beef patties grill",
+        "receipt printing register"
+      ],
+      "images": [
+        "commons:McDonald's self-service kiosk"
+      ]
+    },
+    {
+      "narration": "And that tension showed up this year. In the third quarter of twenty twenty-six, comparable sales in the US slipped by zero point two percent. Fewer guests came through the door, and the drop was only offset because each customer spent more. Yet McDonald's own net income for the quarter rose nine percent, to two point five billion dollars. Fewer visits, bigger bills, higher profit. Great news for the landlord. Much less comfortable for the person paying for lunch.",
+      "visuals": [
+        "empty restaurant tables",
+        "fast food counter customer",
+        "wallet payment card"
+      ],
+      "images": [
+        "commons:McDonald's restaurant interior"
+      ],
+      "callouts": [
+        {
+          "at": "zero point two percent",
+          "text": "-0.2%",
+          "label": "US comparable sales, Q3 2026"
+        },
+        {
+          "at": "rose nine percent",
+          "text": "+9%",
+          "label": "net income, Q3 2026"
+        },
+        {
+          "at": "two point five billion",
+          "text": "$2.5 billion",
+          "label": "net income, Q3 2026"
+        }
+      ]
+    },
+    {
+      "chapter": "Can it last?",
+      "narration": "So can it last? There are real risks. If customers decide McDonald's isn't cheap anymore, restaurant sales fall, and so does the rent tied to them. A franchisee squeezed by wages and food costs has less money to remodel, and McDonald's depends on them to keep the brand looking fresh. That's why the company is pushing value again. Its chief executive said US results improved as the quarter went on, after what he called its intervention on value. Translation: protect the number of customers, because the customers protect the rent.",
+      "visuals": [
+        "burger meal deal",
+        "restaurant renovation construction",
+        "family eating fast food"
+      ],
+      "images": [
+        "commons:McDonald's Happy Meal"
+      ]
+    },
+    {
+      "narration": "But the floor under this business is unusually solid. In twenty twenty-five McDonald's earned twelve point four billion dollars in operating income, and paid out more than five billion dollars in dividends to its shareholders. The minimum rents keep arriving every month. The land keeps its value. And with more than forty-five thousand restaurants, a bad quarter in one country barely moves the total. It's a restaurant company on the outside, and a property portfolio with a famous menu on the inside.",
+      "visuals": [
+        "city skyline street",
+        "restaurant building night",
+        "highway roadside restaurant"
+      ],
+      "images": [
+        "commons:McDonald's headquarters Chicago"
+      ],
+      "callouts": [
+        {
+          "at": "twelve point four billion",
+          "text": "$12.4 billion",
+          "label": "operating income, 2025"
+        },
+        {
+          "at": "more than five billion",
+          "text": "$5.1 billion",
+          "label": "dividends paid, 2025"
+        },
+        {
+          "at": "more than forty-five thousand",
+          "text": "45,356",
+          "label": "restaurants worldwide"
+        }
+      ]
+    },
+    {
+      "title_card": "The burger is the ad. The building is the business.",
+      "kicker": "The real model",
+      "narration": "So the next time you look up at that menu board, remember what you're really looking at. The burger is the reason you walk in. It's the advertisement. The franchisee is the one taking the risk on food, staff and opening hours. And McDonald's sits underneath both of them, collecting a share of every sale and rent on the ground. That's why the company is happy to run fewer restaurants itself. It doesn't need to cook your lunch to get paid for it.",
+      "visuals": [
+        "burger close up",
+        "restaurant building exterior",
+        "drive through cars night"
+      ],
+      "images": [
+        "commons:McDonald's restaurant"
+      ]
+    },
+    {
+      "narration": "Over a hundred and thirty-nine billion dollars of food was sold under the McDonald's name last year. McDonald's cooked only a small slice of it, and still got paid on almost all of it. That is the hidden force behind the price on that board. Every time it goes up, the landlord's share goes up too, automatically, without McDonald's flipping a single extra burger. The franchisee carries the costs. The customer carries the price. And the company in the middle carries the lease.",
+      "visuals": [
+        "fast food counter busy",
+        "drive through window",
+        "burger fries tray"
+      ],
+      "images": [
+        "commons:McDonald's drive-through"
+      ],
+      "callouts": [
+        {
+          "at": "a hundred and thirty-nine billion",
+          "text": "$139 billion+",
+          "label": "systemwide sales, 2025"
+        }
+      ]
+    },
+    {
+      "narration": "So here's my question for you. If you could own one piece of McDonald's, would you rather own a restaurant, or the land underneath it? Tell me in the comments, and tell me which company you want broken down next. Next time, we're following another everyday price tag to the place where the real money is hiding. See you there.",
+      "visuals": [
+        "restaurant building sunset",
+        "city street night",
+        "burger fries tray"
+      ],
+      "images": [
+        "commons:McDonald's restaurant at night"
+      ]
+    }
+  ],
+  "fallback_images": [
+    "commons:McDonald's restaurant",
+    "commons:McDonald's restaurant interior",
+    "commons:McDonald's drive-through",
+    "commons:McDonald's Big Mac",
+    "commons:McDonald's French fries",
+    "commons:McDonald's headquarters Chicago",
+    "commons:McDonald's self-service kiosk",
+    "commons:McDonald's Times Square",
+    "commons:McDonald's restaurant at night",
+    "commons:McDonald's kitchen"
+  ],
+  "sources": [
+    "McDonald's Corporation Form 10-K for fiscal year 2025 (filed Feb 2026): franchise arrangements note (rents, royalties, initial fees, future minimum rent), restaurant margins, restaurant counts, land and building ownership",
+    "McDonald's Reports Fourth Quarter and Full Year 2025 Results, Feb 11, 2026 (Exhibit 99.1): revenues, operating income, net income, systemwide sales, dividends paid",
+    "McDonald's Reports Third Quarter 2026 Results, Nov 4, 2026 (SEC Form 8-K Exhibit 99.1): US comparable sales, net income, CEO comment on value",
+    "Associated Press, 'McDonald's US sales fall as more customers struggle with the high cost of living', Nov 4, 2026"
+  ],
+  "shorts": [
+    {
+      "title": "McDonald's makes more from rent than from burgers",
+      "headline": "Rent beats burgers at McDonald's",
+      "narration": "McDonald's makes more money as a landlord than as a restaurant. In twenty twenty-five, the restaurants McDonald's runs itself sold nine point seven billion dollars of food. But the rent it collected from franchisees was ten point four billion. That's because about ninety-five percent of McDonald's restaurants are run by independent owners, and many of them rent the building from McDonald's itself. The rent is a percentage of sales, with a guaranteed minimum. So the most famous burger chain on Earth makes more from rent than from burgers.",
+      "visuals": [
+        "burger fries tray",
+        "restaurant building exterior",
+        "drive through window"
+      ],
+      "images": [
+        "commons:McDonald's restaurant",
+        "commons:McDonald's Big Mac"
+      ],
+      "callouts": [
+        {
+          "at": "about ninety-five percent",
+          "text": "95%",
+          "label": "run by franchisees"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "McDonald's, 2025",
+        "at": "nine point seven billion",
+        "labels": [
+          "Own restaurants' sales",
+          "Rent from franchisees"
+        ],
+        "values": [
+          9.7,
+          10.4
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Rent from franchisees",
+        "source": "McDonald's 10-K, 2025"
+      }
+    },
+    {
+      "title": "Only 2,039 McDonald's restaurants are run by McDonald's",
+      "headline": "Who really runs your McDonald's?",
+      "narration": "There are forty-five thousand, three hundred and fifty-six McDonald's restaurants in the world. McDonald's itself runs just two thousand and thirty-nine of them. The rest, more than forty-three thousand restaurants, are run by franchisees, independent owners who pay for the staff, the beef and the fryers. So what does McDonald's do? It collects. A royalty on every sale, worth six billion dollars last year. And rent on the building, worth ten point four billion. The person serving your fries probably doesn't work for McDonald's. But part of what you pay still ends up there.",
+      "visuals": [
+        "fast food crew kitchen",
+        "restaurant kitchen fryer",
+        "fast food counter order"
+      ],
+      "images": [
+        "commons:McDonald's restaurant interior",
+        "commons:McDonald's French fries"
+      ],
+      "callouts": [
+        {
+          "at": "forty-five thousand, three hundred",
+          "text": "45,356",
+          "label": "McDonald's restaurants"
+        },
+        {
+          "at": "just two thousand and",
+          "text": "2,039",
+          "label": "run by McDonald's"
+        },
+        {
+          "at": "more than forty-three thousand",
+          "text": "43,317",
+          "label": "run by franchisees"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Paid by franchisees, 2025",
+        "at": "worth six billion",
+        "labels": [
+          "Royalties",
+          "Rent"
+        ],
+        "values": [
+          6.0,
+          10.4
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Rent",
+        "source": "McDonald's 10-K, 2025"
+      }
+    },
+    {
+      "title": "McDonald's keeps 84 cents of every franchise dollar",
+      "headline": "15 cents vs 84 cents",
+      "narration": "When McDonald's runs a restaurant itself, it keeps about fifteen cents of every dollar after costs. When a franchisee runs it, McDonald's keeps about eighty-four cents of every dollar that franchisee pays it. Why? Because the franchisee pays for the food, the staff and the electricity. McDonald's mostly collects rent and royalties. In twenty twenty-five the franchise side left thirteen point nine billion dollars of margin, against one point four billion from its own restaurants. That's why McDonald's would rather be your landlord than your cook.",
+      "visuals": [
+        "restaurant kitchen grill",
+        "burger fries tray",
+        "restaurant building exterior"
+      ],
+      "images": [
+        "commons:McDonald's restaurant",
+        "commons:McDonald's kitchen"
+      ],
+      "callouts": [
+        {
+          "at": "about fifteen cents",
+          "text": "14.7%",
+          "label": "margin, own restaurants"
+        },
+        {
+          "at": "about eighty-four cents",
+          "text": "84.2%",
+          "label": "margin, franchise income"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Restaurant margins, 2025",
+        "at": "thirteen point nine billion",
+        "labels": [
+          "Own restaurants",
+          "Franchised"
+        ],
+        "values": [
+          1.4,
+          13.9
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Franchised",
+        "source": "McDonald's 10-K, 2025"
+      }
+    }
+  ]
+}
