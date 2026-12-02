@@ -1,7 +1,7 @@
 {
-  "taken": "2026-12-02T02:38:42.833621+00:00",
+  "taken": "2026-12-02T10:49:37.754361+00:00",
   "channel": {
-    "viewCount": "1488",
+    "viewCount": "1505",
     "subscriberCount": "1",
     "hiddenSubscriberCount": false,
     "videoCount": "6"
@@ -62,7 +62,7 @@
       "favoriteCount": 0,
       "commentCount": 1,
       "is_short": false,
-      "views_per_day": 4.8
+      "views_per_day": 3.8
     },
     {
       "id": "P5GffN7bLus",
@@ -75,7 +75,7 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
-      "views": 67,
+      "views": 66,
       "estimatedMinutesWatched": 12,
       "averageViewDuration": 22,
       "averageViewPercentage": 68.96,
@@ -84,7 +84,7 @@
       "likes": 1,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 14.7,
+      "views_per_day": 13.7,
       "subs_per_1k_views": 0.0
     },
     {
@@ -107,7 +107,7 @@
       "likes": 6,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 235.0,
+      "views_per_day": 221.3,
       "subs_per_1k_views": 0.0
     },
     {
@@ -130,7 +130,7 @@
       "likes": 1,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 17.3,
+      "views_per_day": 16.4,
       "subs_per_1k_views": 0.0
     },
     {
@@ -153,7 +153,7 @@
       "likes": 2,
       "shares": 0,
       "is_short": false,
-      "views_per_day": 3.4,
+      "views_per_day": 3.2,
       "subs_per_1k_views": 0.0
     }
   ]
