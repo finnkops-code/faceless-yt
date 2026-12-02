@@ -1,0 +1,564 @@
+{
+  "slug": "004-how-starbucks-makes-money",
+  "title": "Starbucks Is Holding $1.75 Billion of Your Money",
+  "title_options": [
+    "Starbucks Is Holding $1.75 Billion of Your Money",
+    "Starbucks Makes $222 Million From Cards You Forgot",
+    "Is Starbucks Secretly a Bank? The Numbers Say Almost"
+  ],
+  "growth_notes": "Stats (02-12-2026): 1 subscriber, 1,488 total views. Shorts carry the channel: 'Why Costco's $1.50 hot dog never gets more expensive' = 235 views/day (1,289 views, 52.7% viewed), ~15x the next Short; 'Costco barely profits from the stuff it sells' has the best retention (71.7%), '84 million people pay Costco before buying anything' 69%. Long-form is weak: Costco 3.4 views/day and 15.1% average view (76 s of 8:25); Amazon 4.8 views/day after 2 days, no retention data yet. McDonald's (003, everyday-purchase cold open) is rendered but not yet in the stats, so that test is still open. Subs per 1k = 0 everywhere. What to copy: a concrete everyday object the viewer personally touches + a counter-intuitive money fact (hot dog; 'pay before buying anything' also retained well). Keep the McDonald's-style cold open (a single everyday action: topping up the app) with the paradox inside 20 s and the first chart before 1:30, so the cold-open test isn't confounded. ONE thing tested: second-person title framing that puts the viewer's own money in the title ('...Holding $1.75 Billion of Your Money') vs the statement-paradox titles of Costco/McDonald's and the 'hidden business' title of Amazon. Compare CTR/views per day against 003. Topic: famous consumer brand with a fresh hook (FY2026 results 29-10-2026: comps +6.2%, ~250 closures, China JV) and a prepaid-money mechanism that echoes the well-retaining Costco 'pay before you buy' Short. Shorts: ordered so the 'customers' money' Short (closest to the winning pattern) publishes first.",
+  "pinned_comment": "Be honest: how much is sitting on your Starbucks card or app right now? And which company should I break down next?",
+  "description": "Starbucks was holding $1.75 billion of customers' money on gift cards and in Rewards Stars at the end of fiscal 2025, booked $222 million of 'breakage' from balances nobody spends, and is still counting a roughly $7 billion up-front payment from Nestlé over 40 years. We break down how Starbucks really makes money using its fiscal 2025 annual report and fiscal 2026 results: the prepaid wallet, the Stars loyalty program, the Nestlé deal, the Back to Starbucks turnaround and whether price rises can last.",
+  "tags": [
+    "starbucks",
+    "how starbucks makes money",
+    "starbucks business model",
+    "starbucks gift card",
+    "starbucks rewards",
+    "breakage",
+    "starbucks earnings 2026",
+    "back to starbucks",
+    "starbucks nestle deal",
+    "business explained",
+    "how companies make money",
+    "coffee prices",
+    "price tag physics"
+  ],
+  "category_id": "27",
+  "thumbnail": {
+    "text": "YOU PAY BEFORE YOU SIP",
+    "highlight": "BEFORE",
+    "photo_query": "Starbucks coffee shop",
+    "variants": [
+      {
+        "style": "number",
+        "number": "$222.4 MILLION",
+        "label": "from cards nobody spends, 2025"
+      },
+      {
+        "style": "band",
+        "text": "Nestlé prepaid Starbucks ~$7 billion",
+        "highlight": "$7 BILLION"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "chapter": "The top-up",
+      "narration": "You open the Starbucks app, tap reload, and put money on your card before you've even ordered. It feels like nothing. Just a faster way to pay for a latte. But multiply that tap by millions of people, and something strange happens. At the end of fiscal twenty twenty-five, Starbucks was holding one point seven five billion dollars of its customers' money, on cards and in reward Stars, for coffee nobody had drunk yet. No interest paid. No questions asked. So is the world's biggest coffee chain secretly running a bank? And how much of that money does it simply get to keep?",
+      "visuals": [
+        "phone app payment",
+        "coffee shop counter",
+        "latte cup barista"
+      ],
+      "images": [
+        "commons:Starbucks store interior",
+        "commons:Starbucks gift card"
+      ],
+      "callouts": [
+        {
+          "at": "one point seven five",
+          "text": "$1.75 billion",
+          "label": "held on cards and in Stars, FY2025"
+        }
+      ]
+    },
+    {
+      "title_card": "You pay first. Coffee comes later.",
+      "kicker": "The paradox",
+      "narration": "That's not a conspiracy theory. It's written in Starbucks' own annual report, line by line. And once you see it, you can't unsee it. Because the cup in your hand is only the most visible part of how this company makes money. Behind it sits a prepaid wallet, a loyalty game that runs on expiring points, and a giant cheque from the biggest food company on Earth. To understand any of it, though, we first need to answer a simpler question. What does Starbucks actually sell?",
+      "visuals": [
+        "coffee cup hand",
+        "coffee shop window",
+        "paper documents desk"
+      ],
+      "images": [
+        "commons:Starbucks cup"
+      ]
+    },
+    {
+      "chapter": "What Starbucks sells",
+      "narration": "In fiscal twenty twenty-six, which ended in September, Starbucks brought in thirty-seven point nine billion dollars of revenue. Almost all of it comes from coffeehouses. Thirty point nine billion came from the stores Starbucks runs itself. Another four point six billion came from licensed stores, the ones in airports, supermarkets and hotels, where a partner runs the shop and pays Starbucks for the brand and the product. The rest, about two point four billion, is everything else, including coffee sold in grocery aisles. So far, a coffee company that sells coffee. But look closer at that first number.",
+      "visuals": [
+        "coffee shop interior",
+        "airport coffee kiosk",
+        "supermarket coffee aisle"
+      ],
+      "images": [
+        "commons:Starbucks airport"
+      ],
+      "callouts": [
+        {
+          "at": "thirty-seven point nine billion",
+          "text": "$37.9 billion",
+          "label": "revenue, fiscal 2026"
+        }
+      ],
+      "chart": {
+        "type": "hbar",
+        "title": "Where Starbucks' revenue came from",
+        "subtitle": "Fiscal 2026",
+        "labels": [
+          "Own coffeehouses",
+          "Licensed stores",
+          "Other"
+        ],
+        "values": [
+          30.9,
+          4.6,
+          2.4
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Own coffeehouses",
+        "source": "Starbucks Q4 FY2026 results"
+      }
+    },
+    {
+      "narration": "Inside the coffeehouses Starbucks runs itself, seventy-three percent of sales are drinks. Food is twenty-three percent. That matters, because a drink is mostly milk, ice, syrup, a shot of espresso and a paper cup. The ingredients are cheap. What you're really paying for is the store, the staff, the speed and the habit. And habit is the key word. Because Starbucks figured out long ago that the most valuable thing it can own isn't a coffee bean. It's the moment you decide where to buy your next one. And it found a way to make that decision for you, in advance.",
+      "visuals": [
+        "barista pouring milk",
+        "espresso machine shot",
+        "iced coffee cup"
+      ],
+      "images": [
+        "commons:Starbucks Frappuccino"
+      ],
+      "callouts": [
+        {
+          "at": "seventy-three percent of sales",
+          "text": "73%",
+          "label": "drinks, own-store sales FY2025"
+        },
+        {
+          "at": "Food is twenty-three",
+          "text": "23%",
+          "label": "food, own-store sales FY2025"
+        }
+      ]
+    },
+    {
+      "chapter": "The prepaid wallet",
+      "narration": "Here's how. Every time someone buys a gift card, activates a card, reloads the app or earns a reward Star, Starbucks books it as money it owes you. It's a debt, not a sale. In fiscal twenty twenty-five alone, fifteen point two billion dollars flowed into that pile. Fifteen billion dollars handed over before a single drink was made. Put that next to total revenue of thirty-seven point two billion that year, and you get a sense of how much of Starbucks runs on money that arrives first and gets spent later.",
+      "visuals": [
+        "phone app payment",
+        "gift card hand",
+        "coffee shop queue"
+      ],
+      "images": [
+        "commons:Starbucks gift card"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Money paid in before the coffee",
+        "subtitle": "Fiscal 2025",
+        "labels": [
+          "Card loads and Stars",
+          "Total revenue"
+        ],
+        "values": [
+          15.2,
+          37.2
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Card loads and Stars",
+        "source": "Starbucks 10-K, FY2025"
+      }
+    },
+    {
+      "narration": "Of course, most of that money gets spent. In the same year, fifteen point two billion was also redeemed. People drank what they'd paid for. But because new money keeps flowing in as old money flows out, there's always a balance sitting on Starbucks' books. At the end of fiscal twenty twenty-five it stood at one point seven five billion dollars. Think of it like a bathtub with the tap and the drain both open. The water keeps moving, but the tub is never empty. And Starbucks gets to use that water while it sits there.",
+      "visuals": [
+        "bathtub water filling",
+        "coffee cups counter",
+        "phone app payment"
+      ],
+      "images": [
+        "commons:Starbucks store interior"
+      ],
+      "callouts": [
+        {
+          "at": "fifteen point two billion was",
+          "text": "$15.2 billion",
+          "label": "redeemed, fiscal 2025"
+        },
+        {
+          "at": "one point seven five billion dollars.",
+          "text": "$1.75 billion",
+          "label": "balance, end of FY2025"
+        }
+      ]
+    },
+    {
+      "narration": "For a bank, holding your money costs something. It pays interest, it needs a licence, it answers to regulators. Starbucks pays you nothing for the balance on your card. To be fair, it isn't free money. It's a real debt, and Starbucks has to hand over a coffee for every dollar of it. But it's a debt with zero interest that customers chose to lend. Most companies would love a deal like that. And yet, that's not even the best part. Because some of that money is never spent at all.",
+      "visuals": [
+        "bank building exterior",
+        "coffee shop counter",
+        "wallet cards"
+      ],
+      "images": [
+        "commons:Starbucks Reserve Roastery"
+      ]
+    },
+    {
+      "chapter": "The money nobody spends",
+      "narration": "Think about the gift card in your drawer with three dollars left on it. Or the card your aunt gave you two Christmases ago. Starbucks has years of data on how often that happens, and it can estimate how much will never come back. That money has a name in accounting: breakage. And Starbucks records it as revenue. In fiscal twenty twenty-five, breakage was worth two hundred and twenty-two million dollars. That's money for coffee that will never be made, never be poured and never cost Starbucks a single bean.",
+      "visuals": [
+        "gift card drawer",
+        "kitchen drawer open",
+        "coffee beans close"
+      ],
+      "images": [
+        "commons:Starbucks gift card"
+      ],
+      "callouts": [
+        {
+          "at": "two hundred and twenty-two",
+          "text": "$222.4 million",
+          "label": "breakage revenue, FY2025"
+        }
+      ]
+    },
+    {
+      "narration": "And it's steady. Two hundred and fifteen million in fiscal twenty twenty-three. Two hundred and eight million the year after. Then two hundred and twenty-two million. Year after year, forgotten balances turn into income, almost like clockwork. If you like seeing the hidden machinery behind the things you buy every day, that's exactly what Price Tag Physics breaks down every week. Subscribing is the easiest way not to miss the next one. Because the wallet isn't the only trick here. There's a second system on top of it, and it runs on points that expire.",
+      "visuals": [
+        "clock ticking close",
+        "coffee shop counter",
+        "gift card hand"
+      ],
+      "images": [
+        "commons:Starbucks store exterior"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Breakage: unspent card money booked as revenue",
+        "labels": [
+          "FY2023",
+          "FY2024",
+          "FY2025"
+        ],
+        "values": [
+          215.0,
+          207.6,
+          222.4
+        ],
+        "prefix": "$",
+        "suffix": " million",
+        "decimals": 1,
+        "highlight": "FY2025",
+        "source": "Starbucks 10-K, FY2025"
+      }
+    },
+    {
+      "chapter": "The Stars game",
+      "narration": "Starbucks Rewards hands out Stars every time you buy. Collect enough and you get something free. Under the new tiers, Green, Gold and Reserve, sixty Stars can be swapped for a two-dollar offer. In the quarter that ended in September, a record thirty-six million people were active members. But notice what a Star really is. Every Star you earn is a tiny bit of revenue Starbucks hasn't counted yet. It's parked as a debt until you redeem it. And according to the annual report, Stars generally expire after six to twelve months, depending on the market.",
+      "visuals": [
+        "phone app rewards",
+        "coffee cup counter",
+        "calendar pages turning"
+      ],
+      "images": [
+        "commons:Starbucks drive-through"
+      ],
+      "callouts": [
+        {
+          "at": "sixty Stars",
+          "text": "60 Stars → $2",
+          "label": "reward offer, 2026"
+        },
+        {
+          "at": "thirty-six million people",
+          "text": "36 million",
+          "label": "active Rewards members, Q4 FY2026"
+        },
+        {
+          "at": "six to twelve months",
+          "text": "6–12 months",
+          "label": "until Stars expire"
+        }
+      ]
+    },
+    {
+      "narration": "So the loyalty program does two jobs at once. It pulls you back more often, because you're always a few Stars away from something free. And it creates the same kind of prepaid float as the gift cards, where some value simply evaporates. On its latest earnings call, Starbucks said that Rewards members led transaction and sales growth. In other words, the people with the app open are the people keeping the registers busy. But the biggest single payment in this story didn't come from a customer at all. It came from Switzerland.",
+      "visuals": [
+        "phone app coffee",
+        "coffee shop register",
+        "lake city mountains"
+      ],
+      "images": [
+        "commons:Starbucks store interior"
+      ]
+    },
+    {
+      "chapter": "The seven-billion-dollar cheque",
+      "narration": "In twenty eighteen, Starbucks signed a deal with Nestlé, the world's largest food company. Nestlé got the right to sell Starbucks coffee in supermarkets, as beans, ground coffee and capsules. In return, it paid Starbucks roughly seven billion dollars up front. Now here's the clever part. Starbucks didn't count that as profit on day one. It spreads it across forty years. Every year, about one hundred and seventy-six point five million dollars of that old cheque turns into revenue. By the end of fiscal twenty twenty-five, about five point eight billion was still waiting to be counted.",
+      "visuals": [
+        "supermarket coffee aisle",
+        "coffee capsules close",
+        "coffee beans bag"
+      ],
+      "images": [
+        "commons:Nestlé headquarters Vevey"
+      ],
+      "callouts": [
+        {
+          "at": "one hundred and seventy-six",
+          "text": "$176.5 million",
+          "label": "recognized per year"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Nestlé's up-front payment",
+        "subtitle": "Recognized over 40 years",
+        "labels": [
+          "Paid in 2018",
+          "Still deferred, FY2025"
+        ],
+        "values": [
+          7.0,
+          5.8
+        ],
+        "prefix": "~$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Still deferred, FY2025",
+        "source": "Starbucks 10-K, FY2025"
+      }
+    },
+    {
+      "title_card": "Starbucks gets paid before the coffee exists.",
+      "kicker": "The real model",
+      "narration": "Put it all together and a pattern appears. Customers pay before they drink. Loyalty members earn points that partly vanish. Gift cards get forgotten. And a partner paid billions in advance for coffee that will be sold over four decades. In each case, the cash arrives first and the cost comes later, sometimes never. That's the hidden force behind the price on the menu board. But a prepaid wallet only works if people keep walking through the door. And recently, they almost stopped.",
+      "visuals": [
+        "coffee shop menu board",
+        "cash register coffee",
+        "coffee shop door"
+      ],
+      "images": [
+        "commons:Starbucks store exterior"
+      ]
+    },
+    {
+      "chapter": "The comeback",
+      "narration": "For a while, Starbucks' sales were shrinking. Long waits, crowded mobile pickup counters and high prices pushed customers away. Under its turnaround plan, called Back to Starbucks, the company invested in more staff per shift, which it calls Green Apron Service, and closed weaker shops. In September twenty twenty-six alone, it closed about two hundred and fifty company-operated coffeehouses in North America. And it worked, at least on paper. In fiscal twenty twenty-six, comparable sales grew six point two percent. In the last quarter, US comparable sales rose seven point seven percent.",
+      "visuals": [
+        "coffee shop queue",
+        "barista making drinks",
+        "closed shop sign"
+      ],
+      "images": [
+        "commons:Starbucks store interior"
+      ],
+      "callouts": [
+        {
+          "at": "about two hundred and fifty",
+          "text": "~250",
+          "label": "coffeehouses closed, Sept 2026"
+        },
+        {
+          "at": "six point two percent",
+          "text": "+6.2%",
+          "label": "comparable sales, FY2026"
+        },
+        {
+          "at": "seven point seven percent",
+          "text": "+7.7%",
+          "label": "US comparable sales, Q4 FY2026"
+        }
+      ]
+    },
+    {
+      "narration": "But look at where that growth came from. In the US, the number of transactions rose two point four percent. The average ticket rose five point two percent. So most of the growth came from each visit getting more expensive, not from more visits. Management says about half of that ticket increase was pricing and delivery, and promises that future price rises will stay below inflation. That's the tension at the heart of the model. The prepaid machine needs loyal regulars. Push the price too far, and the regulars stop reloading.",
+      "visuals": [
+        "receipt printing register",
+        "coffee cup price",
+        "delivery rider bag"
+      ],
+      "images": [
+        "commons:Starbucks drive-through"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Why US sales grew",
+        "subtitle": "Q4 fiscal 2026, vs. a year earlier",
+        "labels": [
+          "Transactions",
+          "Average ticket"
+        ],
+        "values": [
+          2.4,
+          5.2
+        ],
+        "prefix": "+",
+        "suffix": "%",
+        "decimals": 1,
+        "highlight": "Average ticket",
+        "source": "Starbucks Q4 FY2026 results"
+      }
+    },
+    {
+      "chapter": "Can it last?",
+      "narration": "There are other cracks. In China, once Starbucks' great growth story, the company handed control of its retail stores to a joint venture and now keeps only a minority stake. And Starbucks' net earnings in fiscal twenty twenty-six were two point five billion dollars. That's six point seven cents of profit for every dollar of sales, thin for a company with this much pricing power. For fiscal twenty twenty-seven, it expects about twelve hundred net new coffeehouses worldwide, mostly outside North America.",
+      "visuals": [
+        "city street night",
+        "coffee shop exterior",
+        "construction site building"
+      ],
+      "images": [
+        "commons:Starbucks Shanghai"
+      ],
+      "callouts": [
+        {
+          "at": "six point seven cents",
+          "text": "6.7%",
+          "label": "net profit margin, FY2026"
+        },
+        {
+          "at": "two point five billion",
+          "text": "$2.5 billion",
+          "label": "net earnings, FY2026"
+        },
+        {
+          "at": "about twelve hundred",
+          "text": "~1,200",
+          "label": "net new coffeehouses, FY2027 plan"
+        }
+      ]
+    },
+    {
+      "narration": "So is Starbucks really a bank? Not quite. It can't lend your balance out, and every dollar still has to become a drink one day. But it has built something most retailers can only dream of: millions of customers who pay first, an app that nudges them back, and a steady stream of money from cards that are never used. The coffee is the product you see. The prepaid habit is the business underneath it. And as long as people keep tapping reload, the tub stays full.",
+      "visuals": [
+        "phone app payment",
+        "coffee cup table",
+        "coffee shop window"
+      ],
+      "images": [
+        "commons:Starbucks Reserve Roastery"
+      ]
+    },
+    {
+      "narration": "Now I want to hear from you. Do you have a Starbucks card or app balance you haven't touched in months? Tell me in the comments, and tell me which company you want broken down next, because the most requested ones go to the top of the list. Next time, we're looking at another brand you probably paid this week, and the money it makes from something you never notice. See you there.",
+      "visuals": [
+        "coffee cup table",
+        "coffee shop window evening",
+        "phone app coffee"
+      ],
+      "images": [
+        "commons:Starbucks store at night"
+      ]
+    }
+  ],
+  "fallback_images": [
+    "commons:Starbucks store interior",
+    "commons:Starbucks store exterior",
+    "commons:Starbucks drive-through",
+    "commons:Starbucks Reserve Roastery",
+    "commons:Starbucks cup",
+    "commons:Starbucks gift card",
+    "commons:Starbucks Frappuccino",
+    "commons:Starbucks coffee beans",
+    "commons:Starbucks Center Seattle",
+    "commons:Starbucks store at night"
+  ],
+  "sources": [
+    "Starbucks Corporation Form 10-K for fiscal year 2025 (ended Sept 28, 2025): Note 1 (stored value cards, breakage, loyalty program Stars), Note 11 (deferred revenue rollforward, Nestlé up-front payment), store sales mix, balance sheet",
+    "Starbucks Reports Q4 and Full Fiscal Year 2026 Results, Oct 29, 2026 (SEC Form 8-K Exhibit 99.1): revenues by store type, comparable sales, store counts, closures, net earnings, FY2027 guidance",
+    "Starbucks Q4 FY2026 earnings call transcript, Oct 29, 2026: Rewards active members, tiers and 60-Star offer, pricing below CPI, China joint venture"
+  ],
+  "shorts": [
+    {
+      "title": "Starbucks holds $1.75 billion of customers' money",
+      "headline": "You pay first. Coffee later.",
+      "narration": "Starbucks is holding one point seven five billion dollars of its customers' money. Every gift card, every app reload and every reward Star is money Starbucks owes you in coffee. In fiscal twenty twenty-five, customers loaded and earned fifteen point two billion dollars that way, before a single drink was made. Most of it gets spent, but new money keeps arriving, so there's always a balance sitting there. And Starbucks pays zero interest on it. It's like a bank where the deposits come back as lattes.",
+      "visuals": [
+        "phone app payment",
+        "coffee shop queue",
+        "latte cup barista"
+      ],
+      "images": [
+        "commons:Starbucks store interior",
+        "commons:Starbucks cup"
+      ],
+      "callouts": [
+        {
+          "at": "one point seven five",
+          "text": "$1.75 billion",
+          "label": "on cards and in Stars, FY2025"
+        },
+        {
+          "at": "fifteen point two billion",
+          "text": "$15.2 billion",
+          "label": "loaded or earned, FY2025"
+        }
+      ]
+    },
+    {
+      "title": "Starbucks earns $222 million from cards you forgot",
+      "headline": "The money nobody spends",
+      "narration": "Starbucks makes money on coffee it never has to make. When you leave a few dollars on a gift card or in the app and forget about it, Starbucks can estimate how much will never be spent. Accountants call it breakage, and Starbucks records it as revenue. In fiscal twenty twenty-five, breakage was worth two hundred and twenty-two million dollars. No beans, no milk, no barista. Just forgotten balances. And it happens every year, like clockwork. So check that drawer.",
+      "visuals": [
+        "gift card hand",
+        "kitchen drawer open",
+        "coffee shop counter"
+      ],
+      "images": [
+        "commons:Starbucks gift card",
+        "commons:Starbucks store interior"
+      ],
+      "callouts": [
+        {
+          "at": "two hundred and twenty-two",
+          "text": "$222.4 million",
+          "label": "breakage revenue, FY2025"
+        }
+      ]
+    },
+    {
+      "title": "Nestlé paid Starbucks about $7 billion up front",
+      "headline": "A $7 billion cheque, counted slowly",
+      "narration": "Nestlé paid Starbucks roughly seven billion dollars before selling a single bag of coffee. In twenty eighteen, Nestlé bought the right to sell Starbucks coffee in supermarkets, as beans, ground coffee and capsules. But Starbucks didn't count that cash as profit right away. It spreads it over forty years, turning about one hundred and seventy-six point five million dollars into revenue every year. By the end of fiscal twenty twenty-five, about five point eight billion was still waiting to be counted. Starbucks got the cash first. The revenue drips in for decades.",
+      "visuals": [
+        "supermarket coffee aisle",
+        "coffee capsules close",
+        "coffee beans bag"
+      ],
+      "images": [
+        "commons:Nestlé headquarters Vevey",
+        "commons:Starbucks coffee beans"
+      ],
+      "callouts": [
+        {
+          "at": "forty years",
+          "text": "40 years",
+          "label": "how long it's spread"
+        },
+        {
+          "at": "one hundred and seventy-six",
+          "text": "$176.5 million",
+          "label": "recognized per year"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Nestlé's up-front payment",
+        "at": "roughly seven billion dollars",
+        "labels": [
+          "Paid in 2018",
+          "Still deferred, FY2025"
+        ],
+        "values": [
+          7.0,
+          5.8
+        ],
+        "prefix": "~$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Still deferred, FY2025",
+        "source": "Starbucks 10-K, FY2025"
+      }
+    }
+  ]
+}
