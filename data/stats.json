@@ -1,40 +1,40 @@
 {
-  "taken": "2026-12-02T10:49:37.754361+00:00",
+  "taken": "2026-12-03T07:28:43.032547+00:00",
   "channel": {
-    "viewCount": "1505",
+    "viewCount": "1506",
     "subscriberCount": "1",
     "hiddenSubscriberCount": false,
-    "videoCount": "6"
+    "videoCount": "7"
   },
   "analytics_status": "ok",
   "videos": [
+    {
+      "id": "BSfjYu9bGqk",
+      "title": "Those 'sponsored' results earn Amazon $68 billion #Shorts",
+      "published": "2026-12-02T15:00:29Z",
+      "privacy": "public",
+      "duration": "PT36S",
+      "viewCount": 32,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0,
+      "is_short": true,
+      "views_per_day": 32.0
+    },
     {
       "id": "3mFLbA1Wh6o",
       "title": "Amazon's real profit doesn't come from the store #Shorts",
       "published": "2026-12-01T15:00:39Z",
       "privacy": "public",
       "duration": "PT44S",
-      "viewCount": 10,
+      "viewCount": 19,
       "likeCount": 0,
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
       "is_short": true,
-      "views_per_day": 10.0
-    },
-    {
-      "id": "BSfjYu9bGqk",
-      "title": "Those 'sponsored' results earn Amazon $68 billion #Shorts",
-      "published": "2026-11-30T20:44:37Z",
-      "privacy": "private",
-      "duration": "PT36S",
-      "viewCount": 0,
-      "likeCount": 0,
-      "dislikeCount": 0,
-      "favoriteCount": 0,
-      "commentCount": 0,
-      "is_short": true,
-      "views_per_day": 0.0
+      "views_per_day": 11.3
     },
     {
       "id": "A3XZz8UUadY",
@@ -61,8 +61,17 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 1,
+      "views": 1,
+      "estimatedMinutesWatched": 9,
+      "averageViewDuration": 564,
+      "averageViewPercentage": 96.43,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 1,
+      "shares": 0,
       "is_short": false,
-      "views_per_day": 3.8
+      "views_per_day": 2.4,
+      "subs_per_1k_views": 0.0
     },
     {
       "id": "P5GffN7bLus",
@@ -84,7 +93,7 @@
       "likes": 1,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 13.7,
+      "views_per_day": 11.6,
       "subs_per_1k_views": 0.0
     },
     {
@@ -98,16 +107,16 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
-      "views": 1287,
+      "views": 1288,
       "estimatedMinutesWatched": 129,
       "averageViewDuration": 17,
-      "averageViewPercentage": 52.68999999999999,
+      "averageViewPercentage": 52.61,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 6,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 221.3,
+      "views_per_day": 192.8,
       "subs_per_1k_views": 0.0
     },
     {
@@ -121,16 +130,16 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
-      "views": 110,
-      "estimatedMinutesWatched": 26,
+      "views": 112,
+      "estimatedMinutesWatched": 27,
       "averageViewDuration": 27,
-      "averageViewPercentage": 71.72,
+      "averageViewPercentage": 71.18,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 1,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 16.4,
+      "views_per_day": 14.6,
       "subs_per_1k_views": 0.0
     },
     {
@@ -139,7 +148,7 @@
       "published": "2026-11-25T13:44:52Z",
       "privacy": "public",
       "duration": "PT8M25S",
-      "viewCount": 22,
+      "viewCount": 23,
       "likeCount": 2,
       "dislikeCount": 0,
       "favoriteCount": 0,
@@ -153,7 +162,7 @@
       "likes": 2,
       "shares": 0,
       "is_short": false,
-      "views_per_day": 3.2,
+      "views_per_day": 3.0,
       "subs_per_1k_views": 0.0
     }
   ]
