@@ -1,0 +1,629 @@
+{
+  "slug": "005-how-spotify-makes-money",
+  "title": "Spotify Went 18 Years Without a Profit. What Changed?",
+  "title_options": [
+    "Spotify Went 18 Years Without a Profit. What Changed?",
+    "Spotify Pays Out $11 Billion a Year. So How Does It Profit?",
+    "What Your Spotify Wrapped Doesn't Tell You"
+  ],
+  "growth_notes": "Stats (03-12-2026): 1 subscriber, 1,506 total views, 7 public videos. Shorts still carry the channel: 'Why Costco's $1.50 hot dog never gets more expensive' = 192.8 views/day (1,289 views, 52.6% viewed), roughly 6x the next Short ('Those sponsored results earn Amazon $68 billion', 32 views on day 1). Best Short retention: 'Costco barely profits from the stuff it sells' 71.2%, '84 million people pay Costco before buying anything' 69.0%. Long-form remains weak: Costco 3.0 views/day and 15.1% average view; Amazon 2.4 views/day (96% average view, but on 1 analytics view, so not meaningful). Subs per 1k = 0 everywhere. IMPORTANT: McDonald's (003) and Starbucks (004) were rendered as GitHub releases (30-11 and 02-12) but are not on YouTube yet, so the cold-open and second-person-title tests are still unmeasured. What to copy: an everyday thing the viewer personally touches + a counter-intuitive money fact, and a price that was frozen for years (the hot dog pattern -> Spotify's $9.99 that held for over a decade, used as Short 1). Keep the single-everyday-action cold open (opening your Wrapped) with the paradox inside 20 s and the first chart before 1:30, so that test stays unconfounded. ONE thing tested: news-spike timing on a digital subscription brand (first non-retail topic), published during Wrapped week when 'Spotify' search interest peaks every year. Compare views/day in the first 72 h against Amazon (Black Friday week) and Starbucks.",
+  "pinned_comment": "What was your #1 artist on Wrapped this year? And honestly: at what monthly price would you cancel Spotify?",
+  "description": "Spotify paid the music industry more than $11 billion in 2025, and from its founding in 2006 until 2024 it never once made a full-year profit. Now it makes more than €2 billion a year in operating income. We break down how Spotify really makes money using its own earnings releases and Loud & Clear report: the royalty machine that eats two thirds of every euro, three US price rises in three years, why the average subscriber pays under €5, podcasts and audiobooks, Wrapped as free marketing, and whether it can last.",
+  "tags": [
+    "spotify",
+    "how spotify makes money",
+    "spotify business model",
+    "spotify wrapped 2026",
+    "spotify price increase",
+    "spotify royalties",
+    "spotify profit",
+    "music streaming business",
+    "spotify earnings 2026",
+    "how companies make money",
+    "business explained",
+    "price tag physics"
+  ],
+  "category_id": "27",
+  "thumbnail": {
+    "text": "18 YEARS, NO PROFIT",
+    "highlight": "NO PROFIT",
+    "photo_query": "Spotify app on smartphone headphones",
+    "variants": [
+      {
+        "style": "number",
+        "number": "$11 BILLION",
+        "label": "paid to music in 2025"
+      },
+      {
+        "style": "band",
+        "text": "WHERE YOUR $12.99 REALLY GOES",
+        "highlight": "$12.99"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "chapter": "Your Wrapped",
+      "narration": "This week you probably opened your Spotify Wrapped. Your top artist, your top song, the embarrassing number of minutes. Last year, more than two hundred million people did the same thing within twenty-four hours. But there's one number Wrapped never shows you. In twenty twenty-five, Spotify paid the music industry more than eleven billion dollars. And from the day it was founded in two thousand and six, it went eighteen years without a single profitable year. So how does a company that gives most of its money away suddenly start making billions?",
+      "visuals": [
+        "smartphone music app",
+        "headphones listening music",
+        "phone scrolling hand"
+      ],
+      "images": [
+        "commons:Spotify app on smartphone"
+      ],
+      "callouts": [
+        {
+          "at": "two hundred million people",
+          "text": "200 million+",
+          "label": "opened Wrapped in 24 hours, 2025"
+        },
+        {
+          "at": "eleven billion dollars",
+          "text": "$11 billion+",
+          "label": "paid to music industry, 2025"
+        },
+        {
+          "at": "eighteen years without",
+          "text": "18 years",
+          "label": "without a profitable year"
+        }
+      ]
+    },
+    {
+      "title_card": "The biggest music store on Earth. No profit for 18 years.",
+      "kicker": "The paradox",
+      "narration": "Think about how strange that is. Spotify is the most popular music service on the planet. Hundreds of millions of people use it every day. Yet for most of its life, the more it grew, the more it lost. Then, almost overnight, the losses turned into some of the fattest profits in media. Three forces did that. Two of them you can see on your bank statement. The third one you probably helped with this year without even noticing.",
+      "visuals": [
+        "concert crowd lights",
+        "city street headphones",
+        "phone music streaming"
+      ],
+      "images": [
+        "commons:Spotify office Stockholm"
+      ]
+    },
+    {
+      "chapter": "How big it really is",
+      "narration": "Start with the size. In the third quarter of twenty twenty-six, Spotify had seven hundred and eighty-eight million monthly users. Three hundred and six million of them pay for Premium. The other four hundred and ninety-nine million listen for free, with ads. That's roughly one in ten people on Earth opening the same app every month. And because Spotify is based in Stockholm, it reports its money in euros, so that's the currency you'll see from here on, except where we talk about what you pay.",
+      "visuals": [
+        "stockholm city waterfront",
+        "subway passengers headphones",
+        "office building glass"
+      ],
+      "images": [
+        "commons:Spotify headquarters Stockholm",
+        "commons:Stockholm Sweden"
+      ],
+      "callouts": [
+        {
+          "at": "seven hundred and eighty-eight million",
+          "text": "788 million",
+          "label": "monthly users, Q3 2026"
+        },
+        {
+          "at": "Three hundred and six million",
+          "text": "306 million",
+          "label": "Premium subscribers"
+        },
+        {
+          "at": "four hundred and ninety-nine million",
+          "text": "499 million",
+          "label": "free, ad-supported users"
+        }
+      ]
+    },
+    {
+      "narration": "Here's the first surprise. Even though most users pay nothing, the free tier is a small business. In that same quarter, Premium subscriptions brought in four point four nine billion euros. Ads on the free tier brought in just zero point four eight billion. About nine of every ten euros Spotify earns come from people paying a monthly fee. The free tier isn't really the product. It's the waiting room for Premium.",
+      "visuals": [
+        "phone advertisement screen",
+        "people waiting room",
+        "credit card payment phone"
+      ],
+      "images": [
+        "commons:Spotify on smartphone"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Where Spotify's revenue comes from",
+        "subtitle": "Third quarter 2026",
+        "labels": [
+          "Premium subscriptions",
+          "Ads (free tier)"
+        ],
+        "values": [
+          4.49,
+          0.48
+        ],
+        "prefix": "€",
+        "suffix": " billion",
+        "decimals": 2,
+        "highlight": "Premium subscriptions",
+        "source": "Spotify Q3 2026 update"
+      }
+    },
+    {
+      "chapter": "The royalty machine",
+      "narration": "So why couldn't a business with that many paying customers make money? Because Spotify doesn't own the music. The record labels and music publishers do. Every time you press play, a share of the money from your subscription goes to whoever owns that song. And it isn't a fixed fee. It's a cut that grows as Spotify grows. Even today, after all the improvements, Spotify keeps only thirty-three cents of gross profit from each euro of revenue. The other sixty-seven cents go out again as the cost of delivering what you hear, and most of that is royalties.",
+      "visuals": [
+        "recording studio mixing desk",
+        "vinyl records shelf",
+        "musician guitar studio"
+      ],
+      "images": [
+        "commons:Recording studio"
+      ],
+      "callouts": [
+        {
+          "at": "thirty-three cents",
+          "text": "33.0%",
+          "label": "gross margin, Q3 2026"
+        },
+        {
+          "at": "sixty-seven cents",
+          "text": "67 cents",
+          "label": "of each euro paid back out"
+        }
+      ]
+    },
+    {
+      "narration": "That's the physics of streaming music. If your biggest cost rises with every new customer, growth alone can't save you. You just get a bigger version of the same thin margin. Then you still have to pay engineers, marketing and offices on top. That's why, as recently as twenty twenty-two, Spotify lost six hundred and fifty-nine million euros at the operating level. In twenty twenty-three, it lost another four hundred and forty-six million. And then the line does something nobody expected.",
+      "visuals": [
+        "software engineers office",
+        "office desks computers",
+        "city skyline night"
+      ],
+      "images": [
+        "commons:Spotify New York office"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Spotify's operating income",
+        "subtitle": "Full year, euros",
+        "labels": [
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "values": [
+          -659,
+          -446,
+          1365,
+          2198
+        ],
+        "prefix": "€",
+        "suffix": " million",
+        "decimals": 0,
+        "source": "Spotify annual results 2022-2025"
+      }
+    },
+    {
+      "chapter": "Force one: the price",
+      "narration": "In twenty twenty-four, Spotify made one point three six five billion euros of operating profit. In twenty twenty-five, two point one nine eight billion. So what changed? The first force is the one on your bank statement. When Spotify launched in America, Premium cost nine dollars ninety-nine. And it stayed there for more than a decade. Then, in twenty twenty-three, it went to ten ninety-nine. In twenty twenty-four, eleven ninety-nine. And in January this year, twelve ninety-nine. Three price rises in three years.",
+      "visuals": [
+        "phone subscription payment",
+        "credit card online payment",
+        "calendar pages"
+      ],
+      "images": [
+        "commons:Spotify app on smartphone"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Spotify Premium, US monthly price",
+        "subtitle": "Individual plan",
+        "labels": [
+          "Launch",
+          "2023",
+          "2024",
+          "2026"
+        ],
+        "values": [
+          9.99,
+          10.99,
+          11.99,
+          12.99
+        ],
+        "prefix": "$",
+        "decimals": 2,
+        "source": "TechCrunch, Jan 15, 2026"
+      },
+      "callouts": [
+        {
+          "at": "one point three six five",
+          "text": "€1.365 billion",
+          "label": "operating profit, 2024"
+        },
+        {
+          "at": "two point one nine eight",
+          "text": "€2.198 billion",
+          "label": "operating profit, 2025"
+        }
+      ]
+    },
+    {
+      "narration": "Here's the clever part. Royalties are a share of revenue, so the labels get a slice of every price rise too. But Spotify's other costs, the engineers, the servers, the offices, don't go up when the price does. So every extra dollar adds profit on top of a cost base that's already paid for. And yet, here's a number that sounds wrong. In the third quarter of twenty twenty-six, the average Premium subscriber paid Spotify just four euros ninety-five a month.",
+      "visuals": [
+        "server room lights",
+        "office team meeting",
+        "phone notification screen"
+      ],
+      "images": [
+        "commons:Spotify office"
+      ],
+      "callouts": [
+        {
+          "at": "four euros ninety-five",
+          "text": "€4.95",
+          "label": "average Premium revenue per user, monthly"
+        }
+      ]
+    },
+    {
+      "narration": "How can twelve ninety-nine turn into four ninety-five? Because most subscribers don't pay the American solo price. Family and Duo plans split one bill across several accounts. Students pay less. And Spotify charges far less in countries like India, Brazil or Indonesia, where much of its growth now comes from. Your twelve ninety-nine is the top of the price list, not the average. Which is exactly why raising prices in rich countries matters so much. But price alone didn't fix the business. The bigger trick was changing what you listen to.",
+      "visuals": [
+        "family living room phones",
+        "students campus walking",
+        "mumbai street traffic"
+      ],
+      "images": [
+        "commons:Spotify on smartphone"
+      ],
+      "callouts": [
+        {
+          "at": "How can twelve ninety-nine",
+          "text": "$12.99 → €4.95",
+          "label": "list price vs average paid"
+        }
+      ]
+    },
+    {
+      "chapter": "Force two: not music",
+      "title_card": "Every hour not spent on music costs Spotify less.",
+      "kicker": "The key insight",
+      "narration": "Here's the part most people miss. Music royalties are paid on music. But a podcast or an audiobook works differently. Spotify can sign or license that content on its own terms, and selling ads inside podcasts it owns or controls is cheaper than paying a share of every stream to a record label. Spotify's own results say it plainly: podcast costs helped its margins. So every hour you spend listening to a true crime show instead of an album is an hour that costs Spotify less.",
+      "visuals": [
+        "podcast microphone studio",
+        "podcast recording hosts",
+        "woman headphones commute"
+      ],
+      "images": [
+        "commons:Podcast studio microphone"
+      ]
+    },
+    {
+      "narration": "And it went further. Audiobook listening hours are now included in Premium in more and more countries. By the end of twenty twenty-six, audiobooks are set to reach more than one hundred and eighty markets, with more than three hundred and fifty thousand titles. Then there's the marketplace. Through a program called Discovery Mode, artists and labels can get songs pushed into your recommendations in exchange for a lower royalty on those plays. In other words, part of the music industry now pays Spotify to be heard. If you like seeing the hidden forces behind the things you use every day, that's what this channel does every week.",
+      "visuals": [
+        "audiobook headphones reading",
+        "books shelf library",
+        "phone playlist scrolling"
+      ],
+      "images": [
+        "commons:Audiobook"
+      ],
+      "callouts": [
+        {
+          "at": "one hundred and eighty markets",
+          "text": "180+ markets",
+          "label": "audiobooks by end of 2026"
+        },
+        {
+          "at": "three hundred and fifty thousand",
+          "text": "350,000+",
+          "label": "audiobook titles"
+        }
+      ]
+    },
+    {
+      "chapter": "Force three: you",
+      "narration": "The third force goes back to where we started. Wrapped. Last year it wasn't just opened by over two hundred million people in a day. It was shared more than five hundred million times, forty-one percent more than the year before. Every one of those shares is a free advert for Spotify, made by its own users, posted on Instagram and TikTok, in exactly the week everyone is thinking about gifts and subscriptions. Most companies would pay a fortune for that reach. Spotify gets it for the cost of a slideshow.",
+      "visuals": [
+        "phone social media sharing",
+        "friends looking phone",
+        "smartphone screen scrolling"
+      ],
+      "images": [
+        "commons:Spotify Wrapped"
+      ],
+      "callouts": [
+        {
+          "at": "five hundred million times",
+          "text": "500 million+",
+          "label": "Wrapped shares, first day 2025"
+        },
+        {
+          "at": "forty-one percent more",
+          "text": "+41%",
+          "label": "shares vs 2024"
+        }
+      ]
+    },
+    {
+      "narration": "Add one more ingredient: discipline. At the end of twenty twenty-three, after years of spending on growth, Spotify cut about seventeen percent of its staff. Put it all together, higher prices, cheaper content, free marketing and a leaner company, and you get this. Revenue climbed from eleven point seven billion euros in twenty twenty-two to seventeen point two billion in twenty twenty-five. Over the same years, a loss became a profit of more than two billion. And free cash flow hit a record two point nine billion euros.",
+      "visuals": [
+        "empty office desks",
+        "office building exterior",
+        "city skyline sunrise"
+      ],
+      "images": [
+        "commons:Spotify headquarters"
+      ],
+      "callouts": [
+        {
+          "at": "about seventeen percent",
+          "text": "~17%",
+          "label": "of staff cut, Dec 2023"
+        },
+        {
+          "at": "two point nine billion",
+          "text": "€2.9 billion",
+          "label": "record free cash flow, 2025"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Spotify's revenue",
+        "subtitle": "Full year, euros",
+        "labels": [
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "values": [
+          11.7,
+          13.2,
+          15.7,
+          17.2
+        ],
+        "prefix": "€",
+        "suffix": "B",
+        "decimals": 1,
+        "highlight": "2025",
+        "source": "Spotify annual results"
+      }
+    },
+    {
+      "chapter": "Who else wins",
+      "narration": "So does that mean artists are losing? It's more complicated than the internet suggests. Spotify says it has paid nearly seventy billion dollars to the music industry since it started. In twenty twenty-five, more than fifteen hundred artists earned over a million dollars from Spotify alone, and more than thirteen thousand eight hundred earned over a hundred thousand. But go further down the list and it gets thin fast. The artist ranked one hundred thousandth earned a little over seven thousand three hundred dollars for the whole year.",
+      "visuals": [
+        "musician playing guitar stage",
+        "concert stage lights",
+        "small bar live music"
+      ],
+      "images": [
+        "commons:Concert crowd"
+      ],
+      "chart": {
+        "type": "hbar",
+        "title": "What artists earned from Spotify",
+        "subtitle": "2025, Spotify alone",
+        "labels": [
+          "Earned $1M+",
+          "Earned $100K+"
+        ],
+        "values": [
+          1500,
+          13800
+        ],
+        "suffix": " artists",
+        "decimals": 0,
+        "source": "Spotify Loud & Clear 2026"
+      },
+      "callouts": [
+        {
+          "at": "nearly seventy billion dollars",
+          "text": "~$70 billion",
+          "label": "paid to music, all-time"
+        },
+        {
+          "at": "seven thousand three hundred",
+          "text": "$7,300+",
+          "label": "artist ranked #100,000, 2025"
+        }
+      ]
+    },
+    {
+      "chapter": "Can it last?",
+      "narration": "Now the hard question. Can it keep going? There are real cracks. Three price rises in three years is a lot of patience to ask for, and Apple Music and YouTube are always one tap away. The labels still own the songs, and they know exactly how profitable Spotify has become. And Spotify is spending again. In the third quarter of twenty twenty-six, research and development costs jumped thirty-five percent, and free cash flow fell nine percent from a year earlier, as it pushes into video and audiobooks.",
+      "visuals": [
+        "phone apps home screen",
+        "music industry office meeting",
+        "video camera studio"
+      ],
+      "images": [
+        "commons:Spotify office"
+      ],
+      "callouts": [
+        {
+          "at": "jumped thirty-five percent",
+          "text": "+35%",
+          "label": "R&D costs, Q3 2026"
+        },
+        {
+          "at": "fell nine percent",
+          "text": "-9%",
+          "label": "free cash flow, Q3 2026"
+        }
+      ]
+    },
+    {
+      "narration": "But the momentum is still strong. For the last three months of twenty twenty-six, Spotify expects to reach three hundred and sixteen million paying subscribers and about eight hundred and twenty million euros of operating income in a single quarter. That's more profit in three months than it lost in the whole of twenty twenty-three. The company that couldn't make money from music has worked out how to make money around it.",
+      "visuals": [
+        "festival crowd night",
+        "headphones city walking",
+        "phone music playing"
+      ],
+      "images": [
+        "commons:Spotify headquarters Stockholm"
+      ],
+      "callouts": [
+        {
+          "at": "three hundred and sixteen million",
+          "text": "316 million",
+          "label": "subscribers expected, Q4 2026"
+        },
+        {
+          "at": "eight hundred and twenty million",
+          "text": "€820 million",
+          "label": "operating income expected, Q4 2026"
+        }
+      ]
+    },
+    {
+      "chapter": "Your price tag",
+      "narration": "So here's the hidden force behind your twelve ninety-nine. Most of it still flows to whoever owns the songs. What Spotify keeps comes from charging a little more every year, filling your hours with podcasts and audiobooks that cost less than music, letting the industry pay to be promoted, and turning you into its marketing department every December. The music got you in the door. Everything around the music is what pays the bills.",
+      "visuals": [
+        "headphones on desk",
+        "vinyl record spinning",
+        "phone music app hand"
+      ],
+      "images": [
+        "commons:Spotify app on smartphone"
+      ],
+      "callouts": [
+        {
+          "at": "your twelve ninety-nine",
+          "text": "$12.99",
+          "label": "US Premium, per month"
+        }
+      ]
+    },
+    {
+      "narration": "Now I want to hear from you. What was your number one artist on Wrapped this year? And honestly, at what monthly price would you finally cancel? Tell me in the comments. And tell me which company you want broken down next. Next time, we're looking at an industry where the printer is cheap on purpose, and the ink is where the real money hides.",
+      "visuals": [
+        "friends laughing phone",
+        "printer ink cartridge",
+        "office printer printing"
+      ],
+      "images": [
+        "commons:Inkjet printer"
+      ]
+    }
+  ],
+  "fallback_images": [
+    "commons:Spotify headquarters Stockholm",
+    "commons:Spotify office",
+    "commons:Spotify New York office",
+    "commons:Spotify app on smartphone",
+    "commons:Spotify Wrapped",
+    "commons:Recording studio",
+    "commons:Podcast studio microphone",
+    "commons:Concert crowd",
+    "commons:Stockholm Sweden",
+    "commons:Headphones"
+  ],
+  "sources": [
+    "Spotify Technology S.A., Q3 2026 Update (Form 6-K, Exhibit 99.1), October 22, 2026",
+    "Spotify Technology S.A., Q4 2025 Update (Form 6-K, Exhibit 99.1), February 10, 2026 (full-year 2024 and 2025 results)",
+    "Spotify Technology S.A., Q4 2023 Update (Form 6-K, Exhibit 99.1), February 2024 (full-year 2022 and 2023 results)",
+    "Spotify Newsroom, Loud & Clear 2026 music economics highlights, March 11, 2026",
+    "TechCrunch, 'Spotify raises its subscription prices in the U.S. again', January 15, 2026",
+    "TechCrunch, 'Spotify says Wrapped 2025 is its biggest yet with 200M+ users in its first day', December 4, 2025",
+    "Variety, 'Spotify Posts First Full-Year Profit for 2024', February 2025",
+    "Spotify Newsroom, Daniel Ek staff note on workforce reduction, December 4, 2023"
+  ],
+  "shorts": [
+    {
+      "title": "Spotify kept the same price for over a decade",
+      "headline": "$9.99 for over a decade. Then this.",
+      "narration": "For more than ten years, Spotify Premium in America cost nine dollars ninety-nine. Then, in twenty twenty-three, it went to ten ninety-nine. In twenty twenty-four, eleven ninety-nine. And this January, twelve ninety-nine. Three price rises in three years. Why now? Because for eighteen years after it was founded, Spotify never had a profitable year. Most of your subscription goes to the labels who own the songs. But Spotify's own costs don't rise when the price does. So every extra dollar adds profit on top of a cost base that's already paid for.",
+      "visuals": [
+        "smartphone music app",
+        "phone subscription payment",
+        "headphones listening music"
+      ],
+      "images": [
+        "commons:Spotify app on smartphone",
+        "commons:Spotify office Stockholm"
+      ],
+      "chart": {
+        "type": "line",
+        "at": "Three price rises",
+        "title": "Spotify Premium, US price",
+        "subtitle": "Individual plan, monthly",
+        "labels": [
+          "Launch",
+          "2023",
+          "2024",
+          "2026"
+        ],
+        "values": [
+          9.99,
+          10.99,
+          11.99,
+          12.99
+        ],
+        "prefix": "$",
+        "decimals": 2,
+        "source": "TechCrunch"
+      },
+      "callouts": [
+        {
+          "at": "dollars ninety-nine",
+          "text": "$9.99",
+          "label": "US price for over a decade"
+        },
+        {
+          "at": "eighteen years after",
+          "text": "18 years",
+          "label": "without a profitable year"
+        }
+      ]
+    },
+    {
+      "title": "You pay Spotify $12.99. The average is €4.95",
+      "headline": "You pay $12.99. Most pay far less.",
+      "narration": "You might pay Spotify twelve ninety-nine a month. But the average Premium subscriber pays Spotify just four euros ninety-five. How? Family and Duo plans split one bill across several people. Students get a discount. And in countries like India or Brazil, Premium costs a fraction of the American price. That's where much of Spotify's growth comes from. So your twelve ninety-nine isn't the average. It's the top of the price list, and it's why every price rise in rich countries matters so much to Spotify's profits.",
+      "visuals": [
+        "family living room phones",
+        "students campus walking",
+        "phone music app hand"
+      ],
+      "images": [
+        "commons:Spotify on smartphone",
+        "commons:Spotify headquarters Stockholm"
+      ],
+      "callouts": [
+        {
+          "at": "pay Spotify twelve ninety-nine",
+          "text": "$12.99",
+          "label": "US Premium, per month"
+        },
+        {
+          "at": "four euros ninety-five",
+          "text": "€4.95",
+          "label": "average paid per subscriber, Q3 2026"
+        }
+      ]
+    },
+    {
+      "title": "Your Wrapped is Spotify's cheapest ad campaign",
+      "headline": "Your Wrapped is a free ad.",
+      "narration": "Your Spotify Wrapped is the cheapest ad campaign in the world. Last year, more than two hundred million people opened it within twenty-four hours. And they shared it more than five hundred million times. That's half a billion posts on Instagram and TikTok, all advertising Spotify, made by its own users for free, in the exact week people think about gifts and subscriptions. Most brands pay a fortune for that kind of reach. Spotify pays for a slideshow about your listening habits. And you're about to post yours.",
+      "visuals": [
+        "phone social media sharing",
+        "friends looking phone",
+        "smartphone screen scrolling"
+      ],
+      "images": [
+        "commons:Spotify Wrapped",
+        "commons:Spotify app on smartphone"
+      ],
+      "callouts": [
+        {
+          "at": "two hundred million people",
+          "text": "200 million+",
+          "label": "opened Wrapped in 24 hours"
+        },
+        {
+          "at": "five hundred million times",
+          "text": "500 million+",
+          "label": "shares, first day 2025"
+        }
+      ]
+    }
+  ]
+}

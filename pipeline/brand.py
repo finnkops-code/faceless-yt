@@ -45,7 +45,9 @@ def fmt_value(v, spec):
     dec = spec.get("decimals", 1 if abs(v) < 100 and v != int(v) else 0)
     num = f"{v:,.{dec}f}"
     if "prefix" in spec or "suffix" in spec:
-        return f"{spec.get('prefix', '')}{num}{spec.get('suffix', '')}"
+        sign = "-" if v < 0 and float(num.replace(",", "")) != 0 else ""
+        num = f"{abs(v):,.{dec}f}"
+        return f"{sign}{spec.get('prefix', '')}{num}{spec.get('suffix', '')}"
     unit = spec.get("unit", "")
     scale = ""
     sub = (spec.get("subtitle", "") or "").lower()
