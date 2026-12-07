@@ -1,0 +1,676 @@
+{
+  "slug": "006-how-coca-cola-makes-money",
+  "title": "Coke Cost 5 Cents for 70 Years. Now It Makes $13 Billion",
+  "title_options": [
+    "Coke Cost 5 Cents for 70 Years. Now It Makes $13 Billion",
+    "Coca-Cola Doesn't Actually Sell You a Coke",
+    "Why Coca-Cola Keeps 59 Cents of Every Dollar"
+  ],
+  "growth_notes": "Stats (last snapshot 03-12-2026; the stats job has failed since 04-12 with an expired YouTube token, so nothing newer): 1 subscriber, 1,506 total views, 7 public videos. Shorts carry the channel: 'Why Costco's $1.50 hot dog never gets more expensive' = 192.8 views/day (1,289 views, 52.6% viewed), ~6x the next Short. Best Short retention: 'Costco barely profits from the stuff it sells' 71.2%, '84 million people pay Costco before buying anything' 69.0%. Long-form is weak: Costco 3.0 views/day and 15.1% average view; Amazon 2.4 views/day (96% avg view on a single analytics view, not meaningful). Subs per 1k = 0 everywhere. McDonald's (003), Starbucks (004) and Spotify (005) exist only as GitHub releases, so their tests (everyday-purchase cold open, second-person title, news-spike timing) are still unmeasured. What to copy: the hot-dog pattern = an everyday item + a price that stayed frozen + a counter-intuitive money mechanism. Coca-Cola has the most famous frozen price in business history (5 cents, 1886 to ~1959), and it leads straight into the real mechanism (concentrate vs bottling, 59 cents vs 7 cents of profit per dollar). Kept from 003-005: everyday-object cold open with the paradox inside 20 s, first chart (the flat 5-cent price line) at ~1:10, subscribe line right after the biggest reveal (segment margins). ONE thing tested: a long-form title that directly copies the winning Short's pattern (frozen price of an everyday item + today's money: 'Coke Cost 5 Cents for 70 Years. Now It Makes $13 Billion'), versus the company-mechanism titles of 002-005. Compare CTR and views/day in the first 7 days against Costco/Amazon and, once uploaded, 003-005. Shorts: the frozen-price Short (closest to the hot-dog winner) publishes first; Short 3 tests a pure money/dividend angle that we have not tried yet.",
+  "pinned_comment": "If a Coke went up another 50 cents, would you still buy it? And which everyday price should we break down next?",
+  "description": "For more than 70 years a Coca-Cola cost five cents, because of a 'forever' syrup deal signed in 1899. In 2025 the same company made $13.1 billion in net income. We break down how Coca-Cola really makes money using its own 10-K and earnings releases: the concentrate model, why its own bottlers earn about 7 cents per dollar while Latin America earns 59, the refranchising strategy, dividends, and whether price rises can keep working.",
+  "tags": [
+    "coca cola",
+    "how coca cola makes money",
+    "coca cola business model",
+    "coke 5 cents",
+    "nickel coke",
+    "coca cola bottlers",
+    "coca cola concentrate",
+    "coca cola profit",
+    "coca cola earnings 2026",
+    "coca cola dividend",
+    "berkshire hathaway coca cola",
+    "how companies make money",
+    "business explained",
+    "price tag physics"
+  ],
+  "category_id": "27",
+  "thumbnail": {
+    "text": "STUCK AT A NICKEL",
+    "highlight": "NICKEL",
+    "photo_query": "Coca-Cola glass bottle",
+    "variants": [
+      {
+        "style": "number",
+        "number": "59¢",
+        "label": "profit on every $1 in Latin America"
+      },
+      {
+        "style": "band",
+        "text": "COKE DOESN'T MAKE YOUR COKE",
+        "highlight": "DOESN'T"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "chapter": "The nickel",
+      "narration": "Next time you grab a cold Coke, look at the price. Now imagine that price never moving. Not for a year. Not for a decade. For more than seventy years, from eighteen eighty-six until about nineteen fifty-nine, a Coca-Cola cost exactly five cents. Two world wars, the Great Depression, and the price didn't budge. That sounds like a company that forgot how to make money. Instead, Coca-Cola made thirteen point one billion dollars in profit last year. And the strange contract that froze that price is the reason why.",
+      "visuals": [
+        "soda bottle condensation",
+        "glass bottle soda pouring",
+        "vintage soda fountain"
+      ],
+      "images": [
+        "commons:Coca-Cola glass bottle",
+        "commons:Vintage Coca-Cola sign"
+      ],
+      "callouts": [
+        {
+          "at": "cost exactly five cents",
+          "text": "5¢",
+          "label": "price of a Coke, 1886 to ~1959"
+        },
+        {
+          "at": "thirteen point one billion",
+          "text": "$13.1 billion",
+          "label": "net income, 2025"
+        }
+      ]
+    },
+    {
+      "title_card": "Coca-Cola doesn't really sell you a Coke.",
+      "kicker": "The paradox",
+      "narration": "Here's the paradox we're going to untangle. The company you think of as the world's biggest drinks maker doesn't actually make most of the drinks. It doesn't fill most of the bottles, drive most of the trucks, or stock most of the fridges. What it sells is something you've never bought and never will. And the part of the business that looks the most like making Coke turns out to be the part that earns the least.",
+      "visuals": [
+        "delivery truck highway",
+        "bottling plant conveyor",
+        "supermarket drinks fridge"
+      ],
+      "images": [
+        "commons:Coca-Cola delivery truck"
+      ]
+    },
+    {
+      "chapter": "Stuck at five cents",
+      "narration": "So why was the price stuck? In eighteen ninety-nine, two lawyers from Chattanooga, Tennessee, came to Coca-Cola's president with an idea. Back then Coke was mostly a drink mixed at soda fountains. They wanted the right to put it in bottles. The president didn't think much of bottling, so he made a deal: they could buy the syrup at a fixed price. Forever. That single promise would shape the company for the next sixty years.",
+      "visuals": [
+        "old glass bottles",
+        "soda fountain counter",
+        "vintage factory workers"
+      ],
+      "images": [
+        "commons:Chattanooga Coca-Cola bottling",
+        "commons:Coca-Cola bottle 1899"
+      ],
+      "callouts": [
+        {
+          "at": "In eighteen ninety-nine",
+          "text": "1899",
+          "label": "the 'forever' bottling deal"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "The price of a Coke",
+        "subtitle": "6.5 oz bottle, US",
+        "labels": [
+          "1886",
+          "1900",
+          "1915",
+          "1930",
+          "1950"
+        ],
+        "values": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "suffix": "¢",
+        "decimals": 0,
+        "source": "NPR Planet Money; Coca-Cola history"
+      }
+    },
+    {
+      "narration": "Bottling exploded. And because Coca-Cola's syrup price was locked, the only way for the company to earn more was to sell more syrup, which meant keeping Coke cheap everywhere. Then came a second trap: vending machines. They were built to take a single coin, a nickel. A dime was too big a jump. At one point, Coca-Cola even asked the US Treasury to mint a seven and a half cent coin. The answer was no. Only in the late nineteen fifties did the nickel Coke finally disappear.",
+      "visuals": [
+        "vintage vending machine",
+        "coin slot nickel",
+        "old bottling line"
+      ],
+      "images": [
+        "commons:Vintage Coca-Cola vending machine",
+        "commons:Jefferson nickel"
+      ],
+      "callouts": [
+        {
+          "at": "seven and a half cent coin",
+          "text": "7.5¢",
+          "label": "coin Coca-Cola asked for"
+        }
+      ]
+    },
+    {
+      "narration": "But here's what that old deal accidentally created. A company that makes a concentrate, and an army of independent bottlers who do the heavy, expensive work. That split still exists today. And once you see it, the whole business changes shape. Because the question isn't how much Coke the world drinks. It's who in that chain keeps the money. And the answer is far more lopsided than you'd expect.",
+      "visuals": [
+        "bottling plant conveyor",
+        "warehouse pallets drinks",
+        "delivery truck city"
+      ],
+      "images": [
+        "commons:Coca-Cola bottling plant"
+      ]
+    },
+    {
+      "chapter": "How big it really is",
+      "narration": "Start with the size. In twenty twenty-five, Coca-Cola's brands were poured two point two billion times every single day. Over the year, that added up to thirty-three point eight billion unit cases, the industry's way of counting drinks. Eighty-four percent of that volume was sold outside the United States. Think about that for a second: a drink most people picture as all-American now does the vast majority of its business somewhere else, from Mexico City to Mumbai.",
+      "visuals": [
+        "street market drinks",
+        "people drinking soda",
+        "city street crowd"
+      ],
+      "images": [
+        "commons:Coca-Cola cans",
+        "commons:Coca-Cola kiosk"
+      ],
+      "callouts": [
+        {
+          "at": "two point two billion",
+          "text": "2.2 billion",
+          "label": "servings per day, 2025"
+        },
+        {
+          "at": "thirty-three point eight billion",
+          "text": "33.8 billion",
+          "label": "unit cases sold, 2025"
+        },
+        {
+          "at": "Eighty-four percent",
+          "text": "84%",
+          "label": "of volume outside the US"
+        }
+      ]
+    },
+    {
+      "narration": "Now compare that with the people. At the end of twenty twenty-five, The Coca-Cola Company had about sixty-five thousand nine hundred employees worldwide. That's it. Sixty-five thousand people, selling drinks in more than two hundred countries and territories. That's only possible because most of the work, the bottling, the trucks, the vending machines, the sales reps visiting corner shops, is done by somebody else.",
+      "visuals": [
+        "office building atlanta",
+        "corner shop drinks fridge",
+        "delivery worker crates"
+      ],
+      "images": [
+        "commons:Coca-Cola headquarters Atlanta"
+      ],
+      "callouts": [
+        {
+          "at": "sixty-five thousand nine hundred",
+          "text": "65,900",
+          "label": "employees, end of 2025"
+        },
+        {
+          "at": "more than two hundred",
+          "text": "200+",
+          "label": "countries and territories"
+        }
+      ]
+    },
+    {
+      "chapter": "The secret product",
+      "narration": "So what does Coca-Cola actually sell? Mostly concentrate. Its bottling partners are obliged to buy their concentrate and syrups from Coca-Cola. They add water, sweetener and packaging, then make, ship and sell the finished drinks. In twenty twenty-five, concentrate made up eighty-five percent of Coca-Cola's volume. But it brought in only fifty-nine percent of its revenue. The other forty-one percent came from finished drinks the company still bottles itself, which is just fifteen percent of the volume.",
+      "visuals": [
+        "syrup tank factory",
+        "bottling plant conveyor",
+        "soda bottles production line"
+      ],
+      "images": [
+        "commons:Coca-Cola bottling line"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Concentrate vs finished drinks",
+        "subtitle": "Share of Coca-Cola's 2025 volume and revenue",
+        "labels": [
+          "Concentrate: volume",
+          "Concentrate: revenue",
+          "Finished: volume",
+          "Finished: revenue"
+        ],
+        "values": [
+          85,
+          59,
+          15,
+          41
+        ],
+        "suffix": "%",
+        "decimals": 0,
+        "highlight": "Concentrate: volume",
+        "source": "Coca-Cola 10-K 2025"
+      }
+    },
+    {
+      "narration": "Why would that matter? Because Coca-Cola's own annual report says it plainly: the finished-drink business brings in more revenue per case but earns lower profit margins. Making a bottle means buying plastic, aluminium, sugar, trucks, factories and drivers. Making concentrate means mixing a small amount of flavor and shipping it to someone else. And you can see the gap in the company's own numbers. But to really see it, you have to split the company into pieces.",
+      "visuals": [
+        "aluminium cans factory",
+        "truck loading warehouse",
+        "factory machinery"
+      ],
+      "images": [
+        "commons:Coca-Cola delivery truck"
+      ]
+    },
+    {
+      "chapter": "The 59 cent dollar",
+      "narration": "Coca-Cola reports its business in regions, plus one special unit called Bottling Investments. That's where it parks the bottlers it still owns. Now divide operating profit by revenue for each piece. In twenty twenty-five, Latin America, a region served almost entirely by independent bottlers, kept fifty-nine cents of operating profit from every dollar of revenue. Europe, the Middle East and Africa kept about thirty-seven cents. North America, where Coca-Cola still does more of the physical work, about twenty-six. And the company's own bottlers? Roughly seven cents on the dollar.",
+      "visuals": [
+        "latin america street market",
+        "bottling plant conveyor",
+        "warehouse pallets drinks"
+      ],
+      "images": [
+        "commons:Coca-Cola FEMSA plant",
+        "commons:Coca-Cola Mexico"
+      ],
+      "chart": {
+        "type": "hbar",
+        "title": "Profit on every dollar of revenue",
+        "subtitle": "Operating margin by segment, 2025",
+        "labels": [
+          "Latin America",
+          "EMEA",
+          "Asia Pacific",
+          "North America",
+          "Bottling Investments"
+        ],
+        "values": [
+          59.1,
+          37.3,
+          36.2,
+          25.9,
+          7.4
+        ],
+        "suffix": "%",
+        "decimals": 1,
+        "highlight": "Latin America",
+        "source": "Coca-Cola Q4 2025 release (calculated)"
+      }
+    },
+    {
+      "narration": "That's the biggest reveal in Coca-Cola's whole model. The closer the company gets to the physical drink, the less money it makes. Selling the recipe is a fifty-nine cent dollar. Owning the factory is a seven cent dollar. Which explains the strategy of the last decade: sell the factories, keep the recipe. If you like seeing the hidden forces behind everyday prices like this, that's what we do here on Price Tag Physics every week, so it's worth subscribing.",
+      "visuals": [
+        "recipe notebook pages",
+        "factory gates exterior",
+        "soda bottles shelf"
+      ],
+      "images": [
+        "commons:World of Coca-Cola Atlanta"
+      ],
+      "callouts": [
+        {
+          "at": "a fifty-nine cent dollar",
+          "text": "59¢",
+          "label": "profit per $1, Latin America"
+        },
+        {
+          "at": "a seven cent dollar",
+          "text": "7¢",
+          "label": "profit per $1, own bottlers"
+        }
+      ]
+    },
+    {
+      "chapter": "Selling the factories",
+      "narration": "And Coca-Cola is still selling. In twenty twenty-five it sold a forty percent stake in its Indian bottling business for about one point three billion dollars. It sold its stake in America's largest bottler, Coca-Cola Consolidated, for two point four billion. And it agreed to sell its African bottling operations to Coca-Cola H B C, a deal it expects to close by the end of twenty twenty-six. Fewer trucks, fewer factories, fewer drivers on the payroll.",
+      "visuals": [
+        "factory exterior aerial",
+        "truck fleet parking",
+        "handshake business meeting"
+      ],
+      "images": [
+        "commons:Hindustan Coca-Cola Beverages",
+        "commons:Coca-Cola Consolidated"
+      ],
+      "callouts": [
+        {
+          "at": "one point three billion",
+          "text": "$1.3 billion",
+          "label": "40% of Indian bottling, 2025"
+        },
+        {
+          "at": "two point four billion",
+          "text": "$2.4 billion",
+          "label": "Coca-Cola Consolidated stake"
+        }
+      ]
+    },
+    {
+      "narration": "But selling a bottler doesn't mean walking away. Coca-Cola often keeps a minority stake. It owns almost a fifth of Coca-Cola Europacific Partners, the bottler for much of Western Europe, and more than a quarter of Mexico's Coca-Cola FEMSA. Those stakes paid off: in twenty twenty-five, its share of their profits, called equity income, was two point oh billion dollars. So the bottlers buy its concentrate, and then hand it a slice of their own profit too.",
+      "visuals": [
+        "european city street",
+        "mexico city street",
+        "drinks fridge shop"
+      ],
+      "images": [
+        "commons:Coca-Cola Europacific Partners",
+        "commons:Coca-Cola FEMSA"
+      ],
+      "callouts": [
+        {
+          "at": "two point oh billion",
+          "text": "$2.0 billion",
+          "label": "equity income, 2025"
+        }
+      ]
+    },
+    {
+      "chapter": "Where the profit goes",
+      "narration": "Put it all together and the result is one of the most profitable consumer businesses on Earth. In twenty twenty-five, Coca-Cola had forty-seven point nine billion dollars of revenue. Sixty-one point six percent of that was left after the cost of making the product. Operating profit was thirteen point eight billion dollars. And after tax and those bottler stakes, net income came to thirteen point one billion.",
+      "visuals": [
+        "office skyline atlanta",
+        "soda cans production line",
+        "glass office building"
+      ],
+      "images": [
+        "commons:Coca-Cola headquarters Atlanta"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Coca-Cola's 2025 in three numbers",
+        "subtitle": "US dollars",
+        "labels": [
+          "Revenue",
+          "Operating profit",
+          "Net income"
+        ],
+        "values": [
+          47.9,
+          13.8,
+          13.1
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Net income",
+        "source": "Coca-Cola Q4 2025 release"
+      },
+      "callouts": [
+        {
+          "at": "Sixty-one point six percent",
+          "text": "61.6%",
+          "label": "gross margin, 2025"
+        }
+      ]
+    },
+    {
+      "narration": "Some of that money goes back into the brand. Coca-Cola spent five point four billion dollars on advertising in twenty twenty-five, because a concentrate is only worth something if people ask for it by name. And a lot goes to shareholders. The company paid eight point eight billion dollars in dividends last year, and in twenty twenty-six it raised its dividend for the sixty-fourth year in a row.",
+      "visuals": [
+        "billboard city night",
+        "holiday lights street",
+        "family dinner table"
+      ],
+      "images": [
+        "commons:Coca-Cola billboard",
+        "commons:Coca-Cola Christmas truck"
+      ],
+      "callouts": [
+        {
+          "at": "five point four billion",
+          "text": "$5.4 billion",
+          "label": "advertising, 2025"
+        },
+        {
+          "at": "eight point eight billion",
+          "text": "$8.8 billion",
+          "label": "dividends paid, 2025"
+        },
+        {
+          "at": "sixty-fourth year",
+          "text": "64 years",
+          "label": "of dividend increases"
+        }
+      ]
+    },
+    {
+      "narration": "One of the biggest receivers is Berkshire Hathaway. It finished buying its four hundred million Coca-Cola shares in nineteen ninety-four, for about one point three billion dollars in total. At this year's dividend of two dollars twelve per share, those same shares now pay roughly eight hundred and forty-eight million dollars a year. Every year. Without buying a single extra share.",
+      "visuals": [
+        "omaha city skyline",
+        "stock certificate paper",
+        "calendar pages turning"
+      ],
+      "images": [
+        "commons:Kiewit Plaza Omaha"
+      ],
+      "callouts": [
+        {
+          "at": "four hundred million Coca-Cola",
+          "text": "400 million",
+          "label": "shares held by Berkshire"
+        },
+        {
+          "at": "two dollars twelve",
+          "text": "$2.12",
+          "label": "dividend per share, 2026"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Berkshire's Coca-Cola stake",
+        "subtitle": "400 million shares",
+        "labels": [
+          "Total cost (by 1994)",
+          "Dividends per year (2026)"
+        ],
+        "values": [
+          1300,
+          848
+        ],
+        "prefix": "$",
+        "suffix": " million",
+        "decimals": 0,
+        "highlight": "Dividends per year (2026)",
+        "source": "Berkshire Hathaway letter; Coca-Cola"
+      }
+    },
+    {
+      "chapter": "Can it last?",
+      "narration": "So is this machine unbreakable? Not quite. Look at twenty twenty-five closely. Revenue grew two percent, but the number of cases sold didn't grow at all. Most of the growth came from charging more, with price and mix up four percent. Coca-Cola's own annual report warns that higher prices could hurt the affordability of its drinks. You can only raise the price of a fizzy drink so many times before people switch, or just drink water.",
+      "visuals": [
+        "supermarket price tags",
+        "shopper checking receipt",
+        "water bottle drinking"
+      ],
+      "images": [
+        "commons:Coca-Cola supermarket shelf"
+      ],
+      "callouts": [
+        {
+          "at": "Revenue grew two percent",
+          "text": "+2%",
+          "label": "revenue growth, 2025"
+        },
+        {
+          "at": "up four percent",
+          "text": "+4%",
+          "label": "price/mix, 2025"
+        }
+      ]
+    },
+    {
+      "narration": "And not every bet works. In twenty twenty-five Coca-Cola wrote down nine hundred and sixty million dollars on BODYARMOR, the sports drink it took full control of in twenty twenty-one. A brand you buy is not the same as a brand people ask for by name. That's the risk in every acquisition: you pay up front for growth that may never arrive. But the core machine is far from broken, and this year proves it.",
+      "visuals": [
+        "sports drink bottles",
+        "athlete drinking bottle",
+        "supermarket drinks aisle"
+      ],
+      "images": [
+        "commons:BodyArmor sports drink"
+      ],
+      "callouts": [
+        {
+          "at": "nine hundred and sixty million",
+          "text": "$960 million",
+          "label": "BODYARMOR write-down, 2025"
+        }
+      ]
+    },
+    {
+      "narration": "In twenty twenty-six the volume came back. In the third quarter, under new CEO Henrique Braun, who took over from James Quincey in March, unit case volume grew five percent. Revenue rose seven percent to thirteen point four billion dollars. And the company now expects at least thirteen billion dollars of free cash flow this year. Not bad for a business that, a century ago, couldn't raise its price by a single cent.",
+      "visuals": [
+        "supermarket drinks aisle",
+        "people drinking soda",
+        "office skyline atlanta"
+      ],
+      "images": [
+        "commons:Coca-Cola cans",
+        "commons:Coca-Cola headquarters Atlanta"
+      ],
+      "callouts": [
+        {
+          "at": "grew five percent",
+          "text": "+5%",
+          "label": "volume, Q3 2026"
+        },
+        {
+          "at": "thirteen point four billion",
+          "text": "$13.4 billion (+7%)",
+          "label": "revenue, Q3 2026"
+        },
+        {
+          "at": "at least thirteen billion",
+          "text": "$13.0 billion+",
+          "label": "free cash flow guidance, 2026"
+        }
+      ]
+    },
+    {
+      "narration": "So here's the full circle. A deal made in eighteen ninety-nine locked Coca-Cola's price at a nickel for seventy years and almost broke the company. But it also taught Coca-Cola where the real money is: not in the bottle, but in the thing that goes inside it. Now I want to hear from you. If a Coke went up another fifty cents, would you still buy it? Tell me in the comments. And next, we'll look at another everyday price that hides a much bigger business.",
+      "visuals": [
+        "soda bottle condensation",
+        "people toasting drinks",
+        "vintage soda fountain"
+      ],
+      "images": [
+        "commons:Coca-Cola glass bottle"
+      ],
+      "callouts": [
+        {
+          "at": "in eighteen ninety-nine",
+          "text": "1899",
+          "label": "the deal that started it all"
+        },
+        {
+          "at": "another fifty cents",
+          "text": "+50¢",
+          "label": "would you still buy it?"
+        }
+      ]
+    }
+  ],
+  "fallback_images": [
+    "commons:Coca-Cola glass bottle",
+    "commons:Coca-Cola cans",
+    "commons:Coca-Cola headquarters Atlanta",
+    "commons:World of Coca-Cola Atlanta",
+    "commons:Coca-Cola delivery truck",
+    "commons:Coca-Cola bottling plant",
+    "commons:Vintage Coca-Cola vending machine",
+    "commons:Coca-Cola supermarket shelf",
+    "commons:Coca-Cola Christmas truck",
+    "commons:Vintage Coca-Cola sign"
+  ],
+  "sources": [
+    "The Coca-Cola Company, Form 10-K for fiscal year 2025 (filed February 2026): concentrate vs finished product operations, servings per day, unit case volume, employees, advertising expense, equity method investments, refranchising, risk factors",
+    "The Coca-Cola Company, 'Coca-Cola Reports Fourth Quarter and Full Year 2025 Results', February 10, 2026 (Form 8-K Exhibit 99.1, incl. operating segment tables)",
+    "The Coca-Cola Company, 'Coca-Cola Reports Third Quarter 2026 Results and Raises Full Year Guidance', October 27, 2026",
+    "The Coca-Cola Company, 'Board of Directors ... Approves 64th Consecutive Annual Dividend Increase', February 19, 2026",
+    "The Coca-Cola Company, 'The Coca-Cola Company Announces CEO Succession Plan', December 10, 2025",
+    "NPR Planet Money, 'Why Coke Cost A Nickel For 70 Years', November 15, 2012",
+    "Berkshire Hathaway, 2022 Letter to Shareholders (Coca-Cola stake: 400 million shares, $1.3 billion cost, completed 1994)",
+    "Segment operating margins calculated from Coca-Cola's reported 2025 segment net operating revenues and operating income"
+  ],
+  "shorts": [
+    {
+      "title": "A Coke cost 5 cents for over 70 years",
+      "headline": "5 cents. For 70 years. Here's why.",
+      "narration": "From eighteen eighty-six until about nineteen fifty-nine, a bottle of Coca-Cola cost five cents. Wars, the Depression, nothing moved it. Why? In eighteen ninety-nine, Coca-Cola let two lawyers bottle its drink and promised them the syrup at a fixed price. Forever. So the only way to earn more was to sell more, and keep Coke cheap. Then vending machines took a single coin: a nickel. Coca-Cola even asked the US Treasury for a seven and a half cent coin. The answer was no.",
+      "visuals": [
+        "vintage soda fountain",
+        "old glass bottles",
+        "vintage vending machine"
+      ],
+      "images": [
+        "commons:Coca-Cola glass bottle",
+        "commons:Vintage Coca-Cola vending machine",
+        "commons:Vintage Coca-Cola sign"
+      ],
+      "callouts": [
+        {
+          "at": "cost five cents",
+          "text": "5¢",
+          "label": "1886 to ~1959"
+        },
+        {
+          "at": "In eighteen ninety-nine",
+          "text": "1899",
+          "label": "the fixed-price syrup deal"
+        },
+        {
+          "at": "seven and a half cent",
+          "text": "7.5¢",
+          "label": "the coin Coca-Cola wanted"
+        }
+      ]
+    },
+    {
+      "title": "Coca-Cola earns more by NOT making Coke",
+      "headline": "The less Coke it makes, the more it earns",
+      "narration": "Coca-Cola mostly doesn't make the Coke you drink. It sells concentrate to independent bottlers, who do the expensive part: factories, trucks, fridges. And look at what that does to profit. In twenty twenty-five, its Latin America business, run through independent bottlers, kept fifty-nine cents of operating profit from every dollar of revenue. The bottlers Coca-Cola still owns itself? About seven cents. So the company keeps selling its factories, and keeping the recipe.",
+      "visuals": [
+        "bottling plant conveyor",
+        "delivery truck city",
+        "syrup tank factory"
+      ],
+      "images": [
+        "commons:Coca-Cola bottling line",
+        "commons:Coca-Cola delivery truck",
+        "commons:Coca-Cola cans"
+      ],
+      "callouts": [
+        {
+          "at": "fifty-nine cents",
+          "text": "59¢",
+          "label": "profit per $1, Latin America"
+        },
+        {
+          "at": "About seven cents",
+          "text": "7¢",
+          "label": "profit per $1, own bottlers"
+        }
+      ]
+    },
+    {
+      "title": "A $1.3 billion Coke bet now pays $848M a year",
+      "headline": "$1.3 billion in. $848 million a year out.",
+      "narration": "By nineteen ninety-four, Berkshire Hathaway had bought four hundred million shares of Coca-Cola for about one point three billion dollars. It hasn't bought more since. But Coca-Cola has raised its dividend for sixty-four years in a row, and in twenty twenty-six it pays two dollars twelve per share. So those same shares now pay Berkshire roughly eight hundred and forty-eight million dollars. Every single year. Most of the original price, back in cash, annually.",
+      "visuals": [
+        "omaha city skyline",
+        "soda cans production line",
+        "calendar pages turning"
+      ],
+      "images": [
+        "commons:Coca-Cola cans",
+        "commons:Kiewit Plaza Omaha",
+        "commons:Coca-Cola headquarters Atlanta"
+      ],
+      "callouts": [
+        {
+          "at": "four hundred million shares",
+          "text": "400 million",
+          "label": "Coca-Cola shares"
+        },
+        {
+          "at": "one point three billion",
+          "text": "$1.3 billion",
+          "label": "total cost"
+        },
+        {
+          "at": "eight hundred and forty-eight million",
+          "text": "$848 million",
+          "label": "dividends per year, 2026"
+        }
+      ]
+    }
+  ]
+}
