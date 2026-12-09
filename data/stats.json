@@ -1,5 +1,5 @@
 {
-  "taken": "2026-12-08T18:34:28.304939+00:00",
+  "taken": "2026-12-09T10:36:47.635212+00:00",
   "channel": {
     "viewCount": "1579",
     "subscriberCount": "1",
@@ -28,7 +28,7 @@
       "likes": 0,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 2.7,
+      "views_per_day": 2.4,
       "subs_per_1k_views": 0.0
     },
     {
@@ -51,7 +51,7 @@
       "likes": 0,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 7.0,
+      "views_per_day": 6.3,
       "subs_per_1k_views": 0.0
     },
     {
@@ -74,7 +74,7 @@
       "likes": 0,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 2.7,
+      "views_per_day": 2.4,
       "subs_per_1k_views": 0.0
     },
     {
@@ -94,10 +94,10 @@
       "averageViewPercentage": 38.07,
       "subscribersGained": 0,
       "subscribersLost": 0,
-      "likes": 1,
+      "likes": 0,
       "shares": 0,
       "is_short": false,
-      "views_per_day": 0.8,
+      "views_per_day": 0.7,
       "subs_per_1k_views": 0.0
     },
     {
@@ -120,7 +120,7 @@
       "likes": 1,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 5.9,
+      "views_per_day": 5.6,
       "subs_per_1k_views": 0.0
     },
     {
@@ -143,7 +143,7 @@
       "likes": 6,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 106.1,
+      "views_per_day": 100.6,
       "subs_per_1k_views": 0.0
     },
     {
@@ -166,7 +166,7 @@
       "likes": 1,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 8.5,
+      "views_per_day": 8.1,
       "subs_per_1k_views": 0.0
     },
     {
@@ -180,16 +180,16 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 1,
-      "views": 28,
-      "estimatedMinutesWatched": 46,
-      "averageViewDuration": 119,
-      "averageViewPercentage": 23.7,
+      "views": 30,
+      "estimatedMinutesWatched": 60,
+      "averageViewDuration": 143,
+      "averageViewPercentage": 28.48,
       "subscribersGained": 0,
       "subscribersLost": 0,
-      "likes": 2,
+      "likes": 1,
       "shares": 0,
       "is_short": false,
-      "views_per_day": 2.3,
+      "views_per_day": 2.2,
       "subs_per_1k_views": 0.0
     }
   ]
