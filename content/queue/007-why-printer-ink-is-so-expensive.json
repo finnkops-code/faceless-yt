@@ -1,0 +1,670 @@
+{
+  "slug": "007-why-printer-ink-is-so-expensive",
+  "title": "Why Printer Ink Costs 7x More Than Champagne",
+  "title_options": [
+    "Why Printer Ink Costs 7x More Than Champagne",
+    "HP's Printers Out-Earn Its Laptops. Blame the Ink",
+    "Your Printer Is Bait. The Ink Is the Business"
+  ],
+  "growth_notes": "Stats (snapshot 08-12-2026, stats job working again): 1 subscriber, 1,579 views, 8 public videos. Only Costco and Amazon long-form are public; McDonald's (003), Starbucks (004), Spotify (005) and Coca-Cola (006) are still waiting as GitHub releases, so their tests are unmeasured. Long-form: Costco 2.3 views/day, 23.7% avg view; Amazon 0.8 views/day, 38.1% avg view. Shorts carry the channel: 'Why Costco's $1.50 hot dog never gets more expensive' = 106.1 views/day (1,289 views, 52.5% viewed), 12x the next Short. Costco Shorts hold 69-71% avg view; all three Amazon Shorts sit at 12-15% avg view and 3-7 views/day. Subs per 1k = 0 everywhere. Reading: viewers respond to an everyday thing they personally pay for + a price that feels wrong (the hot dog), and switch off at abstract corporate mechanics (Amazon ads/3P sellers). So this video starts from a price every viewer has felt (ink cartridges) and only then reveals the company mechanism (HP printing out-earns PCs). Kept: paradox + number inside 15 s, first chart ~1:10, subscribe line right after the biggest reveal (printing vs PC profit), closing question + tease. ONE thing tested: topic type. First 'hidden industry / why is X so expensive' video (product-first, searchable question title) instead of 'how [brand] makes money'. Compare views/day, CTR and avg view % in the first 7 days against Costco/Amazon and 003-006 once uploaded. Shorts: Short 1 (ink vs champagne) is closest to the hot-dog winner (everyday item, absurd price) and publishes first; Short 2 tests a pure company paradox; Short 3 tests a conflict/'your device works against you' angle we have not tried.",
+  "pinned_comment": "Official ink, third-party ink, or did you give up printing altogether? And which everyday 'cheap device, expensive refill' should we break down next?",
+  "description": "Official printer ink can cost more than seven times as much as Dom Pérignon champagne per millilitre (Which?, 2022). We break down why printer ink is so expensive using HP's fiscal 2026 results: printing earned $3.1 billion in operating profit on $16.5 billion of sales, more than HP's $44 billion PC business, thanks to $10.8 billion of ink and toner. The razor-and-blades model, Dynamic Security firmware, the fines, Instant Ink subscriptions, and whether it can last.",
+  "tags": [
+    "printer ink",
+    "why is printer ink so expensive",
+    "printer ink cost",
+    "hp ink",
+    "hp printer",
+    "hp instant ink",
+    "dynamic security",
+    "third party ink cartridges",
+    "razor and blades business model",
+    "printer ink more expensive than champagne",
+    "hp earnings 2026",
+    "how companies make money",
+    "business explained",
+    "price tag physics"
+  ],
+  "category_id": "27",
+  "thumbnail": {
+    "text": "YOUR PRINTER IS BAIT",
+    "highlight": "BAIT",
+    "photo_query": "inkjet printer ink cartridge",
+    "variants": [
+      {
+        "style": "number",
+        "number": "$29.6 MILLION",
+        "label": "HP ink & toner sales per day"
+      },
+      {
+        "style": "band",
+        "text": "HP'S PRINTERS OUT-EARN ITS PCS",
+        "highlight": "OUT-EARN"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "chapter": "More than champagne",
+      "narration": "Somewhere in your home there's probably a liquid that costs more than champagne. Not perfume. Not medicine. Printer ink. In twenty twenty-two, the consumer group Which? priced an official Epson ink set at one pound seventy-eight per millilitre. A bottle of Dom Pérignon worked out at twenty-four pence per millilitre. That makes the ink more than seven times as expensive as one of the most famous champagnes on earth. And this isn't one greedy brand or a pricing mistake. It's a business model so powerful that at HP, the printers now out-earn the computers.",
+      "visuals": [
+        "printer printing paper",
+        "champagne bottle pouring",
+        "ink drops water"
+      ],
+      "images": [
+        "commons:Inkjet printer cartridge",
+        "commons:Champagne bottle"
+      ],
+      "callouts": [
+        {
+          "at": "one pound seventy-eight",
+          "text": "£1.78 per ml",
+          "label": "official Epson ink, Which? 2022"
+        },
+        {
+          "at": "twenty-four pence per",
+          "text": "24p per ml",
+          "label": "Dom Pérignon champagne"
+        },
+        {
+          "at": "more than seven times",
+          "text": "7×",
+          "label": "ink vs champagne, per ml"
+        }
+      ]
+    },
+    {
+      "title_card": "The printer is the bait. The ink is the catch.",
+      "kicker": "The model",
+      "narration": "Here's what we're going to untangle. Why a machine packed with motors, sensors and a Wi-Fi chip can cost less than the little plastic boxes it drinks. How one company turned those boxes into a profit engine bigger than its entire laptop empire. Why your printer sometimes refuses ink that works perfectly well. And whether the whole system is finally starting to crack. Let's start with the company that has perfected it.",
+      "visuals": [
+        "office printer paper",
+        "ink cartridge",
+        "printer circuit board"
+      ],
+      "images": [
+        "commons:HP inkjet printer"
+      ]
+    },
+    {
+      "chapter": "Two businesses, one company",
+      "narration": "HP closed its fiscal year at the end of October twenty twenty-six. Total revenue: sixty point five billion dollars. Most of that is computers. Laptops, desktops and workstations brought in forty-four billion dollars. Printing brought in sixteen point five billion. So on paper, HP is a computer company with a printer side business. Its computers sell almost three times as much. Now look at what's left once the costs are paid.",
+      "visuals": [
+        "laptop keyboard typing",
+        "office desk computer",
+        "printer printing paper"
+      ],
+      "images": [
+        "commons:HP Inc headquarters Palo Alto",
+        "commons:HP laptop"
+      ],
+      "callouts": [
+        {
+          "at": "sixty point five billion",
+          "text": "$60.5 billion",
+          "label": "HP revenue, fiscal 2026"
+        },
+        {
+          "at": "almost three times as",
+          "text": "2.7×",
+          "label": "PC sales vs printing sales"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "HP revenue, fiscal 2026",
+        "subtitle": "Year ended October 31, 2026",
+        "labels": [
+          "Computers",
+          "Printing"
+        ],
+        "values": [
+          44.0,
+          16.5
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Printing",
+        "source": "HP Inc. Q4 FY2026 earnings release"
+      }
+    },
+    {
+      "narration": "The computer business turned all those sales into one point nine billion dollars of operating profit. The much smaller printing business turned its sales into three point one billion. For every hundred dollars of printing HP sells, it keeps about eighteen dollars sixty in profit. For every hundred dollars of computers, about four dollars forty. The smaller business makes roughly sixty percent more money than the bigger one.",
+      "visuals": [
+        "laptop assembly factory",
+        "printer printing paper",
+        "office printer"
+      ],
+      "images": [
+        "commons:HP OfficeJet printer"
+      ],
+      "callouts": [
+        {
+          "at": "about eighteen dollars sixty",
+          "text": "$18.60",
+          "label": "profit per $100 of printing"
+        },
+        {
+          "at": "about four dollars forty",
+          "text": "$4.40",
+          "label": "profit per $100 of computers"
+        },
+        {
+          "at": "roughly sixty percent more",
+          "text": "+60%",
+          "label": "printing profit vs PC profit"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Operating profit, fiscal 2026",
+        "subtitle": "Segment earnings from operations",
+        "labels": [
+          "Computers",
+          "Printing"
+        ],
+        "values": [
+          1.9,
+          3.1
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Printing",
+        "source": "HP Inc. Q4 FY2026 earnings release"
+      }
+    },
+    {
+      "chapter": "Where the money hides",
+      "narration": "And inside printing, one line does almost all the heavy lifting. HP calls it supplies: ink, toner and the other things a printer consumes. Supplies alone brought in ten point eight billion dollars last year. That's nearly two-thirds of all printing revenue. It works out to about twenty-nine point six million dollars of ink and toner, every single day. The consumer printers sitting in people's homes brought in just one point one billion.",
+      "visuals": [
+        "ink cartridge",
+        "toner cartridge printer",
+        "paper stack office"
+      ],
+      "images": [
+        "commons:HP ink cartridges",
+        "commons:Toner cartridge"
+      ],
+      "callouts": [
+        {
+          "at": "nearly two-thirds of",
+          "text": "65%",
+          "label": "supplies share of printing revenue"
+        },
+        {
+          "at": "twenty-nine point six million",
+          "text": "$29.6 million",
+          "label": "ink & toner sales per day"
+        }
+      ],
+      "chart": {
+        "type": "hbar",
+        "title": "HP printing revenue, fiscal 2026",
+        "labels": [
+          "Supplies (ink, toner)",
+          "Commercial printing",
+          "Consumer printing"
+        ],
+        "values": [
+          10.8,
+          4.6,
+          1.1
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Supplies (ink, toner)",
+        "source": "HP Inc. Q4 FY2026 earnings release"
+      }
+    },
+    {
+      "narration": "If you like seeing the hidden machinery behind everyday prices, that's what Price Tag Physics does every week. But a business this lopsided only works if one thing stays true: once you own the printer, you have to keep buying the ink. Not once. For years. And keeping that promise has pushed the printer industry into some very strange decisions, including one that HP's own customers took to court.",
+      "visuals": [
+        "printer printing paper",
+        "calendar pages",
+        "ink cartridge"
+      ],
+      "images": [
+        "commons:Inkjet printer printhead"
+      ]
+    },
+    {
+      "chapter": "The razor and the blade",
+      "narration": "Economists call this the razor-and-blades model. Sell the device cheaply, then earn your money on the refills, again and again, for as long as the customer owns it. HP doesn't publish the profit on a single printer. But its chief executive, Enrique Lores, described the logic plainly in a CNBC interview in January twenty twenty-four. Every time a customer buys a printer, he said, it's an investment for HP. And if that customer doesn't print enough, or doesn't use HP's supplies, it's a bad investment.",
+      "visuals": [
+        "razor blades",
+        "shaving razor",
+        "printer box"
+      ],
+      "images": [
+        "commons:Safety razor and blades",
+        "commons:HP Envy printer"
+      ],
+      "callouts": [
+        {
+          "at": "in January twenty twenty-four",
+          "text": "Jan 2024",
+          "label": "HP's CEO on CNBC"
+        }
+      ]
+    },
+    {
+      "narration": "Think about how you actually buy a printer. You compare the price on the box, a number you see once, in a shop or on a product page. The cost of ink arrives later, in small payments you barely remember, spread across years. So the shelf rewards the cheapest machine, and the real bill hides in the cartridges. That's how a set of cartridges can end up costing a big chunk of what the whole printer did. You're not really paying for the liquid. You're paying back the discount on the machine.",
+      "visuals": [
+        "electronics store shelf",
+        "printer box",
+        "online shopping laptop"
+      ],
+      "images": [
+        "commons:Printer ink cartridges shop"
+      ]
+    },
+    {
+      "chapter": "The cheap ink problem",
+      "narration": "But there's a catch. If ink is that profitable, someone will make it cheaper. Independent companies sell compatible and refilled cartridges for a fraction of the price. In Which?'s twenty twenty-two investigation, a household replacing that Epson ink set three times a year would pay over three hundred and thirty pounds. A third-party ink that still printed well cost under one hundred and forty pounds for the same three sets. That's a saving of more than one hundred and eighty pounds a year.",
+      "visuals": [
+        "ink cartridge refill",
+        "syringe ink refill",
+        "printer printing photo"
+      ],
+      "images": [
+        "commons:Compatible ink cartridges",
+        "commons:Ink refill kit"
+      ],
+      "callouts": [
+        {
+          "at": "more than one hundred and eighty",
+          "text": "£180+",
+          "label": "saved per year with third-party ink"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Three ink sets for one year",
+        "subtitle": "Epson WF-3820, Which? 2022",
+        "labels": [
+          "Official ink (over)",
+          "Third-party (under)"
+        ],
+        "values": [
+          330,
+          140
+        ],
+        "prefix": "£",
+        "suffix": "",
+        "decimals": 0,
+        "highlight": "Official ink (over)",
+        "source": "Which?, September 2022"
+      }
+    },
+    {
+      "narration": "And the quality? In Which?'s survey, only four percent of inkjet owners said a third-party cartridge wouldn't work in their printer. In earlier lab tests, Which? found the best third-party inks came very close to branded ink. And yet nearly half of the members it surveyed still bought the expensive official cartridges. Part of that is habit, and fear of damaging the printer. But part of it comes down to a piece of software most owners never chose to install.",
+      "visuals": [
+        "printer printing photo",
+        "person reading document",
+        "printer control panel"
+      ],
+      "images": [
+        "commons:Inkjet printer output"
+      ],
+      "callouts": [
+        {
+          "at": "only four percent",
+          "text": "4%",
+          "label": "said third-party ink didn't work"
+        },
+        {
+          "at": "nearly half of",
+          "text": "49%",
+          "label": "still buy branded ink"
+        }
+      ]
+    },
+    {
+      "chapter": "The firmware",
+      "narration": "HP calls it Dynamic Security. It's code inside some HP printers that checks the chip on every cartridge. In twenty sixteen, HP pushed out a firmware update to OfficeJet printers that switched it on. Owners who had been happily using cheaper third-party cartridges suddenly found their printer refusing them. They hadn't changed anything. Their printer had simply been told, remotely, to reject ink it didn't recognise. For HP, that was protecting quality. For many customers, it felt like their own machine had changed sides.",
+      "visuals": [
+        "printer control panel",
+        "circuit board chip",
+        "software update screen"
+      ],
+      "images": [
+        "commons:HP OfficeJet Pro printer"
+      ],
+      "callouts": [
+        {
+          "at": "In twenty sixteen",
+          "text": "2016",
+          "label": "Dynamic Security update"
+        }
+      ]
+    },
+    {
+      "narration": "Regulators noticed. In twenty twenty, Italy's competition authority fined HP ten million euros for misleading and aggressive practices. It found HP hadn't properly told buyers that its printers could refuse non-original cartridges, and that HP had used cartridge data to deny warranty repairs. In the United States, HP settled a class action over Dynamic Security for one point five million dollars. In Europe, it agreed to a compensation fund of up to one point three five million. In none of these settlements did HP admit wrongdoing.",
+      "visuals": [
+        "courthouse columns",
+        "gavel courtroom",
+        "document signing"
+      ],
+      "images": [
+        "commons:Palazzo Italia Rome",
+        "commons:Courthouse exterior"
+      ],
+      "callouts": [
+        {
+          "at": "ten million euros",
+          "text": "€10 million",
+          "label": "Italy fine, December 2020"
+        },
+        {
+          "at": "one point five million",
+          "text": "$1.5 million",
+          "label": "US class action, 2019"
+        },
+        {
+          "at": "one point three five",
+          "text": "$1.35 million",
+          "label": "EU compensation fund, 2022"
+        }
+      ]
+    },
+    {
+      "title_card": "Every fine combined: about half a day of ink sales.",
+      "kicker": "The math",
+      "narration": "Now put those numbers next to the ink business itself. HP's supplies sell close to thirty million dollars every day. Every penalty and settlement we just listed, added together, comes to about half of one day's sales. HP argues the chips protect customers from counterfeit cartridges and keep printers secure, and its annual report says non-original supplies can offer lower print quality and reliability. Critics say the security mostly protects the margin. Either way, the math explains why the chips stayed.",
+      "visuals": [
+        "ink cartridge",
+        "printer printing paper",
+        "calculator desk"
+      ],
+      "images": [
+        "commons:HP ink cartridges"
+      ],
+      "callouts": [
+        {
+          "at": "close to thirty million",
+          "text": "$29.6 million",
+          "label": "HP supplies sales per day"
+        },
+        {
+          "at": "about half of one",
+          "text": "≈ ½ day",
+          "label": "of HP ink & toner sales"
+        }
+      ]
+    },
+    {
+      "chapter": "Subscribe to your ink",
+      "narration": "So HP has been building a softer lock. Instead of selling you cartridges, it sells a subscription. With Instant Ink, your printer reports its own ink levels, and new cartridges arrive in the post before you run out. You pay a monthly fee for a number of pages, not for millilitres of ink. In late twenty twenty-three, HP's then finance chief, Marie Myers, said subscribers were worth about twenty percent more to the company, because it was locking the customer into a longer relationship.",
+      "visuals": [
+        "mailbox package delivery",
+        "printer printing paper",
+        "cardboard box doorstep"
+      ],
+      "images": [
+        "commons:HP Instant Ink cartridge"
+      ],
+      "callouts": [
+        {
+          "at": "late twenty twenty-three",
+          "text": "Late 2023",
+          "label": "HP's CFO, investor remarks"
+        },
+        {
+          "at": "about twenty percent more",
+          "text": "+20%",
+          "label": "value of a subscriber"
+        }
+      ]
+    },
+    {
+      "narration": "Enrique Lores has said HP's long-term objective is to make printing a subscription. In twenty twenty-four it went a step further with the All-In Plan, where you don't even buy the printer: you rent it, with ink and support bundled into one monthly payment. For customers, it can be convenient, and HP says Instant Ink can save up to fifty percent on ink. For HP, it turns a one-off sale into a monthly bill, which is the most predictable kind of revenue a company can have.",
+      "visuals": [
+        "monthly calendar",
+        "printer home office",
+        "credit card payment"
+      ],
+      "images": [
+        "commons:HP printer home office"
+      ],
+      "callouts": [
+        {
+          "at": "In twenty twenty-four",
+          "text": "2024",
+          "label": "HP All-In Plan launches"
+        },
+        {
+          "at": "up to fifty percent",
+          "text": "up to 50%",
+          "label": "HP's claimed Instant Ink saving"
+        }
+      ]
+    },
+    {
+      "chapter": "Can it last?",
+      "narration": "But the ink machine is slowing down. HP's supplies revenue slipped one percent in fiscal twenty twenty-six. People simply print less than they used to: tickets, statements and homework have moved to screens. Rival printers now come with large refillable tanks, where ink is poured in from cheap bottles instead of chipped cartridges, and HP's own annual report flags customers shifting to those big-tank printers as a risk. And consumer groups keep calling for regulators to look closer.",
+      "visuals": [
+        "phone boarding pass",
+        "ink bottle refill",
+        "paperless office tablet"
+      ],
+      "images": [
+        "commons:Ink tank printer",
+        "commons:Printer ink bottle"
+      ],
+      "callouts": [
+        {
+          "at": "slipped one percent",
+          "text": "−1%",
+          "label": "HP supplies revenue, FY2026"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "HP supplies revenue",
+        "subtitle": "Ink and toner, fiscal years",
+        "labels": [
+          "FY2025",
+          "FY2026"
+        ],
+        "values": [
+          10.9,
+          10.8
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "FY2026",
+        "source": "HP Inc. Q4 FY2026 earnings release"
+      }
+    },
+    {
+      "narration": "And yet the profit isn't shrinking. In the final quarter of fiscal twenty twenty-six, HP's printing business earned an operating margin of nineteen point seven percent. Its computers earned just three percent. Fewer pages, but each page more profitable, and more of them paid for by subscription. The bait is changing shape. The hook is still there. And as long as a cartridge is a recurring payment and a printer is a one-time one, the ink will keep costing more than champagne.",
+      "visuals": [
+        "printer printing paper",
+        "laptop keyboard typing",
+        "ink drops water"
+      ],
+      "images": [
+        "commons:HP OfficeJet printer"
+      ],
+      "callouts": [
+        {
+          "at": "nineteen point seven percent",
+          "text": "19.7%",
+          "label": "printing margin, Q4 FY2026"
+        },
+        {
+          "at": "just three percent",
+          "text": "3.0%",
+          "label": "PC margin, Q4 FY2026"
+        }
+      ]
+    },
+    {
+      "narration": "So the next time a set of cartridges costs nearly as much as the printer, you'll know what you're looking at. Not the price of ink, but the bill for a machine that was sold to you cheaply on purpose. Now I want to hear from you. Do you buy official ink, third-party ink, or have you given up printing altogether? Tell me in the comments. And next, we'll break down another everyday product where the thing you buy is only the bait.",
+      "visuals": [
+        "printer printing paper",
+        "ink cartridge",
+        "home office desk"
+      ],
+      "images": [
+        "commons:Inkjet printer cartridge"
+      ]
+    }
+  ],
+  "fallback_images": [
+    "commons:HP inkjet printer",
+    "commons:Inkjet printer cartridge",
+    "commons:HP ink cartridges",
+    "commons:Toner cartridge",
+    "commons:HP OfficeJet printer",
+    "commons:Laser printer",
+    "commons:Inkjet printer printhead",
+    "commons:HP Inc headquarters Palo Alto",
+    "commons:Ink tank printer"
+  ],
+  "sources": [
+    "HP Inc., Fiscal 2026 Full Year and Fourth Quarter Results, Form 8-K Exhibit 99.1 (Nov 24, 2026)",
+    "HP Inc., Form 10-K for fiscal year ended Oct 31, 2025",
+    "Which?, 'Which? calls for action over printer inks costing up to seven times more than Dom Pérignon champagne' (Sept 2022)",
+    "Which?, third-party printer ink tests (2021), via TechRadar",
+    "The Register, 'HP CEO: You're a bad investment if you don't buy HP supplies' (Jan 19, 2024; CNBC interview with Enrique Lores)",
+    "TechRadar / The Register, Marie Myers remarks on Instant Ink (Dec 2023)",
+    "Autorità Garante della Concorrenza e del Mercato, PS11144: HP fined €10 million (Dec 9, 2020)",
+    "HP Dynamic Security class action settlement notice, PR Newswire (Jan 7, 2019)",
+    "The Register, HP–Euroconsumers Dynamic Security settlement (Sept 13, 2022)"
+  ],
+  "shorts": [
+    {
+      "title": "Printer ink costs 7x more than champagne",
+      "headline": "Ink vs champagne: per millilitre",
+      "narration": "There's a liquid in your home that costs more than champagne. Printer ink. In twenty twenty-two, the consumer group Which? priced official Epson ink at one pound seventy-eight per millilitre. Dom Pérignon? Twenty-four pence per millilitre. The ink costs more than seven times as much. That's not an accident. Printer makers sell the machine cheaply and earn their money on refills, for years. Which? found one household could save over one hundred and eighty pounds a year with third-party ink. The printer was never the product. The ink is.",
+      "visuals": [
+        "printer printing paper",
+        "champagne bottle pouring",
+        "ink drops water"
+      ],
+      "images": [
+        "commons:Inkjet printer cartridge",
+        "commons:Champagne bottle"
+      ],
+      "callouts": [
+        {
+          "at": "one pound seventy-eight",
+          "text": "£1.78 per ml",
+          "label": "official Epson ink"
+        },
+        {
+          "at": "Twenty-four pence per",
+          "text": "24p per ml",
+          "label": "Dom Pérignon"
+        },
+        {
+          "at": "more than seven times",
+          "text": "7×",
+          "label": "ink vs champagne"
+        },
+        {
+          "at": "over one hundred and",
+          "text": "£180+",
+          "label": "saved per year"
+        }
+      ]
+    },
+    {
+      "title": "HP's printers make more profit than its PCs",
+      "headline": "The smaller business wins",
+      "narration": "HP's computer sales are almost three times its printing sales. So computers make more money, right? Wrong. Last year, HP's PCs brought in forty-four billion dollars and kept one point nine billion as operating profit. Printing brought in just sixteen and a half billion and kept three point one billion. The secret is ink and toner: ten point eight billion dollars of it, about two-thirds of all printing sales. HP's own boss has called every printer sale an investment. The ink is how that investment gets paid back.",
+      "visuals": [
+        "laptop keyboard typing",
+        "printer printing paper",
+        "ink cartridge"
+      ],
+      "images": [
+        "commons:HP inkjet printer",
+        "commons:HP ink cartridges",
+        "commons:HP laptop"
+      ],
+      "callouts": [
+        {
+          "at": "almost three times its",
+          "text": "2.7×",
+          "label": "PC sales vs printing"
+        },
+        {
+          "at": "forty-four billion dollars",
+          "text": "$44 billion",
+          "label": "PC revenue, FY2026"
+        },
+        {
+          "at": "sixteen and a half",
+          "text": "$16.5 billion",
+          "label": "printing revenue, FY2026"
+        },
+        {
+          "at": "ten point eight billion",
+          "text": "$10.8 billion",
+          "label": "ink & toner sales"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "at": "one point nine billion",
+        "title": "Operating profit, FY2026",
+        "labels": [
+          "Computers",
+          "Printing"
+        ],
+        "values": [
+          1.9,
+          3.1
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Printing",
+        "source": "HP Inc. earnings release"
+      }
+    },
+    {
+      "title": "Your printer can refuse ink that works",
+      "headline": "The update that blocked cheap ink",
+      "narration": "Your printer can refuse perfectly good ink. In twenty sixteen, HP pushed a firmware update to some OfficeJet printers. It switched on a feature called Dynamic Security, which checks the chip on every cartridge. Owners using cheaper third-party cartridges suddenly found them rejected. HP said it was about quality and security. Regulators weren't convinced. Italy fined HP ten million euros, and HP settled a US class action for one point five million dollars, without admitting wrongdoing. Small change, next to ink and toner sales of about twenty-nine point six million dollars a day.",
+      "visuals": [
+        "printer control panel",
+        "circuit board chip",
+        "gavel courtroom"
+      ],
+      "images": [
+        "commons:HP OfficeJet Pro printer",
+        "commons:HP ink cartridges"
+      ],
+      "callouts": [
+        {
+          "at": "In twenty sixteen",
+          "text": "2016",
+          "label": "the firmware update"
+        },
+        {
+          "at": "ten million euros",
+          "text": "€10 million",
+          "label": "Italy fine, 2020"
+        },
+        {
+          "at": "one point five million",
+          "text": "$1.5 million",
+          "label": "US settlement"
+        },
+        {
+          "at": "twenty-nine point six million",
+          "text": "$29.6 million",
+          "label": "HP ink & toner sales per day"
+        }
+      ]
+    }
+  ]
+}
