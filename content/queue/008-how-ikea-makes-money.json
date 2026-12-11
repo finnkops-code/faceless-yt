@@ -1,0 +1,650 @@
+{
+  "slug": "008-how-ikea-makes-money",
+  "title": "IKEA Doesn't Own IKEA. So Who Gets Paid?",
+  "title_options": [
+    "IKEA Doesn't Own IKEA. So Who Gets Paid?",
+    "Every IKEA Store Pays 3% to a Company You Don't Know",
+    "Why IKEA Sells Hot Dogs for Pocket Change"
+  ],
+  "growth_notes": "Stats (snapshot 10-12-2026): 1 subscriber, 1,580 views, still only 8 public videos. Only Costco and Amazon long-form are public; McDonald's (003), Starbucks (004), Spotify (005), Coca-Cola (006) and printer ink (007) are still waiting as GitHub releases, so none of their tests (cold open, second-person title, news timing, frozen-price title, topic type) can be measured yet. Long-form: Costco 2.1 views/day, 28.5% avg view; Amazon 0.6 views/day, 38.1% avg view. Shorts carry the channel: 'Why Costco's $1.50 hot dog never gets more expensive' = 90 views/day (1,289 views, 52.5% viewed); Costco Shorts hold 69-71% avg view; all three Amazon Shorts sit at 12-15% avg view. Subs per 1k = 0 everywhere. Reading: an everyday thing viewers personally buy + a price that feels wrong wins (the hot dog); abstract corporate mechanics (Amazon ads/3P) lose. So IKEA: an everyday purchase (KALLAX, meatballs, the pocket-change hot dog) with a fresh hook (FY26 results Oct-Dec 2026, big price cuts, sales stagnant) leading into the hidden mechanism (3% franchise fee + wholesale, foundation ownership). Kept: paradox + number inside 15 s, first chart ~1:30, subscribe line right after the 'earns money twice' reveal, closing question + tease. ONE thing tested: a title with NO number, a pure ownership paradox ('IKEA Doesn't Own IKEA. So Who Gets Paid?') vs the number titles of 002/004/006/007. Compare CTR and views/day in the first 7 days once the backlog is live. Shorts: Short 1 (pocket-change hot dog) mirrors the hot-dog winner and publishes first; Short 2 tests the ownership paradox; Short 3 tests a 'where the money goes' angle.",
+  "pinned_comment": "What's the one thing you ALWAYS end up buying at IKEA, even when you went in for something else? (Meatballs count.)",
+  "description": "The IKEA store you shop at doesn't own the IKEA name. Every franchisee pays Inter IKEA 3% of its net sales and buys its products wholesale from it: €1.32 billion in fees and €24.86 billion in goods in FY25. We follow your money from the KALLAX price cut and the pocket-change hot dog to the Dutch foundation that owns Ingka Group, using IKEA's FY26 results, and ask whether the model can last as sales stagnate.",
+  "tags": [
+    "ikea",
+    "how ikea makes money",
+    "ikea business model",
+    "who owns ikea",
+    "inter ikea",
+    "ingka group",
+    "ikea franchise",
+    "ikea meatballs",
+    "ikea hot dog",
+    "ikea price cuts 2026",
+    "ikea foundation",
+    "business explained",
+    "how companies make money",
+    "price tag physics"
+  ],
+  "category_id": "27",
+  "thumbnail": {
+    "text": "3% OF EVERY SALE",
+    "highlight": "3%",
+    "photo_query": "IKEA store exterior",
+    "variants": [
+      {
+        "style": "number",
+        "number": "€1.4 BILLION",
+        "label": "profit for the name's owner"
+      },
+      {
+        "style": "band",
+        "text": "FULL STOMACHS BUY MORE",
+        "highlight": "BUY MORE"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "chapter": "The shelf and the name",
+      "narration": "Buy a KALLAX shelf at IKEA in the Netherlands this year and it costs twenty-nine ninety-nine euros, down from thirty-nine ninety-nine. Here's the strange part. The company that sells you that shelf doesn't own the name IKEA. It doesn't own the design either. Every euro you spend at the checkout gets split, and a slice goes to a separate company you've probably never heard of. That company made one point four billion euros last year while running only a handful of stores. So who actually owns IKEA? And why are the meatballs so cheap?",
+      "visuals": [
+        "furniture store showroom",
+        "bookshelf living room",
+        "shopping cart store"
+      ],
+      "images": [
+        "commons:Kallax shelf",
+        "commons:IKEA store exterior"
+      ],
+      "callouts": [
+        {
+          "at": "twenty-nine ninety-nine euros",
+          "text": "€39.99 → €29.99",
+          "label": "KALLAX price, IKEA Netherlands"
+        },
+        {
+          "at": "one point four billion",
+          "text": "€1.4 billion",
+          "label": "Inter IKEA net result, FY26"
+        }
+      ]
+    },
+    {
+      "title_card": "Two companies. One name.",
+      "kicker": "The split",
+      "narration": "Behind the big blue box there are really two different businesses. One sells you furniture. The other owns the idea of IKEA and charges everyone for using it. Over the next few minutes we'll follow your money through both, find out why a company this big sells hot dogs for pocket change, and see where the profit finally ends up. Here's a hint: it isn't the stock market. Let's start with the bill.",
+      "visuals": [
+        "furniture store aisle",
+        "warehouse shelves boxes",
+        "checkout cashier store"
+      ],
+      "images": [
+        "commons:IKEA warehouse self-serve"
+      ]
+    },
+    {
+      "chapter": "Follow the receipt",
+      "narration": "In the year to the end of August twenty twenty-six, every IKEA store, website and app in the world together sold forty-three point eight billion euros of furniture, food and services. That came from nine hundred and thirteen million store visits across sixty-four markets. But look at the trend. Two years earlier, sales were forty-five point one billion. Then forty-four point six. Now forty-three point eight. The head of Inter IKEA put it bluntly in this year's report: sales have been stagnant for several years. Keep that in mind, because it explains a big gamble IKEA is making right now.",
+      "visuals": [
+        "furniture store showroom",
+        "shopping cart store",
+        "people shopping furniture"
+      ],
+      "images": [
+        "commons:IKEA showroom"
+      ],
+      "callouts": [
+        {
+          "at": "nine hundred and thirteen",
+          "text": "913 million",
+          "label": "store visits, FY26"
+        },
+        {
+          "at": "across sixty-four markets",
+          "text": "64 markets",
+          "label": "IKEA worldwide"
+        }
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Total IKEA retail sales",
+        "subtitle": "Fiscal years ending 31 August",
+        "labels": [
+          "FY24",
+          "FY25",
+          "FY26"
+        ],
+        "values": [
+          45.1,
+          44.6,
+          43.8
+        ],
+        "prefix": "€",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "FY26",
+        "source": "Inter IKEA Group, FY26 in review"
+      }
+    },
+    {
+      "chapter": "Who you're really paying",
+      "narration": "The store you walk into is almost never run by the company that owns the brand. It's run by a franchisee. Inter IKEA says the majority of IKEA retail is operated by thirteen groups of franchisees. The biggest by far is Ingka Group. It runs six hundred and eighty-three IKEA retail locations in thirty-two countries, and last year its IKEA stores alone sold thirty-eight point eight billion euros of goods. Most people think Ingka is IKEA. Legally, it's a customer of IKEA. A very, very large one.",
+      "visuals": [
+        "furniture store exterior",
+        "store entrance people",
+        "warehouse shelves boxes"
+      ],
+      "images": [
+        "commons:IKEA store exterior",
+        "commons:IKEA store"
+      ],
+      "callouts": [
+        {
+          "at": "thirteen groups of franchisees",
+          "text": "13",
+          "label": "franchisee groups"
+        },
+        {
+          "at": "six hundred and eighty-three",
+          "text": "683 locations",
+          "label": "Ingka, in 32 countries"
+        },
+        {
+          "at": "thirty-eight point eight billion",
+          "text": "€38.8 billion",
+          "label": "Ingka IKEA retail sales, FY26"
+        }
+      ]
+    },
+    {
+      "chapter": "The three percent",
+      "narration": "Every one of those franchisees signs up to the same deal. IKEA's own franchise page spells it out: franchisees pay Inter IKEA an annual fee of three percent of their net sales. Three percent sounds small. But three percent of a business this size is enormous. In fiscal twenty twenty-five, franchise fees alone brought Inter IKEA one point three two billion euros. That's money for the right to use a name, a range of designs and a way of running a store. No car parks, no cashiers, no delivery vans. Just the idea.",
+      "visuals": [
+        "office building exterior",
+        "furniture design sketch",
+        "store entrance people"
+      ],
+      "images": [
+        "commons:IKEA Delft"
+      ],
+      "callouts": [
+        {
+          "at": "fee of three percent",
+          "text": "3%",
+          "label": "of net sales, every year"
+        },
+        {
+          "at": "one point three two",
+          "text": "€1.32 billion",
+          "label": "franchise fees, FY25"
+        }
+      ]
+    },
+    {
+      "narration": "But here's the part most people miss. That fee isn't even Inter IKEA's main business. Franchisees don't just rent the name. They also buy the products from Inter IKEA. It develops the range, orders it from suppliers, and sells it on, wholesale, to the stores. In fiscal twenty twenty-five, those sales of goods came to twenty-four point eight six billion euros. That's almost nineteen times what the franchise fees earned. The name is the toll booth. The products are the motorway.",
+      "visuals": [
+        "cargo ship containers",
+        "warehouse forklift pallets",
+        "delivery truck highway"
+      ],
+      "images": [
+        "commons:IKEA distribution centre"
+      ],
+      "callouts": [
+        {
+          "at": "almost nineteen times",
+          "text": "19×",
+          "label": "goods sales vs franchise fees"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Inter IKEA revenue, FY25",
+        "subtitle": "Year ended 31 August 2025",
+        "labels": [
+          "Sales of goods",
+          "Franchise fees"
+        ],
+        "values": [
+          24.86,
+          1.32
+        ],
+        "prefix": "€",
+        "suffix": " billion",
+        "decimals": 2,
+        "highlight": "Sales of goods",
+        "source": "Inter IKEA Group FY25 financial results"
+      }
+    },
+    {
+      "narration": "Put it together and your KALLAX shelf earns money twice before it reaches your car. Inter IKEA earns once when it sells the shelf to the store, and again when it takes its fee on what you paid. In fiscal twenty twenty-six that machine brought in twenty-five point nine billion euros of revenue and a net result of one point four billion. And it does it with a fraction of the people. If you like seeing the business behind everyday things, that's exactly what Price Tag Physics does every week.",
+      "visuals": [
+        "bookshelf living room",
+        "car trunk boxes",
+        "office workers meeting"
+      ],
+      "images": [
+        "commons:Kallax shelf"
+      ],
+      "callouts": [
+        {
+          "at": "twenty-five point nine billion",
+          "text": "€25.9 billion",
+          "label": "Inter IKEA revenue, FY26"
+        },
+        {
+          "at": "one point four billion",
+          "text": "€1.4 billion",
+          "label": "Inter IKEA net result, FY26"
+        }
+      ]
+    },
+    {
+      "narration": "How small a fraction? On the thirty-first of August, Inter IKEA employed twenty-six thousand nine hundred and forty-nine people. Ingka, the biggest store operator, employed a hundred and sixty-three thousand four hundred and sixty-seven. The stores carry the staff, the buildings and the risk. The brand owner carries the recipe book. Which brings us to the most famous recipe IKEA has. Because the cheapest thing in the building turns out to be one of the smartest.",
+      "visuals": [
+        "store employees working",
+        "furniture store aisle",
+        "office building exterior"
+      ],
+      "images": [
+        "commons:IKEA store interior"
+      ],
+      "chart": {
+        "type": "hbar",
+        "title": "Who carries the staff",
+        "subtitle": "Co-workers at 31 August 2026",
+        "labels": [
+          "Ingka Group",
+          "Inter IKEA Group"
+        ],
+        "values": [
+          163467,
+          26949
+        ],
+        "suffix": " people",
+        "decimals": 0,
+        "highlight": "Inter IKEA Group",
+        "source": "Ingka & Inter IKEA FY26 reports"
+      }
+    },
+    {
+      "chapter": "Why the meatballs are cheap",
+      "narration": "The first IKEA store opened in Älmhult, Sweden, in nineteen fifty-eight with little more than a coffee corner. By nineteen sixty it had a proper restaurant. According to the IKEA Museum, Ingvar Kamprad had made an important discovery: visitors with full stomachs stay longer and buy more. Or, as Ingka once quoted him, it's difficult to do business with someone on an empty stomach. Think about the layout. A long route through the showroom, a restaurant in the middle, and a reason to keep going.",
+      "visuals": [
+        "restaurant cafeteria tray",
+        "furniture store showroom",
+        "coffee cup table"
+      ],
+      "images": [
+        "commons:IKEA restaurant",
+        "commons:IKEA Älmhult"
+      ],
+      "callouts": [
+        {
+          "at": "in nineteen fifty-eight",
+          "text": "1958",
+          "label": "first IKEA store, Älmhult"
+        },
+        {
+          "at": "By nineteen sixty",
+          "text": "1960",
+          "label": "first real IKEA restaurant"
+        }
+      ]
+    },
+    {
+      "narration": "And the food isn't a rounding error. In fiscal twenty nineteen, the last year Ingka published the figures, IKEA food turned over two point one five billion euros, with six hundred and eighty million guests. IKEA says it now sells more than one billion meatballs every year. That's a restaurant chain bigger than many restaurant chains, hidden inside a furniture shop. Yet the prices are set low on purpose, because the real job of the plate isn't profit. It's time in the building.",
+      "visuals": [
+        "meatballs plate",
+        "restaurant cafeteria tray",
+        "people eating restaurant"
+      ],
+      "images": [
+        "commons:IKEA meatballs",
+        "commons:IKEA restaurant"
+      ],
+      "callouts": [
+        {
+          "at": "two point one five",
+          "text": "€2.15 billion",
+          "label": "IKEA food sales, FY19"
+        },
+        {
+          "at": "six hundred and eighty",
+          "text": "680 million",
+          "label": "food guests, FY19"
+        },
+        {
+          "at": "more than one billion",
+          "text": "1 billion+",
+          "label": "meatballs sold per year"
+        }
+      ]
+    },
+    {
+      "narration": "Then there's the hot dog at the exit. IKEA started selling them in Swedish stores in the late nineteen eighties, and Kamprad set a rule the IKEA Museum still quotes: they should cost no more than the loose change in people's pockets. In a speech in two thousand seven, a hot dog in Sweden still cost just five kronor, about fifty euro cents. The price was never the point. It's the last thing you taste before you leave, and the reason a trip to IKEA feels cheap even after a big bill.",
+      "visuals": [
+        "store exit people",
+        "coins hand pocket",
+        "shopping bags car park"
+      ],
+      "images": [
+        "commons:IKEA hot dog",
+        "commons:IKEA bistro"
+      ],
+      "callouts": [
+        {
+          "at": "five kronor",
+          "text": "5 kronor",
+          "label": "≈ €0.50, Sweden, 2007"
+        }
+      ]
+    },
+    {
+      "chapter": "The big gamble",
+      "narration": "Now, back to those stagnant sales. In twenty twenty-six, IKEA's answer was to get cheaper. Inter IKEA says it made price reductions of up to twenty-five percent on a wide range of products in Europe. Ingka's report is full of examples. The POÄNG armchair went from one hundred and thirty euros to one hundred and nine. The KALLAX from thirty-nine ninety-nine to twenty-nine ninety-nine. Ingka's chief executive said the company would keep lowering prices even if it means accepting a lower margin.",
+      "visuals": [
+        "armchair living room",
+        "price tag store",
+        "furniture store showroom"
+      ],
+      "images": [
+        "commons:IKEA Poäng chair",
+        "commons:Kallax shelf"
+      ],
+      "callouts": [
+        {
+          "at": "up to twenty-five percent",
+          "text": "up to −25%",
+          "label": "price cuts in Europe"
+        },
+        {
+          "at": "one hundred and thirty",
+          "text": "€130 → €109",
+          "label": "POÄNG armchair"
+        },
+        {
+          "at": "thirty-nine ninety-nine to",
+          "text": "€39.99 → €29.99",
+          "label": "KALLAX shelf"
+        }
+      ]
+    },
+    {
+      "narration": "Did it pay off? Not on sales. Ingka's IKEA retail sales slipped from thirty-nine point zero billion euros to thirty-eight point eight. Store visits fell from seven hundred and thirty-nine million to seven hundred and twenty-nine million. And yet its net income jumped, from one point four one billion euros to one point nine four billion. How do you earn more while selling less? Partly better margins and cost cuts. But Ingka says its higher operating income was primarily driven by selling properties.",
+      "visuals": [
+        "furniture store exterior",
+        "empty parking lot store",
+        "office building exterior"
+      ],
+      "images": [
+        "commons:IKEA store exterior"
+      ],
+      "callouts": [
+        {
+          "at": "thirty-nine point zero billion",
+          "text": "€39.0B → €38.8B",
+          "label": "Ingka IKEA retail sales"
+        },
+        {
+          "at": "seven hundred and thirty-nine",
+          "text": "739M → 729M",
+          "label": "store visits"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Ingka Group net income",
+        "subtitle": "Fiscal years ending 31 August",
+        "labels": [
+          "FY25",
+          "FY26"
+        ],
+        "values": [
+          1.41,
+          1.94
+        ],
+        "prefix": "€",
+        "suffix": " billion",
+        "decimals": 2,
+        "highlight": "FY26",
+        "source": "Ingka Group Annual Summary FY26"
+      }
+    },
+    {
+      "chapter": "Where the money ends up",
+      "title_card": "No shareholders. A foundation.",
+      "kicker": "The owner",
+      "narration": "Which brings us to the last question. Who actually gets the profit? Not stock market investors. Ingka Group isn't listed anywhere. It's owned by a Dutch foundation, Stichting INGKA Foundation. In fiscal twenty twenty-six, Ingka reinvested eighty-five percent of its profit in the business and paid the other fifteen percent as a dividend to that foundation. The foundation, in turn, funds the IKEA Foundation, a charity that has paid out more than three billion euros since it was set up.",
+      "visuals": [
+        "canal houses netherlands",
+        "wind turbines field",
+        "forest trees aerial"
+      ],
+      "images": [
+        "commons:IKEA Foundation"
+      ],
+      "callouts": [
+        {
+          "at": "eighty-five percent",
+          "text": "85%",
+          "label": "profit reinvested, FY26"
+        },
+        {
+          "at": "other fifteen percent",
+          "text": "15%",
+          "label": "dividend to the foundation"
+        },
+        {
+          "at": "more than three billion",
+          "text": "€3 billion+",
+          "label": "paid out by IKEA Foundation"
+        }
+      ]
+    },
+    {
+      "narration": "And reinvesting means more than new stores. Ingka now owns forty-five wind farms, ten solar farms and thirty-three shopping centres. It owns four hundred and sixty-eight thousand hectares of forest, and has put three point seven billion euros into wind, solar and wider renewables since two thousand nine. So the company selling you a cheap shelf is also, quietly, a landlord, a forest owner and an energy producer. The meatballs pay for more than you think.",
+      "visuals": [
+        "wind turbines field",
+        "solar panels field",
+        "forest trees aerial"
+      ],
+      "images": [
+        "commons:Wind farm",
+        "commons:IKEA store solar panels"
+      ],
+      "callouts": [
+        {
+          "at": "four hundred and sixty-eight",
+          "text": "468,421 ha",
+          "label": "forest owned by Ingka"
+        },
+        {
+          "at": "three point seven billion",
+          "text": "€3.7 billion",
+          "label": "renewables since 2009"
+        }
+      ],
+      "chart": {
+        "type": "hbar",
+        "title": "What Ingka owns besides stores",
+        "subtitle": "As reported for FY26",
+        "labels": [
+          "Wind farms",
+          "Shopping centres",
+          "Solar farms"
+        ],
+        "values": [
+          45,
+          33,
+          10
+        ],
+        "suffix": "",
+        "decimals": 0,
+        "highlight": "Wind farms",
+        "source": "Ingka Group Annual Summary FY26"
+      }
+    },
+    {
+      "chapter": "Can it last?",
+      "narration": "So can the model last? There are real cracks. Total IKEA sales have now fallen two years in a row. Inter IKEA is cutting about eight hundred and fifty positions and closed seven stores in China. Ingka's profit jump leaned on property sales, and you can only sell a building once. And cutting prices only works if extra shoppers come through the door. Last year, fewer did.",
+      "visuals": [
+        "empty store aisle",
+        "furniture store exterior",
+        "office workers meeting"
+      ],
+      "images": [
+        "commons:IKEA store China"
+      ],
+      "callouts": [
+        {
+          "at": "about eight hundred and",
+          "text": "~850 jobs",
+          "label": "cut at Inter IKEA"
+        },
+        {
+          "at": "closed seven stores in",
+          "text": "7 stores",
+          "label": "closed in China"
+        }
+      ]
+    },
+    {
+      "narration": "But the structure was built to survive bad years. The franchise fee is charged on sales, not on profit, so the brand owner gets paid even when stores struggle. The foundations mean no investors demanding a better quarter. Inter IKEA itself says its solid profitability allows it to remain independent. And the restaurant keeps doing its quiet job in every store: keeping you in the building a little longer, one plate at a time.",
+      "visuals": [
+        "furniture store showroom",
+        "meatballs plate",
+        "people shopping furniture"
+      ],
+      "images": [
+        "commons:IKEA showroom",
+        "commons:IKEA meatballs"
+      ]
+    },
+    {
+      "narration": "So next time you finish a plate of meatballs and grab a shelf on the way out, remember you've paid more than one company: the store that sold it, and the company that owns the very idea of IKEA. Now I'm curious. What's the one thing you always end up buying at IKEA, even when you went in for something else? Tell me in the comments. And next, we'll break down another famous brand where the thing on the shelf isn't really what makes the money.",
+      "visuals": [
+        "shopping bags car park",
+        "flat pack furniture assembly",
+        "living room sofa"
+      ],
+      "images": [
+        "commons:IKEA store exterior"
+      ]
+    }
+  ],
+  "fallback_images": [
+    "commons:IKEA store exterior",
+    "commons:IKEA store interior",
+    "commons:IKEA showroom",
+    "commons:IKEA restaurant",
+    "commons:IKEA meatballs",
+    "commons:IKEA warehouse self-serve",
+    "commons:IKEA Älmhult",
+    "commons:IKEA Delft",
+    "commons:Kallax shelf",
+    "commons:IKEA Poäng chair"
+  ],
+  "sources": [
+    "Inter IKEA Group, FY26 in review (inter.ikea.com/en/performance/fy26-in-review)",
+    "Inter IKEA Group Annual Summary FY26",
+    "Inter IKEA Group, FY25 financial results (inter.ikea.com/en/performance/fy25-financial-results)",
+    "IKEA, The IKEA franchise system (about.ikea.com)",
+    "Ingka Group Annual Summary FY26",
+    "Ingka Group newsroom, 'IKEA continues to invest in lowering prices' (17 Nov 2026)",
+    "Ingka Group FAQ (ingka.com/newsroom/faq)",
+    "IKEA Museum, 'The world's biggest restaurant' and 'Do you speak hot dog?'",
+    "IKEA, 'Serving the yummiest meatballs since 1985' (ikea.com)",
+    "Ingka Group newsroom, 'Plenty of food for thought at IKEA' (Feb 2020, FY19 figures)"
+  ],
+  "shorts": [
+    {
+      "title": "IKEA's hot dog follows a 'loose change' rule",
+      "headline": "IKEA's pocket-change hot dog",
+      "narration": "IKEA's hot dog price follows a rule its founder set. Ingvar Kamprad said hot dogs should cost no more than the loose change in people's pockets. In a speech in two thousand seven, a Swedish IKEA hot dog cost just five kronor, about fifty euro cents. Why so cheap? Kamprad had noticed that visitors with full stomachs stay longer and buy more. And it worked. In fiscal twenty nineteen, IKEA food turned over two point one five billion euros. The hot dog isn't the product. Your extra hour in the store is.",
+      "visuals": [
+        "store exit people",
+        "coins hand pocket",
+        "furniture store showroom"
+      ],
+      "images": [
+        "commons:IKEA hot dog",
+        "commons:IKEA bistro"
+      ],
+      "callouts": [
+        {
+          "at": "five kronor",
+          "text": "5 kronor",
+          "label": "≈ €0.50, 2007"
+        },
+        {
+          "at": "two point one five",
+          "text": "€2.15 billion",
+          "label": "IKEA food sales, FY19"
+        }
+      ]
+    },
+    {
+      "title": "The IKEA store you shop at doesn't own the name",
+      "headline": "Who really owns IKEA?",
+      "narration": "The IKEA store you shop at doesn't own the name IKEA. Almost every store is a franchise. And every franchisee pays a separate company, Inter IKEA, three percent of its net sales, every year, for the name and the concept. In fiscal twenty twenty-five that fee alone was worth one point three two billion euros. But that's the small part. The stores also have to buy the products from Inter IKEA. Twenty-four point eight six billion euros of them. Your shelf earns money twice before it reaches your car.",
+      "visuals": [
+        "furniture store exterior",
+        "warehouse shelves boxes",
+        "bookshelf living room"
+      ],
+      "images": [
+        "commons:IKEA store exterior",
+        "commons:Kallax shelf"
+      ],
+      "callouts": [
+        {
+          "at": "three percent of its",
+          "text": "3%",
+          "label": "of net sales"
+        },
+        {
+          "at": "one point three two",
+          "text": "€1.32 billion",
+          "label": "franchise fees, FY25"
+        },
+        {
+          "at": "Twenty-four point eight six",
+          "text": "€24.86 billion",
+          "label": "products sold to stores, FY25"
+        }
+      ]
+    },
+    {
+      "title": "IKEA's profits go to a foundation, not shareholders",
+      "headline": "IKEA has no stock market owners",
+      "narration": "IKEA's biggest retailer has no shareholders on any stock market. Ingka Group is owned by a Dutch foundation. In fiscal twenty twenty-six it made one point nine four billion euros of net income. Eighty-five percent went straight back into the business. The other fifteen percent went to the foundation, which funds the IKEA Foundation, a charity that has paid out more than three billion euros. And the reinvested money? Ingka now owns forty-five wind farms and over four hundred and sixty-eight thousand hectares of forest.",
+      "visuals": [
+        "canal houses netherlands",
+        "wind turbines field",
+        "forest trees aerial"
+      ],
+      "images": [
+        "commons:IKEA store exterior",
+        "commons:Wind farm"
+      ],
+      "callouts": [
+        {
+          "at": "one point nine four",
+          "text": "€1.94 billion",
+          "label": "Ingka net income, FY26"
+        },
+        {
+          "at": "Eighty-five percent went",
+          "text": "85% / 15%",
+          "label": "reinvested / dividend"
+        },
+        {
+          "at": "more than three billion",
+          "text": "€3 billion+",
+          "label": "paid out by IKEA Foundation"
+        }
+      ]
+    }
+  ]
+}
