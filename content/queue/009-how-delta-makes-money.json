@@ -1,0 +1,593 @@
+{
+ "slug": "009-how-delta-makes-money",
+ "title": "Delta's Credit Card Earns Twice the Airline's Profit",
+ "title_options": [
+  "Delta's Credit Card Earns Twice the Airline's Profit",
+  "Delta Made $8.2 Billion From a Credit Card",
+  "The $9 Billion Credit Card Keeping Delta in the Air"
+ ],
+ "growth_notes": "Stats (snapshot 13-12-2026): 1 subscriber, 1,581 views, still only 8 public videos (Costco + Amazon and their Shorts). 003-008 are rendered but still waiting as GitHub releases for upload, so none of their tests can be measured yet - this is the channel's biggest bottleneck, not the scripts. Shorts carry the channel: 'Why Costco's $1.50 hot dog never gets more expensive' 1,289 views (52.5% viewed), 74.6 views/day lifetime but flat since 30-11; Costco Shorts built on a tangible product/price keep 52-71% viewed, while the abstract Amazon money Shorts drop to 12-15%. Long-form: Amazon 38.1% avg view (best), Costco 32.6%; 0 subs per 1k everywhere. Copy: a famous brand, a tangible thing people pay for (a seat, a card, a fee), a paradox number in the first sentence. Avoid: abstract 'business segment' framing in Shorts - each Short here is anchored on a physical thing (seats, a $650 card). ONE test: title framing as a ratio between two numbers the viewer knows ('X earns twice Y'), plus first airline/travel topic, timed for the holiday travel peak and the 2026 jet-fuel spike.",
+ "pinned_comment": "Do you have an airline credit card, and honestly, is it worth the annual fee? Tell me which one and why.",
+ "description": "In 2025 American Express paid Delta Air Lines $8.2 billion, more than Delta's entire $6.2 billion pre-tax profit. In 2026, with jet fuel up 68% and a $6 billion fuel bill increase, Amex payments are on track to exceed $9 billion, about twice the roughly $4.5 billion pre-tax profit Delta expects. We break down how Delta makes money: SkyMiles as a currency, premium cabins that now earn as much as the main cabin, the $650 Reserve card, and whether the model can last. Numbers from Delta's earnings releases.",
+ "tags": [
+  "delta",
+  "delta air lines",
+  "how delta makes money",
+  "delta american express",
+  "delta amex",
+  "skymiles",
+  "airline credit card",
+  "how airlines make money",
+  "airline business model",
+  "jet fuel prices 2026",
+  "delta earnings",
+  "business explained",
+  "how companies make money",
+  "price tag physics"
+ ],
+ "category_id": "27",
+ "thumbnail": {
+  "text": "THE CARD PAYS MORE",
+  "highlight": "CARD",
+  "photo_query": "Delta Air Lines airplane",
+  "variants": [
+   {
+    "style": "number",
+    "number": "$8.2 BILLION",
+    "label": "from one credit card, 2025"
+   },
+   {
+    "style": "band",
+    "text": "JET FUEL UP 68%",
+    "highlight": "68%"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "chapter": "The card in the seat pocket",
+   "narration": "Delta Air Lines flew more than two hundred million people last year. And yet the most profitable thing it sells might not be a seat. It's a credit card. In twenty twenty-five, American Express paid Delta eight point two billion dollars. Delta's entire pre-tax profit that year? Six point two billion. Read that again. One partner paid the airline more than the whole airline earned. So what exactly is Amex buying? And why is that number about to get even more extreme this year?",
+   "visuals": [
+    "airplane cabin passengers",
+    "airplane taking off runway",
+    "credit card payment terminal"
+   ],
+   "images": [
+    "commons:Delta Air Lines Airbus A350",
+    "commons:Delta Air Lines Boeing 757"
+   ],
+   "callouts": [
+    {
+     "at": "two hundred million people",
+     "text": "200 million+",
+     "label": "Delta customers, 2025"
+    },
+    {
+     "at": "eight point two billion",
+     "text": "$8.2 billion",
+     "label": "Amex payments to Delta, 2025"
+    },
+    {
+     "at": "Six point two billion",
+     "text": "$6.2 billion",
+     "label": "Delta pre-tax profit, 2025"
+    }
+   ]
+  },
+  {
+   "title_card": "The card out-earns the plane",
+   "kicker": "The paradox",
+   "narration": "That isn't a one-off. Two years earlier, it was the same story: six point eight billion dollars from American Express, and five point six billion in pre-tax profit. To understand how a credit card ended up carrying an airline, we need to look at three things. Why flying planes is such a brutal business. What Amex is really paying for. And why this year, with jet fuel spiking, the gap has never been wider.",
+   "visuals": [
+    "airport departure board",
+    "airplane wing clouds",
+    "airport terminal travelers"
+   ],
+   "images": [
+    "commons:Hartsfield-Jackson Atlanta International Airport"
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "The card vs the whole airline",
+    "subtitle": "Amex payments vs Delta pre-tax profit (GAAP)",
+    "labels": [
+     "Amex 2023",
+     "Profit 2023",
+     "Amex 2025",
+     "Profit 2025"
+    ],
+    "values": [
+     6.8,
+     5.6,
+     8.2,
+     6.2
+    ],
+    "prefix": "$",
+    "suffix": " billion",
+    "decimals": 1,
+    "highlight": "Amex 2025",
+    "source": "Delta earnings releases, FY2023 & FY2025"
+   }
+  },
+  {
+   "chapter": "A brutal business",
+   "narration": "Start with the planes. In twenty twenty-five Delta brought in sixty-three point four billion dollars in revenue. Sounds enormous. But almost all of it disappears into fuel, wages, aircraft, airports and maintenance. Delta's operating margin last year was nine point two percent. Even that means more than ninety cents of every dollar is gone before anyone sees a profit. And the biggest of those costs can double without warning. It just did.",
+   "visuals": [
+    "airplane maintenance hangar",
+    "airport ground crew",
+    "airplane refueling truck"
+   ],
+   "images": [
+    "commons:Delta Air Lines maintenance hangar",
+    "commons:Delta Air Lines Boeing 737"
+   ],
+   "callouts": [
+    {
+     "at": "sixty-three point four billion",
+     "text": "$63.4 billion",
+     "label": "Delta revenue, 2025"
+    },
+    {
+     "at": "nine point two percent",
+     "text": "9.2%",
+     "label": "operating margin, 2025"
+    }
+   ]
+  },
+  {
+   "chapter": "The fuel shock",
+   "narration": "Last year Delta paid an average of two dollars and thirty cents for a gallon of jet fuel. In the third quarter of twenty twenty-six, it paid three dollars and eighty cents. That's sixty-eight percent more than a year earlier. For the fourth quarter, Delta is planning on around four dollars and twenty-five cents. For an airline, fuel is one of the biggest bills there is. Delta says it is absorbing a six billion dollar increase in fuel costs this year.",
+   "visuals": [
+    "airplane refueling truck",
+    "jet engine close up",
+    "airplane taxiing runway"
+   ],
+   "images": [
+    "commons:Aircraft refueling"
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Jet fuel, per gallon",
+    "subtitle": "Delta's average price paid",
+    "labels": [
+     "Q3 2025",
+     "Q3 2026",
+     "Q4 2026 (plan)"
+    ],
+    "values": [
+     2.26,
+     3.8,
+     4.25
+    ],
+    "prefix": "$",
+    "suffix": " /gal",
+    "decimals": 2,
+    "highlight": "Q3 2026",
+    "source": "Delta Q3 2026 earnings release"
+   },
+   "callouts": [
+    {
+     "at": "six billion dollar increase",
+     "text": "+$6 billion",
+     "label": "extra fuel cost, 2026"
+    }
+   ]
+  },
+  {
+   "narration": "You'd expect that to wreck the year. And on paper, it hurt. In the September quarter, Delta's net income fell forty-seven percent. But here's what's strange. In that same quarter, Delta set a revenue record: twenty point two billion dollars, up twenty-one percent. Somehow people are paying more than ever while the planes cost more than ever to fly. Part of the answer is who's sitting at the front of the plane. The other part is sitting in your wallet. Let's take the front first.",
+   "visuals": [
+    "airplane cabin passengers",
+    "airport check-in counter",
+    "boarding gate airport"
+   ],
+   "images": [
+    "commons:Delta Air Lines check-in"
+   ],
+   "callouts": [
+    {
+     "at": "fell forty-seven percent",
+     "text": "-47%",
+     "label": "net income, Q3 2026"
+    },
+    {
+     "at": "twenty point two billion",
+     "text": "$20.2 billion",
+     "label": "record quarterly revenue"
+    },
+    {
+     "at": "up twenty-one percent",
+     "text": "+21%",
+     "label": "vs Q3 2025"
+    }
+   ]
+  },
+  {
+   "chapter": "The front of the plane",
+   "narration": "For decades, airlines made their money by cramming people into economy. Delta flipped that. In the third quarter, ticket sales for premium cabins, the lie-flat seats, the extra legroom, the first-class rows, came to six point eight billion dollars. Ticket sales for the main cabin, all those rows behind the curtain? Also six point eight billion. A few rows at the front now earn as much as everything behind them. And premium grew eighteen percent, faster than the main cabin's twelve.",
+   "visuals": [
+    "first class seat airplane",
+    "business class cabin",
+    "airplane cabin aisle"
+   ],
+   "images": [
+    "commons:Delta One suite",
+    "commons:Delta Air Lines first class"
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Ticket revenue, Q3 2026",
+    "subtitle": "A few rows vs the whole cabin",
+    "labels": [
+     "Premium cabins",
+     "Main cabin"
+    ],
+    "values": [
+     6.818,
+     6.802
+    ],
+    "prefix": "$",
+    "suffix": " billion",
+    "decimals": 2,
+    "highlight": "Premium cabins",
+    "source": "Delta Q3 2026 earnings release"
+   },
+   "callouts": [
+    {
+     "at": "grew eighteen percent",
+     "text": "+18%",
+     "label": "premium revenue growth"
+    },
+    {
+     "at": "main cabin's twelve",
+     "text": "+12%",
+     "label": "main cabin growth"
+    }
+   ]
+  },
+  {
+   "narration": "Delta says premium and its other non-economy businesses made up sixty-one percent of its adjusted revenue in that quarter. And here's the connection most passengers never notice. Plenty of the people sitting up front didn't pay cash for that seat. They got there through status, upgrades and miles. And the engine that hands out those miles isn't a plane at all. It's the card. Which brings us to the real question: what is Amex actually paying eight billion dollars for?",
+   "visuals": [
+    "airport lounge seating",
+    "first class seat airplane",
+    "airport terminal travelers"
+   ],
+   "images": [
+    "commons:Delta Sky Club"
+   ],
+   "callouts": [
+    {
+     "at": "sixty-one percent",
+     "text": "61%",
+     "label": "premium + diverse revenue, Q3 2026"
+    },
+    {
+     "at": "paying eight billion dollars",
+     "text": "$8.2 billion",
+     "label": "Amex payments, 2025"
+    }
+   ]
+  },
+  {
+   "chapter": "What Amex is buying",
+   "narration": "Every time you swipe a Delta SkyMiles card, you earn miles. But Amex doesn't print those miles. It buys them from Delta, in bulk, with real dollars. On top of that, Amex pays for access: the right to market the card to Delta's customers, in the app, at the airport, even on board. Delta reports all of it as one line: American Express remuneration. So the airline isn't really selling seats here. It's selling a currency. And Delta is the only central bank that can print it.",
+   "visuals": [
+    "credit card payment terminal",
+    "smartphone app payment",
+    "airport kiosk check-in"
+   ],
+   "images": [
+    "commons:American Express Tower"
+   ]
+  },
+  {
+   "narration": "Think about what a mile costs Delta to honor. When you redeem miles, you often fly in a seat that would have taken off empty anyway. Delta decides how many miles each seat costs, and it can change that price whenever it wants. And some miles are simply never used at all. Every one of those was paid for in cash by Amex, and never cost Delta a single seat. That is the hidden physics of this deal. Real dollars in, a flexible promise out.",
+   "visuals": [
+    "empty airplane seats",
+    "airplane cabin aisle",
+    "airplane window view clouds"
+   ],
+   "images": [
+    "commons:Delta Air Lines Airbus A321 cabin"
+   ]
+  },
+  {
+   "chapter": "Why you pay too",
+   "narration": "And Amex is happy to pay, because cardholders pay Amex. The top Delta card, the SkyMiles Reserve, has an annual fee of six hundred and fifty dollars. Every purchase on it also earns Amex a fee from the store. Delta says it signed up more than one million new cardholders in twenty twenty-five, the fourth year in a row above a million. So three parties win. Amex earns fees, Delta sells miles, and you get a shot at the front of the plane. Mostly.",
+   "visuals": [
+    "credit card payment terminal",
+    "shopping checkout card",
+    "restaurant bill payment card"
+   ],
+   "images": [
+    "commons:Delta Air Lines Boeing 767"
+   ],
+   "callouts": [
+    {
+     "at": "six hundred and fifty dollars",
+     "text": "$650 / year",
+     "label": "Delta SkyMiles Reserve fee"
+    },
+    {
+     "at": "more than one million",
+     "text": "1 million+",
+     "label": "new cardholders, 2025"
+    }
+   ]
+  },
+  {
+   "chapter": "The biggest reveal",
+   "narration": "Now put this year together. Fuel up six billion dollars. Delta expects a pre-tax profit of roughly four and a half billion for twenty twenty-six. Meanwhile, Amex payments grew fifteen percent in the third quarter, and Delta says they are on track to exceed nine billion dollars for the full year. Do the math. The money from one credit card partnership is now about twice what the entire airline is expected to earn before tax. Delta is, in a very real sense, a credit card business with planes attached.",
+   "visuals": [
+    "airplane taking off runway",
+    "airport departure board",
+    "credit card payment terminal"
+   ],
+   "images": [
+    "commons:Delta Air Lines headquarters"
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "2026: card vs airline",
+    "subtitle": "Delta's own full-year outlook",
+    "labels": [
+     "Amex payments (9+)",
+     "Pre-tax profit (about)"
+    ],
+    "values": [
+     9.0,
+     4.5
+    ],
+    "prefix": "$",
+    "suffix": " billion",
+    "decimals": 1,
+    "highlight": "Amex payments",
+    "source": "Delta Q3 2026 earnings release (outlook)"
+   },
+   "callouts": [
+    {
+     "at": "grew fifteen percent",
+     "text": "+15%",
+     "label": "Amex payments, Q3 2026"
+    }
+   ]
+  },
+  {
+   "narration": "If you like seeing the hidden business behind the things you use every day, that's exactly what we do here at Price Tag Physics. Every week we pull apart a company you think you know, using its own numbers. Subscribing is the easiest way to catch the next one. Because there's still a twist in this story. If the card is so powerful, why doesn't every airline get paid like Delta? And what happens to all of this the day people stop swiping?",
+   "visuals": [
+    "airplane window view clouds",
+    "airport terminal travelers"
+   ],
+   "images": [
+    "commons:Delta Air Lines Airbus A330"
+   ]
+  },
+  {
+   "chapter": "The growth curve",
+   "narration": "First, look at the trend. In twenty twenty-three, Amex paid Delta six point eight billion dollars, up twenty-two percent. In twenty twenty-five, eight point two billion, up another eleven. This year, more than nine. That line keeps climbing even when fuel spikes, because it depends on how much people spend on a card, not on how many seats Delta fills. For an airline, that's the dream: money that arrives whether or not the plane is full.",
+   "visuals": [
+    "credit card payment terminal",
+    "shopping checkout card",
+    "airplane cabin passengers"
+   ],
+   "images": [
+    "commons:Delta Air Lines Airbus A220"
+   ],
+   "chart": {
+    "type": "line",
+    "title": "American Express remuneration",
+    "subtitle": "Paid to Delta per year",
+    "labels": [
+     "2023",
+     "2025",
+     "2026 outlook (9+)"
+    ],
+    "values": [
+     6.8,
+     8.2,
+     9.0
+    ],
+    "prefix": "$",
+    "suffix": " billion",
+    "decimals": 1,
+    "highlight": "2026 outlook (9+)",
+    "source": "Delta earnings releases"
+   },
+   "callouts": [
+    {
+     "at": "up twenty-two percent",
+     "text": "+22%",
+     "label": "2023 vs 2022"
+    },
+    {
+     "at": "up another eleven",
+     "text": "+11%",
+     "label": "2025 vs 2024"
+    }
+   ]
+  },
+  {
+   "chapter": "Why Delta, not everyone",
+   "narration": "So why doesn't every airline get paid like this? Most big US airlines do have a co-branded card. But a mile is only worth what it can buy. If the seats, the lounges and the upgrades it unlocks feel like a reward, people will happily put their groceries on the card to earn it. If they don't, nobody cares about the points. Delta has spent years making its front cabin and its lounges the thing travellers actually want. The fancy seats sell the card. The card pays for the fancy seats. It's a flywheel, and fuel prices barely touch it.",
+   "visuals": [
+    "airport lounge seating",
+    "business class cabin",
+    "grocery store checkout"
+   ],
+   "images": [
+    "commons:Delta Sky Club",
+    "commons:Delta One suite"
+   ]
+  },
+  {
+   "chapter": "Can it last?",
+   "narration": "But that strength is also the risk. The whole machine runs on consumer spending. In a recession, people swipe less, cancel expensive cards, and stop chasing status. The deal also depends on one partner. And travellers have noticed that miles buy less than they used to, because Delta controls the price. If loyalty starts to feel like a bad deal, the currency loses value. Delta's own targets still call for mid-teens margins, so the planes have to start pulling their weight too.",
+   "visuals": [
+    "empty airport terminal",
+    "airplane parked gate",
+    "credit card payment terminal"
+   ],
+   "images": [
+    "commons:Delta Air Lines Boeing 717"
+   ],
+   "callouts": [
+    {
+     "at": "mid-teens margins",
+     "text": "mid-teens %",
+     "label": "Delta's long-term margin target"
+    }
+   ]
+  },
+  {
+   "narration": "And the employees share in it. Delta paid out one point three billion dollars in profit sharing for twenty twenty-five, and has set aside nearly nine hundred million so far this year. Remember what that profit is built on. A big share of it comes from a card in someone's wallet, not from a ticket. Every swipe at a grocery store quietly helps pay a pilot, a mechanic, and a gate agent in Atlanta.",
+   "visuals": [
+    "airport ground crew",
+    "airplane maintenance hangar",
+    "grocery store checkout"
+   ],
+   "images": [
+    "commons:Hartsfield-Jackson Atlanta International Airport concourse"
+   ],
+   "callouts": [
+    {
+     "at": "one point three billion",
+     "text": "$1.3 billion",
+     "label": "profit sharing for 2025"
+    },
+    {
+     "at": "nearly nine hundred million",
+     "text": "~$900 million",
+     "label": "set aside, 2026 so far"
+    }
+   ]
+  },
+  {
+   "chapter": "Your turn",
+   "narration": "So the next time a flight attendant pauses the drinks cart to pitch you a credit card, you'll know why. For Delta, that pitch might be worth more than your ticket. Here's my question for you: do you have an airline credit card, and is it actually worth the fee? Tell me in the comments. Next time, we're following another price tag that isn't what it seems. And if there's a company you want broken down, drop its name below.",
+   "visuals": [
+    "flight attendant cart cabin",
+    "airplane cabin passengers",
+    "airplane window view clouds"
+   ],
+   "images": [
+    "commons:Delta Air Lines Airbus A350"
+   ]
+  }
+ ],
+ "fallback_images": [
+  "commons:Delta Air Lines Airbus A350",
+  "commons:Delta Air Lines Boeing 757",
+  "commons:Delta Air Lines Airbus A321",
+  "commons:Delta One suite",
+  "commons:Delta Sky Club",
+  "commons:Hartsfield-Jackson Atlanta International Airport",
+  "commons:Delta Air Lines check-in",
+  "commons:Delta Air Lines headquarters",
+  "commons:Delta Air Lines Boeing 767",
+  "commons:Delta Air Lines Airbus A220"
+ ],
+ "sources": [
+  "Delta Air Lines, 'Delta Air Lines Announces September Quarter 2026 Financial Results' (9 Oct 2026, ir.delta.com)",
+  "Delta Air Lines, 'Delta Air Lines Announces December Quarter and Full Year 2025 Financial Results' (13 Jan 2026, ir.delta.com)",
+  "Delta Air Lines, 'Delta Air Lines Announces December Quarter and Full Year 2024 Financial Results' (10 Jan 2025, ir.delta.com)",
+  "Delta Air Lines, 'Delta Air Lines Announces December Quarter and Full Year 2023 Financial Results' (12 Jan 2024, ir.delta.com)",
+  "American Express, Delta SkyMiles Reserve American Express Card (americanexpress.com)"
+ ],
+ "shorts": [
+  {
+   "title": "Delta's credit card earns more than its whole profit",
+   "headline": "A card out-earned the airline",
+   "narration": "One credit card paid Delta more than Delta earned. In twenty twenty-five, American Express paid Delta Air Lines eight point two billion dollars. Delta's entire pre-tax profit that year was six point two billion. How? Amex buys SkyMiles from Delta in bulk, with real dollars, to hand out to cardholders. Delta decides what a mile is worth, and when you redeem one, you often fly in a seat that would have gone empty anyway. Delta isn't just selling seats. It's printing a currency, and Amex is its biggest customer.",
+   "visuals": [
+    "airplane cabin passengers",
+    "credit card payment terminal",
+    "empty airplane seats"
+   ],
+   "images": [
+    "commons:Delta Air Lines Airbus A350",
+    "commons:Delta Air Lines Boeing 757"
+   ],
+   "callouts": [
+    {
+     "at": "eight point two billion",
+     "text": "$8.2 billion",
+     "label": "Amex payments to Delta, 2025"
+    },
+    {
+     "at": "six point two billion",
+     "text": "$6.2 billion",
+     "label": "Delta pre-tax profit, 2025"
+    }
+   ]
+  },
+  {
+   "title": "A few rows on Delta now earn as much as the rest",
+   "headline": "The front rows pay for the plane",
+   "narration": "On a Delta plane, a few rows at the front now earn as much as everything behind them. In the third quarter of twenty twenty-six, Delta sold six point eight billion dollars of premium cabin tickets: lie-flat seats, first class, extra legroom. Main cabin tickets, all those rows behind the curtain, also came to six point eight billion. And premium is growing faster: up eighteen percent in a year. For decades airlines chased the cheapest seat. Delta figured out the money was in the most expensive one.",
+   "visuals": [
+    "first class seat airplane",
+    "business class cabin",
+    "airplane cabin aisle"
+   ],
+   "images": [
+    "commons:Delta One suite",
+    "commons:Delta Air Lines first class"
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Delta ticket revenue, Q3 2026",
+    "labels": [
+     "Premium cabins",
+     "Main cabin"
+    ],
+    "values": [
+     6.818,
+     6.802
+    ],
+    "prefix": "$",
+    "suffix": " billion",
+    "decimals": 2,
+    "highlight": "Premium cabins",
+    "source": "Delta Q3 2026 earnings release",
+    "at": "premium cabin tickets"
+   },
+   "callouts": [
+    {
+     "at": "up eighteen percent",
+     "text": "+18%",
+     "label": "premium revenue, year on year"
+    }
+   ]
+  },
+  {
+   "title": "Why Delta's $650 credit card is a gold mine",
+   "headline": "The $650 card behind Delta",
+   "narration": "The top Delta credit card costs six hundred and fifty dollars a year, and people line up for it. Delta signed up more than one million new cardholders in twenty twenty-five, for the fourth year in a row. Here's why that matters. Every time those cards are swiped, Amex buys more miles from Delta. This year those payments are on track to exceed nine billion dollars. That's about twice the pre-tax profit Delta expects for the entire airline. The card isn't a side business. It's the engine.",
+   "visuals": [
+    "credit card payment terminal",
+    "shopping checkout card",
+    "airplane taking off runway"
+   ],
+   "images": [
+    "commons:Delta Air Lines Boeing 767",
+    "commons:Delta Sky Club"
+   ],
+   "callouts": [
+    {
+     "at": "six hundred and fifty dollars",
+     "text": "$650 / year",
+     "label": "Delta SkyMiles Reserve fee"
+    },
+    {
+     "at": "more than one million",
+     "text": "1 million+",
+     "label": "new cardholders, 2025"
+    },
+    {
+     "at": "exceed nine billion dollars",
+     "text": "$9 billion+",
+     "label": "Amex payments, 2026 outlook"
+    }
+   ]
+  }
+ ]
+}
