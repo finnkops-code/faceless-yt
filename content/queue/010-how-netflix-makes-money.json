@@ -1,0 +1,584 @@
+{
+  "slug": "010-how-netflix-makes-money",
+  "title": "Netflix Got Paid $2.8 Billion for a Deal It Lost",
+  "title_options": [
+    "Netflix Got Paid $2.8 Billion for a Deal It Lost",
+    "Why Netflix Let Warner Bros. Go (and Got Paid)",
+    "Netflix Keeps a Third of Every Dollar You Pay",
+    "How Netflix Really Makes Money in 2026"
+  ],
+  "growth_notes": "Stats (snapshot 16-12-2026 02:22 UTC): 1 subscriber, 1,581 views, still only 8 public videos (Costco + Amazon long-form and their 6 Shorts). 003-009 are rendered but still sit as GitHub releases waiting for upload (UPLOAD_MODE=release), so none of their tests can be measured yet; that remains the biggest bottleneck. Shorts carry the channel: 'Why Costco's $1.50 hot dog never gets more expensive' 1,289 views, 52.5% viewed, 66 views/day lifetime; Costco Shorts anchored on a tangible price/product keep 52-71% viewed, abstract Amazon 'segment' Shorts drop to 12-15%. Long-form: Amazon 38.1% avg view, Costco 32.6%; 0 subs per 1k everywhere. Copy: famous brand + a price the viewer personally pays + a paradox number in the first sentence. Avoid: abstract segment framing. So every Short here is anchored on something the viewer pays or recognises (the $8.99 plan, 'a third of your fee', the $2.8B check), and the long video walks through the US price ladder viewers know. ONE test: a news-event hook title (the Paramount-Warner Bros. $2.8B breakup fee, a story people already saw) on the biggest-search-demand brand we have done, instead of the evergreen 'how X makes money' paradox framing. Compare its views/day and CTR against Costco/Amazon once it is live.",
+  "pinned_comment": "Be honest: are you on Netflix's $8.99 plan with ads or a plan without ads, and would another price hike make you switch to ads or cancel?",
+  "description": "In 2026 Netflix lost the race for Warner Bros. to Paramount, and Paramount paid Netflix a $2.8 billion termination fee. We break down how Netflix really makes money: $45.2 billion in 2025 revenue, the March 2026 price hike, the $8.99 ad plan that over 60% of new sign-ups chose, a 34.6% operating margin, the paid-sharing extra member fee, NFL and boxing live events, and whether the model can last as viewing growth slows. Numbers from Netflix shareholder letters and SEC filings.",
+  "tags": [
+    "netflix",
+    "how netflix makes money",
+    "netflix warner bros",
+    "netflix paramount",
+    "netflix breakup fee",
+    "netflix price increase 2026",
+    "netflix ads plan",
+    "netflix business model",
+    "streaming business model",
+    "netflix earnings",
+    "netflix password sharing",
+    "business explained",
+    "how companies make money",
+    "price tag physics"
+  ],
+  "category_id": "27",
+  "thumbnail": {
+    "text": "PAID TO LOSE",
+    "highlight": "PAID",
+    "photo_query": "Netflix headquarters Los Gatos",
+    "variants": [
+      {
+        "style": "number",
+        "number": "$2.8 BILLION",
+        "label": "for a deal Netflix lost"
+      },
+      {
+        "style": "band",
+        "text": "A THIRD OF YOUR FEE IS PROFIT",
+        "highlight": "PROFIT"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "chapter": "Paid to lose",
+      "narration": "In February, Netflix lost the biggest deal in Hollywood. Paramount outbid it for Warner Bros. And then Paramount paid Netflix two point eight billion dollars. A termination fee, for a deal that never happened. That one check was worth nearly twice everything Netflix earned from advertising in the whole of twenty twenty-five. And yet Netflix didn't fight to win. It simply walked away. Why would a company let the home of Harry Potter, Batman and HBO slip through its fingers? Because the machine Netflix already owns is far more profitable than most people realise.",
+      "visuals": [
+        "television remote control",
+        "living room tv streaming",
+        "film studio lot"
+      ],
+      "images": [
+        "commons:Warner Bros. water tower Burbank",
+        "commons:Netflix headquarters Los Gatos"
+      ],
+      "callouts": [
+        {
+          "at": "two point eight billion",
+          "text": "$2.8 billion",
+          "label": "termination fee paid to Netflix"
+        },
+        {
+          "at": "the whole of twenty",
+          "text": "$1.5B+",
+          "label": "Netflix ad revenue, 2025"
+        }
+      ]
+    },
+    {
+      "title_card": "The loser got paid",
+      "kicker": "The paradox",
+      "narration": "Here's what happened. At the end of twenty twenty-five, Netflix agreed to buy Warner Bros. It later sweetened the offer to twenty-seven dollars and seventy-five cents per share, all in cash. Then Paramount came in at thirty-one dollars a share. Netflix had a choice: raise its bid, or let go. It let go. In its next letter to shareholders, Netflix put it in one line: Warner Bros. would have been a nice accelerant, but only at the right price. So what does a company look like when it can say no to Batman?",
+      "visuals": [
+        "contract signing desk",
+        "office meeting table",
+        "film studio lot"
+      ],
+      "images": [
+        "commons:Paramount Pictures Bronson Gate"
+      ],
+      "callouts": [
+        {
+          "at": "twenty-seven dollars and seventy-five",
+          "text": "$27.75",
+          "label": "Netflix offer per WBD share"
+        },
+        {
+          "at": "thirty-one dollars a",
+          "text": "$31",
+          "label": "Paramount offer per share"
+        }
+      ]
+    },
+    {
+      "chapter": "A $45 billion subscription",
+      "narration": "Start with the basics. In twenty twenty-five Netflix brought in forty-five point two billion dollars in revenue, up sixteen percent in a single year. Almost all of it comes from one thing: a monthly fee. More than three hundred and twenty-five million paid memberships, each one a monthly payment that renews unless someone actively stops it. This year it expects about fifty-one point one billion. That's roughly six billion dollars of new revenue every year, from a product that already exists.",
+      "visuals": [
+        "couple watching tv couch",
+        "smartphone video streaming",
+        "laptop streaming movie"
+      ],
+      "images": [
+        "commons:Netflix headquarters Los Gatos"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Netflix revenue keeps climbing",
+        "subtitle": "2026 = company forecast (Oct 2026)",
+        "labels": [
+          "2024",
+          "2025",
+          "2026 forecast"
+        ],
+        "values": [
+          39.0,
+          45.2,
+          51.1
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "2026 forecast",
+        "source": "Netflix shareholder letters"
+      },
+      "callouts": [
+        {
+          "at": "up sixteen percent",
+          "text": "+16%",
+          "label": "revenue growth, 2025"
+        },
+        {
+          "at": "three hundred and twenty-five",
+          "text": "325 million+",
+          "label": "paid memberships"
+        },
+        {
+          "at": "roughly six billion dollars",
+          "text": "~$6 billion",
+          "label": "added revenue per year"
+        }
+      ]
+    },
+    {
+      "narration": "And that fee keeps rising. In March twenty twenty-six, Netflix raised its American prices again. Standard with ads went from seven ninety-nine to eight ninety-nine a month. Standard went from seventeen ninety-nine to nineteen ninety-nine. Premium went from twenty-four ninety-nine to twenty-six ninety-nine. Netflix told investors the reaction matched every previous price rise, and in the third quarter it said churn, the share of people cancelling, actually improved. That is the first force behind the price tag. When few people cancel, every price increase flows almost straight to the bottom line. But price hikes alone don't explain what Netflix did next.",
+      "visuals": [
+        "television remote control",
+        "credit card online payment",
+        "family watching tv"
+      ],
+      "chart": {
+        "type": "hbar",
+        "title": "What Netflix costs in the US now",
+        "subtitle": "Monthly price after the March 2026 increase",
+        "labels": [
+          "Standard with ads",
+          "Standard",
+          "Premium"
+        ],
+        "values": [
+          8.99,
+          19.99,
+          26.99
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "decimals": 2,
+        "highlight": "Standard with ads",
+        "source": "CBS News, March 2026"
+      },
+      "callouts": [
+        {
+          "at": "seven ninety-nine to eight",
+          "text": "$7.99 → $8.99",
+          "label": "Standard with ads"
+        },
+        {
+          "at": "seventeen ninety-nine to",
+          "text": "$17.99 → $19.99",
+          "label": "Standard"
+        },
+        {
+          "at": "twenty-four ninety-nine to",
+          "text": "$24.99 → $26.99",
+          "label": "Premium"
+        }
+      ]
+    },
+    {
+      "chapter": "The cheapest plan wins",
+      "narration": "Look at that chart again, because the most important plan is the cheapest one. In the first quarter of this year, more than sixty percent of new sign-ups in Netflix's ad countries chose the plan with ads. That sounds like customers trading down. It isn't. Every one of those viewers gets paid for twice: once by the subscriber, and once by an advertiser. Netflix now works with more than four thousand advertisers, up seventy percent in a year. The cheap plan isn't a discount. It's a second customer hiding inside the first.",
+      "visuals": [
+        "family watching tv",
+        "tv commercial break living room",
+        "advertising billboard city"
+      ],
+      "callouts": [
+        {
+          "at": "more than sixty percent",
+          "text": "60%+",
+          "label": "new sign-ups choosing ads, Q1 2026"
+        },
+        {
+          "at": "four thousand advertisers",
+          "text": "4,000+",
+          "label": "Netflix advertisers"
+        },
+        {
+          "at": "seventy percent in",
+          "text": "+70%",
+          "label": "advertisers, year over year"
+        }
+      ]
+    },
+    {
+      "narration": "Advertising is still small next to subscriptions, but it is the fastest-growing piece. In twenty twenty-five it grew more than two and a half times, to more than one point five billion dollars. For this year, Netflix first promised to double it to three billion. In October it trimmed that to about two point seven billion, because some of its ad tools rolled out slower than planned. Remember that number. It's going to matter when we ask whether this machine can last. But first, the part that really explains why Netflix could walk away from Warner Bros.",
+      "visuals": [
+        "tv commercial break living room",
+        "smartphone video streaming",
+        "office presentation screen"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Netflix's ad business",
+        "subtitle": "2025 = 'over $1.5B'; 2026 target cut in Oct 2026",
+        "labels": [
+          "2025",
+          "2026 first target",
+          "2026 latest"
+        ],
+        "values": [
+          1.5,
+          3.0,
+          2.7
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "2026 latest",
+        "source": "Netflix shareholder letters"
+      },
+      "callouts": [
+        {
+          "at": "two and a half times",
+          "text": "2.5x+",
+          "label": "ad revenue growth, 2025"
+        }
+      ]
+    },
+    {
+      "chapter": "The show costs the same",
+      "narration": "Here's the physics. A show costs the same to make whether ten million people watch it or a hundred million. In just the first nine months of twenty twenty-six, Netflix expensed twelve point eight billion dollars of content. That's an enormous bill, but it's mostly fixed. So every extra subscriber, every price rise, every ad sold, lands on top of a cost that barely moves. Supermarkets can't do that; every extra customer means another box on the shelf. Netflix sells the same episode again and again, to hundreds of millions of people, at almost no extra cost.",
+      "visuals": [
+        "film set camera crew",
+        "movie clapperboard",
+        "film crew lighting"
+      ],
+      "images": [
+        "commons:Netflix Albuquerque Studios"
+      ],
+      "callouts": [
+        {
+          "at": "twelve point eight billion",
+          "text": "$12.8 billion",
+          "label": "content expensed, Jan–Sep 2026"
+        }
+      ]
+    },
+    {
+      "narration": "You can watch that physics play out in the margins. In twenty twenty-four, Netflix kept twenty-six point seven cents of operating profit from every dollar of revenue. In twenty twenty-five, twenty-nine point five. This year it expects thirty-one point five. And in the third quarter of twenty twenty-six it hit thirty-four point six percent. More than a third of every dollar you pay Netflix is profit, after paying for every show, every server and every employee. That's a margin most media companies, and frankly most tech companies, can only dream about.",
+      "visuals": [
+        "film crew lighting",
+        "data center servers",
+        "office building glass"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "How much of each dollar Netflix keeps",
+        "subtitle": "Operating margin; 2026 = full-year forecast",
+        "labels": [
+          "2024",
+          "2025",
+          "2026 forecast",
+          "Q3 2026"
+        ],
+        "values": [
+          26.7,
+          29.5,
+          31.5,
+          34.6
+        ],
+        "prefix": "",
+        "suffix": "%",
+        "decimals": 1,
+        "highlight": "Q3 2026",
+        "source": "Netflix shareholder letters"
+      }
+    },
+    {
+      "title_card": "Net income beat operating income",
+      "kicker": "The strangest quarter",
+      "narration": "And then the Warner Bros. check arrived, and produced one of the strangest quarters in Netflix history. The fee didn't count as sales. It was booked as interest and other income. So in the first quarter, Netflix's operating income was three point nine six billion dollars, but its net income was five point two eight billion. The company reported more profit than its actual business produced, because a rival paid it to go away. That's the moment you realise: losing Warner Bros. was one of the most profitable things Netflix did all year.",
+      "visuals": [
+        "office building glass",
+        "contract signing desk",
+        "newspaper business section"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Q1 2026: the check changed the math",
+        "subtitle": "Netflix, first quarter 2026",
+        "labels": [
+          "Operating income",
+          "Net income"
+        ],
+        "values": [
+          3.96,
+          5.28
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 2,
+        "highlight": "Net income",
+        "source": "Netflix Q1 2026 letter"
+      }
+    },
+    {
+      "narration": "If you like seeing the hidden forces behind the things you pay for every month, that's what this channel does every week, so it's worth subscribing. Because there's one more lever Netflix pulled, and you've probably felt it yourself. Remember sharing a password with a friend, or an ex, or a cousin in another city? Netflix turned that into a product. In the US, adding an extra member now costs seven ninety-nine a month with ads, or nine ninety-nine without. Borrowers became customers. Netflix didn't need new shows to grow; it needed to send the bill to people already watching.",
+      "visuals": [
+        "friends watching tv couch",
+        "smartphone login screen",
+        "laptop streaming movie"
+      ],
+      "callouts": [
+        {
+          "at": "seven ninety-nine a",
+          "text": "$7.99",
+          "label": "extra member, with ads"
+        },
+        {
+          "at": "nine ninety-nine without",
+          "text": "$9.99",
+          "label": "extra member, no ads"
+        }
+      ]
+    },
+    {
+      "chapter": "Why Netflix wants Christmas football",
+      "narration": "So why is a streaming service suddenly showing football? This quarter Netflix lined up what it calls its biggest live slate ever: the NFL's first Thanksgiving Eve game, a Christmas Day doubleheader, and the Tyson Fury versus Anthony Joshua fight. Live events do two things a back catalogue can't. They create ad breaks people actually sit through, because you can't skip ahead in a live game. And they give subscribers a reason to stay on the calendar, not just on the couch. A Christmas game is a reason not to cancel in December.",
+      "visuals": [
+        "american football stadium",
+        "boxing ring arena",
+        "stadium crowd night"
+      ],
+      "images": [
+        "commons:American football game stadium"
+      ]
+    },
+    {
+      "chapter": "Where the money goes",
+      "narration": "Now, all of this produces a mountain of cash. Netflix's free cash flow went from six point nine billion dollars in twenty twenty-four, to nine point five billion in twenty twenty-five, to a forecast of about twelve billion this year. And here's where the Warner Bros. money went. While the deal was pending, Netflix paused its share buybacks to hoard cash. The moment it walked away, it switched them back on. In the third quarter alone it bought back four point eight billion dollars of its own stock, its largest quarter of buybacks ever.",
+      "visuals": [
+        "office building glass",
+        "city skyline night",
+        "office presentation screen"
+      ],
+      "images": [
+        "commons:Netflix building Hollywood"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "The cash machine",
+        "subtitle": "Free cash flow; 2026 = forecast (Oct 2026)",
+        "labels": [
+          "2024",
+          "2025",
+          "2026 forecast"
+        ],
+        "values": [
+          6.9,
+          9.5,
+          12.0
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "2026 forecast",
+        "source": "Netflix shareholder letters"
+      },
+      "callouts": [
+        {
+          "at": "four point eight billion",
+          "text": "$4.8 billion",
+          "label": "buybacks, Q3 2026"
+        }
+      ]
+    },
+    {
+      "narration": "Put the pieces together and the strategy is clear. Netflix doesn't need to buy a studio to grow. It already has the audience. It can raise prices, sell ads to the people on its cheapest plan, charge the borrowers, and add live events, all on top of a content bill that grows slower than revenue. Warner Bros. would have added famous characters, but at a price Netflix decided wasn't worth paying. Paramount paid it. Netflix took two point eight billion dollars and kept the simplest, most profitable machine in entertainment.",
+      "visuals": [
+        "film studio lot",
+        "movie theater seats",
+        "television remote control"
+      ],
+      "images": [
+        "commons:Warner Bros. Studios Burbank"
+      ],
+      "callouts": [
+        {
+          "at": "two point eight billion",
+          "text": "$2.8 billion",
+          "label": "the termination fee"
+        }
+      ]
+    },
+    {
+      "chapter": "Can it last?",
+      "narration": "But there are cracks. People aren't watching much more Netflix. In the second half of twenty twenty-five, members watched ninety-six billion hours, up just two percent. Netflix itself admits investors are worried about it. Growth now comes from charging each viewer more, not from more viewing. And that has limits. The ad business missed its first target, cut from three billion to about two point seven. Netflix also announced job cuts this quarter. And every price rise tests how far loyalty stretches before people start rotating services month to month.",
+      "visuals": [
+        "empty living room tv",
+        "television remote control",
+        "office meeting table"
+      ],
+      "callouts": [
+        {
+          "at": "ninety-six billion hours",
+          "text": "96 billion hours",
+          "label": "watched, H2 2025"
+        },
+        {
+          "at": "just two percent",
+          "text": "+2%",
+          "label": "viewing growth, year over year"
+        }
+      ]
+    },
+    {
+      "narration": "Still, the scoreboard is hard to argue with. In December twenty twenty-five, Netflix took nine percent of all TV viewing time in the United States, according to Nielsen. It's a utility now, like electricity for your evenings, and utilities can raise prices. The real test is whether advertising grows fast enough to carry the next phase, when there are simply not many households left to sign up. If the cheap plan keeps winning, Netflix becomes less like a subscription and more like a TV network that also charges admission.",
+      "visuals": [
+        "family watching tv",
+        "city apartment windows night",
+        "living room tv streaming"
+      ],
+      "callouts": [
+        {
+          "at": "nine percent of",
+          "text": "9.0%",
+          "label": "share of US TV time, Dec 2025"
+        }
+      ]
+    },
+    {
+      "chapter": "Your turn",
+      "narration": "So here's my question for you. Netflix is about nine dollars a month with ads, or twenty with none. Which one do you pay for, and would you switch to ads if the next price hike came? Tell me in the comments. And next time, we're looking at a video game company whose profits jumped while its console sales fell. How does that even happen? See you there.",
+      "visuals": [
+        "couple watching tv couch",
+        "video game controller",
+        "living room tv streaming"
+      ],
+      "callouts": [
+        {
+          "at": "about nine dollars",
+          "text": "$8.99 vs $19.99",
+          "label": "with ads vs without, US"
+        }
+      ]
+    }
+  ],
+  "fallback_images": [
+    "commons:Netflix headquarters Los Gatos",
+    "commons:Netflix building Hollywood",
+    "commons:Netflix Albuquerque Studios",
+    "commons:Netflix Shepperton Studios",
+    "commons:Warner Bros. water tower Burbank",
+    "commons:Warner Bros. Studios Burbank",
+    "commons:Paramount Pictures Bronson Gate",
+    "commons:Los Gatos California",
+    "commons:Sunset Bronson Studios"
+  ],
+  "sources": [
+    "Netflix Q4 2025 shareholder letter (Jan 20, 2026), SEC Form 8-K Exhibit 99.1",
+    "Netflix Q1 2026 shareholder letter (Apr 16, 2026), SEC Form 8-K Exhibit 99.1",
+    "Netflix Q3 2026 shareholder letter (Oct 20, 2026), SEC Form 8-K Exhibit 99.1",
+    "Netflix Form 10-Q for the quarter ended Sep 30, 2026",
+    "CBS News, 'Netflix raises its subscription prices' (Mar 27, 2026)",
+    "Engadget, 'Paramount agrees to buy Warner Bros. Discovery, pays Netflix $2.8 billion for breakup' (Feb 27, 2026)"
+  ],
+  "shorts": [
+    {
+      "title": "Netflix got paid $2.8 billion for losing a deal",
+      "headline": "Netflix lost. Then got paid.",
+      "narration": "Netflix lost the fight for Warner Bros. and got paid two point eight billion dollars. Netflix had offered twenty-seven seventy-five a share. Paramount bid thirty-one, and Netflix simply walked away. Paramount then paid Netflix the termination fee. Because it wasn't sales, Netflix booked it as other income, so in the first quarter its net income hit five point two eight billion dollars, far above the three point nine six billion its actual business earned. Losing Batman turned out to be one of Netflix's best trades of the year.",
+      "visuals": [
+        "contract signing desk",
+        "film studio lot",
+        "television remote control"
+      ],
+      "images": [
+        "commons:Warner Bros. water tower Burbank",
+        "commons:Netflix headquarters Los Gatos"
+      ],
+      "callouts": [
+        {
+          "at": "two point eight billion",
+          "text": "$2.8 billion",
+          "label": "termination fee"
+        },
+        {
+          "at": "Paramount bid thirty-one",
+          "text": "$31 vs $27.75",
+          "label": "offer per WBD share"
+        },
+        {
+          "at": "five point two eight",
+          "text": "$5.28B vs $3.96B",
+          "label": "net vs operating income, Q1"
+        }
+      ]
+    },
+    {
+      "title": "Netflix's cheapest plan is its smartest",
+      "headline": "The $8.99 plan pays twice",
+      "narration": "Netflix's cheapest plan might be its smartest product. In the US, standard with ads now costs eight ninety-nine a month. In early twenty twenty-six, more than sixty percent of new sign-ups in Netflix's ad countries picked it. Sounds like people trading down. But each of those viewers gets paid for twice: once by you, and once by an advertiser. Netflix now works with more than four thousand advertisers, and expects about two point seven billion dollars in ad revenue this year. The discount plan isn't a discount. It's a second customer.",
+      "visuals": [
+        "family watching tv",
+        "tv commercial break living room",
+        "smartphone video streaming"
+      ],
+      "images": [
+        "commons:Netflix headquarters Los Gatos"
+      ],
+      "callouts": [
+        {
+          "at": "eight ninety-nine a",
+          "text": "$8.99",
+          "label": "Standard with ads, US"
+        },
+        {
+          "at": "more than sixty percent",
+          "text": "60%+",
+          "label": "new sign-ups choosing ads"
+        },
+        {
+          "at": "two point seven billion",
+          "text": "$2.7 billion",
+          "label": "ad revenue forecast, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Netflix keeps over a third of every dollar you pay",
+      "headline": "A third of your fee is profit",
+      "narration": "More than a third of what you pay Netflix is profit. In the third quarter of twenty twenty-six, Netflix made twelve point nine billion dollars in revenue, and four point five billion of it was operating profit. That's a thirty-four point six percent margin. How? A show costs the same whether ten million people watch it or a hundred million. So every price rise and every new subscriber lands on top of a content bill that barely moves. Netflix sells the same episode again and again, at almost no extra cost.",
+      "visuals": [
+        "film set camera crew",
+        "movie clapperboard",
+        "couple watching tv couch"
+      ],
+      "images": [
+        "commons:Netflix Albuquerque Studios"
+      ],
+      "callouts": [
+        {
+          "at": "twelve point nine billion",
+          "text": "$12.9 billion",
+          "label": "revenue, Q3 2026"
+        },
+        {
+          "at": "four point five billion",
+          "text": "$4.5 billion",
+          "label": "operating income, Q3 2026"
+        },
+        {
+          "at": "thirty-four point six percent",
+          "text": "34.6%",
+          "label": "operating margin"
+        }
+      ]
+    }
+  ]
+}
