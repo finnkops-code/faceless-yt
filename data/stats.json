@@ -1,5 +1,5 @@
 {
-  "taken": "2026-12-18T10:39:37.730383+00:00",
+  "taken": "2026-12-18T12:51:09.821374+00:00",
   "channel": {
     "viewCount": "1582",
     "subscriberCount": "1",
@@ -143,7 +143,7 @@
       "likes": 6,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 59.1,
+      "views_per_day": 58.8,
       "subs_per_1k_views": 0.0
     },
     {
@@ -166,7 +166,7 @@
       "likes": 1,
       "shares": 0,
       "is_short": true,
-      "views_per_day": 5.0,
+      "views_per_day": 4.9,
       "subs_per_1k_views": 0.0
     },
     {
