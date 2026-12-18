@@ -1,0 +1,658 @@
+{
+  "slug": "011-why-the-ps5-keeps-getting-more-expensive",
+  "title": "The PS5 Is 6 Years Old. Why Is It $150 More?",
+  "title_options": [
+    "The PS5 Is 6 Years Old. Why Is It $150 More?",
+    "PlayStation Sells More Add-Ons Than Consoles",
+    "Sony Sold 35% Fewer PS5s. Profit Jumped 83%",
+    "Why Consoles Stopped Getting Cheaper"
+  ],
+  "growth_notes": "Stats (snapshot 17-12-2026 13:10 UTC): 1 subscriber, 1,582 views, still only 8 public videos (nothing new since 3-12). 003-010 are rendered as GitHub releases but not on YouTube, so their tests cannot be measured; this is the biggest bottleneck. Shorts: 'Why Costco's $1.50 hot dog never gets more expensive' 1,289 views, 52.5% viewed, 61.6 views/day lifetime; other Costco Shorts 69-71% viewed; abstract Amazon Shorts 12-15%. Long-form: Amazon 38.1% avg view, Costco 32.6%. 0 subs per 1k everywhere. Copy: one physical object + a price that behaves strangely. Avoid: segment talk without an object. The PS5 is the mirror image of the hot dog: a price that should fall but rises. Also pays off the tease at the end of 010, and is timed for Christmas and GTA VI. ONE test: a 'price moves the wrong way' question title on a famous product ('The PS5 Is 6 Years Old. Why Is It $150 More?'), versus news-event title (010) and company-paradox titles (002-009). Compare CTR and views/day after 7 days. Next run: 011 teases the most famous sneaker brand (Nike; fiscal Q2 2027 results just out).",
+  "pinned_comment": "Would you rather pay more for the console and less for games, or get a cheap box and pay for it slowly for years?",
+  "description": "The PlayStation 5 launched at $499.99 and now has a US list price of $649.99. We break down why consoles stopped getting cheaper and how PlayStation really makes money: memory chip costs, $9 billion of add-on content, the PlayStation Store margin, PlayStation Plus price changes, the end of game discs in 2028 and GTA VI. Numbers from Sony's financial results. PlayStation sales in dollars are converted at Sony's average exchange rate for the period; store sales are counted at full retail price.",
+  "tags": [
+    "ps5 price increase",
+    "why is ps5 so expensive",
+    "how playstation makes money",
+    "playstation 5",
+    "sony playstation",
+    "ps5 price 2026",
+    "playstation plus price",
+    "playstation store",
+    "gta 6 ps5",
+    "console prices",
+    "sony earnings",
+    "gaming industry explained",
+    "business explained",
+    "price tag physics"
+  ],
+  "category_id": "27",
+  "thumbnail": {
+    "text": "OLDER BUT PRICIER?",
+    "highlight": "PRICIER?",
+    "photo_query": "PlayStation 5 console",
+    "variants": [
+      {
+        "style": "number",
+        "number": "$649.99",
+        "label": "for a 2020 console"
+      },
+      {
+        "style": "band",
+        "text": "ADD-ONS OUTSELL THE CONSOLE",
+        "highlight": "ADD-ONS"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "chapter": "The box that got pricier",
+      "narration": "Electronics are supposed to get cheaper as they get older. A six-year-old phone? A six-year-old laptop? Nobody pays full price. Now try a PlayStation 5. It launched in November twenty twenty at four hundred and ninety-nine dollars. Today, the same basic console has a list price of six hundred and forty-nine. A hundred and fifty dollars more, for a machine that is six years older. And here's the part that makes no sense: after that price hike, Sony sold far fewer consoles, and PlayStation's profit went up by eighty-three percent.",
+      "visuals": [
+        "video game controller",
+        "electronics store shelf",
+        "gamer playing console"
+      ],
+      "images": [
+        "commons:PlayStation 5 console",
+        "commons:DualSense controller"
+      ],
+      "callouts": [
+        {
+          "at": "four hundred and ninety-nine",
+          "text": "$499.99",
+          "label": "PS5 launch price, 2020"
+        },
+        {
+          "at": "six hundred and forty-nine",
+          "text": "$649.99",
+          "label": "US list price since April 2026"
+        },
+        {
+          "at": "eighty-three percent",
+          "text": "+83%",
+          "label": "PlayStation operating profit, Jul–Sep 2026"
+        }
+      ]
+    },
+    {
+      "narration": "To see how strange this is, look at what consoles used to do. The first PlayStation launched in America at two hundred and ninety-nine dollars. Four years later, it cost ninety-nine. The PlayStation 4 arrived at three ninety-nine and got its first price cut in under two years. That was the deal everyone understood. Wait a while, and the box gets cheaper. Parts get cheaper, factories get better, and the savings reach you. The PS5 broke that rule twice in eight months.",
+      "visuals": [
+        "retro video game",
+        "vintage television",
+        "family playing videogame"
+      ],
+      "images": [
+        "commons:PlayStation console 1994",
+        "commons:PlayStation 4 console"
+      ],
+      "callouts": [
+        {
+          "at": "two hundred and ninety-nine",
+          "text": "$299 → $99",
+          "label": "first PlayStation, 1995 to 1999"
+        },
+        {
+          "at": "three ninety-nine and",
+          "text": "$399.99 → $349.99",
+          "label": "PlayStation 4, cut in October 2015"
+        },
+        {
+          "at": "twice in eight",
+          "text": "2 price hikes",
+          "label": "August 2025 and April 2026"
+        }
+      ]
+    },
+    {
+      "narration": "First, in August twenty twenty-five, every model went up by fifty dollars. Then, in April twenty twenty-six, the standard console went up by another hundred. But the standard console isn't even the worst case. Watch the cheapest PlayStation 5, the one without a disc drive. At launch it was three hundred and ninety-nine dollars. Now it's five hundred and ninety-nine. The budget option got fifty percent more expensive. It now costs a hundred dollars more than the premium one did on day one.",
+      "visuals": [
+        "cardboard box delivery",
+        "shopping cart store",
+        "video game controller"
+      ],
+      "images": [
+        "commons:PlayStation 5 Digital Edition",
+        "commons:PlayStation 5 console"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "The cheapest PS5 went the wrong way",
+        "subtitle": "US list price, Digital Edition",
+        "labels": [
+          "2020",
+          "2023",
+          "Aug 2025",
+          "Apr 2026"
+        ],
+        "values": [
+          399.99,
+          449.99,
+          499.99,
+          599.99
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "decimals": 2,
+        "highlight": "Apr 2026",
+        "source": "PlayStation Blog, PlatPrices"
+      },
+      "callouts": [
+        {
+          "at": "up by fifty dollars",
+          "text": "+$50",
+          "label": "every model, August 2025"
+        },
+        {
+          "at": "up by another hundred",
+          "text": "+$100",
+          "label": "standard PS5, April 2026"
+        },
+        {
+          "at": "fifty percent more",
+          "text": "+50%",
+          "label": "Digital Edition since launch"
+        }
+      ]
+    },
+    {
+      "chapter": "The chip problem",
+      "narration": "So why? Sony's official answer was one careful phrase: continued pressures in the global economic landscape. Behind it sits a tiny part. Memory chips. The same kind of chips that data centers are buying in huge quantities. In its annual report, Sony warned about a global surge in demand for memory, bringing higher prices and shortages. It even told investors that this year's PlayStation sales depend on how much memory it can buy at reasonable prices. Read that again. Not how many people want one. How much memory it can afford.",
+      "visuals": [
+        "circuit board chip",
+        "data center servers",
+        "electronics factory worker"
+      ],
+      "images": [
+        "commons:DDR5 SDRAM module"
+      ]
+    },
+    {
+      "narration": "But a cost problem only explains half of it. Because for decades, console makers had a habit: when the box was expensive to build, they swallowed the difference. When the PlayStation 5 came out, Sony did exactly that. It took until August twenty twenty-one, about nine months, before the five hundred dollar version stopped losing money. The four hundred dollar version was still being sold for less than it cost to make. So why did Sony eat the cost then, and pass it on to you now? The answer is in what happens after you plug it in.",
+      "visuals": [
+        "electronics factory worker",
+        "warehouse shelves boxes",
+        "living room tv"
+      ],
+      "images": [
+        "commons:PlayStation 5 console"
+      ],
+      "callouts": [
+        {
+          "at": "about nine months",
+          "text": "~9 months",
+          "label": "until the $499 PS5 stopped losing money"
+        },
+        {
+          "at": "four hundred dollar version",
+          "text": "Sold below cost",
+          "label": "$399 Digital Edition, August 2021"
+        }
+      ]
+    },
+    {
+      "chapter": "Nine billion in extras",
+      "narration": "Here is everything PlayStation sold in its last full financial year, about thirty-one billion dollars' worth. The consoles themselves? Six point three billion. One dollar in every five. Network services, mostly PlayStation Plus, brought in five point one. Full games, downloaded from the store: seven billion. And the biggest slice of all wasn't a console, a game, or a subscription. It was nine billion dollars of add-ons.",
+      "visuals": [
+        "living room tv",
+        "gamer playing console",
+        "video game controller"
+      ],
+      "images": [
+        "commons:DualSense controller"
+      ],
+      "chart": {
+        "type": "hbar",
+        "title": "What PlayStation really sells",
+        "subtitle": "FY ended March 2026, at 150.7 yen per dollar",
+        "labels": [
+          "Add-on content",
+          "Downloaded games",
+          "Consoles",
+          "Network services",
+          "Games on disc"
+        ],
+        "values": [
+          9.0,
+          7.0,
+          6.3,
+          5.1,
+          0.8
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Add-on content",
+        "source": "Sony FY26 Q2 supplemental information"
+      },
+      "callouts": [
+        {
+          "at": "thirty-one billion dollars'",
+          "text": "$31 billion",
+          "label": "PlayStation sales, year to March 2026"
+        },
+        {
+          "at": "One dollar in every",
+          "text": "1 in 5 dollars",
+          "label": "comes from consoles"
+        }
+      ]
+    },
+    {
+      "title_card": "The box is the front door",
+      "kicker": "The real product",
+      "narration": "Virtual outfits. Battle passes. In-game coins. Expansion packs. Things with no box, no shipping, and no memory chips inside. PlayStation's customers spend more on extras inside games than they do on PlayStations. If you like finding the hidden forces behind everyday prices, subscribe, because that's what we do here every week. And now that you've seen that number, the price of the console starts to look very different. The box is no longer the product. It's the front door.",
+      "visuals": [
+        "gamer headset playing",
+        "teenager playing videogame",
+        "hands game controller"
+      ],
+      "images": [
+        "commons:DualSense controller"
+      ]
+    },
+    {
+      "chapter": "Thirty cents on the dollar",
+      "narration": "Now, one honest footnote, because it matters. Sony doesn't keep that whole nine billion. When you buy a game or an add-on in the PlayStation Store, Sony counts the full price as its sale, then most of it goes to the company that made the game. So what's Sony's slice? A British court spent this spring digging into exactly that. Its judgment says Sony targets a margin of thirty percent of the retail price. Roughly thirty cents of each dollar, from games that somebody else paid to develop.",
+      "visuals": [
+        "courthouse columns",
+        "credit card online payment",
+        "software developer office"
+      ],
+      "callouts": [
+        {
+          "at": "thirty percent of the",
+          "text": "30%",
+          "label": "margin Sony targets on store sales"
+        }
+      ]
+    },
+    {
+      "narration": "That case was brought on behalf of about twelve million British players, who said the cut was too high. They wanted roughly two billion pounds, including interest. On the seventeenth of November, the tribunal threw out the whole claim. And its reasoning is the key to this entire story. It looked at PlayStation as one system, where consoles are sold cheaply and the money comes back through games. The low price of the box, and the cut on the games, are two halves of the same price tag.",
+      "visuals": [
+        "gavel courtroom",
+        "london city street",
+        "video game controller"
+      ],
+      "images": [
+        "commons:PlayStation 5 games"
+      ],
+      "callouts": [
+        {
+          "at": "twelve million British players",
+          "text": "~12.2 million",
+          "label": "UK players covered by the claim"
+        },
+        {
+          "at": "roughly two billion pounds",
+          "text": "~£2 billion",
+          "label": "claimed, including interest"
+        }
+      ]
+    },
+    {
+      "narration": "You can even put a number on what comes in through the second half. Take everything PlayStation sold last year, and remove the consoles. Spread the rest over the people who play in an average month. It works out at around two hundred dollars per player, per year. Some spend nothing, some spend thousands. But after three years, that's about six hundred dollars of sales, more than the original price of the console itself. That's why cheap boxes used to make sense.",
+      "visuals": [
+        "friends playing videogame",
+        "hands game controller",
+        "credit card online payment"
+      ],
+      "images": [
+        "commons:DualSense controller"
+      ],
+      "callouts": [
+        {
+          "at": "around two hundred dollars",
+          "text": "~$200 a year",
+          "label": "sales per monthly player, excluding consoles"
+        },
+        {
+          "at": "about six hundred dollars",
+          "text": "~$600",
+          "label": "sales per player after three years"
+        }
+      ]
+    },
+    {
+      "chapter": "Fewer boxes, more profit",
+      "narration": "So what happens when one half goes up? We just found out. Between July and September, Sony shipped two point six million PlayStation 5s. A year earlier, it was four million. That's a drop of thirty-five percent. In most businesses, that's a disaster. But the number of people using PlayStation every month didn't fall. It rose, from a hundred and nineteen million to a hundred and twenty-seven million. Fewer people walked through the door, but the building had never been so full in September.",
+      "visuals": [
+        "electronics store shelf",
+        "friends playing videogame",
+        "gamer playing console"
+      ],
+      "images": [
+        "commons:PlayStation 5 console"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "PS5 consoles shipped",
+        "subtitle": "July to September quarter, worldwide",
+        "labels": [
+          "2025",
+          "2026"
+        ],
+        "values": [
+          4.0,
+          2.6
+        ],
+        "prefix": "",
+        "suffix": " million",
+        "decimals": 1,
+        "highlight": "2026",
+        "source": "Sony FY26 Q2 supplemental information"
+      },
+      "callouts": [
+        {
+          "at": "drop of thirty-five",
+          "text": "-35%",
+          "label": "PS5 shipments, year over year"
+        },
+        {
+          "at": "hundred and nineteen million",
+          "text": "119M → 127M",
+          "label": "monthly active PlayStation users"
+        }
+      ]
+    },
+    {
+      "narration": "And operating profit jumped eighty-three percent, to two hundred and twenty billion yen, or about one point four billion dollars. Let's be fair to that number, though. The year before was weighed down by one-off charges, mainly a write-down on Bungie, the studio behind Destiny. Strip those out, and profit still grew by about twenty-nine percent. With a third fewer consoles. Sony's explanation lists two engines: network services, and its own games. Neither of them is the console.",
+      "visuals": [
+        "office building glass",
+        "gamer headset playing",
+        "living room tv"
+      ],
+      "images": [
+        "commons:Sony headquarters Minato Tokyo"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "PlayStation operating profit",
+        "subtitle": "July to September quarter",
+        "labels": [
+          "2025",
+          "2025 without one-offs",
+          "2026"
+        ],
+        "values": [
+          120.4,
+          170.2,
+          220.1
+        ],
+        "prefix": "¥",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "2026",
+        "source": "Sony Q2 FY2026 results"
+      },
+      "callouts": [
+        {
+          "at": "one point four billion",
+          "text": "~$1.4 billion",
+          "label": "operating profit in one quarter"
+        },
+        {
+          "at": "about twenty-nine percent",
+          "text": "+29%",
+          "label": "growth without one-offs"
+        }
+      ]
+    },
+    {
+      "chapter": "The monthly nudge",
+      "narration": "Look closer at that first engine. In the same quarter, network services grew by about nineteen percent. And here too, the price tag moved. In May, new subscribers started paying more for a month of PlayStation Plus. The top tier went from seventeen ninety-nine to nineteen ninety-nine. But the twelve-month price stayed the same. That's not an accident of rounding. It's a nudge. A monthly player can leave any time. A yearly player has already paid.",
+      "visuals": [
+        "calendar pages",
+        "credit card online payment",
+        "hands game controller"
+      ],
+      "callouts": [
+        {
+          "at": "about nineteen percent",
+          "text": "+19%",
+          "label": "network services sales, Jul–Sep 2026"
+        },
+        {
+          "at": "seventeen ninety-nine to",
+          "text": "$17.99 → $19.99",
+          "label": "PS Plus Premium, one month"
+        }
+      ]
+    },
+    {
+      "chapter": "The end of the disc",
+      "narration": "Then there's the disc. In July, Sony announced that new PlayStation games will stop coming on physical discs from January twenty twenty-eight. You can see why it isn't scared. Seventy-eight percent of full games sold last year were already downloads. But look at what disappears along with the plastic. With a disc, a shop takes a share, and you can lend it, resell it, or buy it used. With a download, there's one main store. And we've already seen who owns that one.",
+      "visuals": [
+        "dvd disc",
+        "video game store",
+        "download phone screen"
+      ],
+      "images": [
+        "commons:PlayStation 5 games",
+        "commons:Blu-ray disc"
+      ],
+      "callouts": [
+        {
+          "at": "January twenty twenty-eight",
+          "text": "January 2028",
+          "label": "no more discs for new games"
+        },
+        {
+          "at": "Seventy-eight percent of",
+          "text": "78%",
+          "label": "of full games sold were downloads"
+        }
+      ]
+    },
+    {
+      "chapter": "Thirty-nine million players",
+      "narration": "And last month, the machine got its ultimate test. Grand Theft Auto six. Its publisher reported three point seven nine billion dollars of sales on the first day. Sony says more than thirty-nine million people played it on PlayStation 5 in the first four days, its biggest launch ever. Sony didn't make that game. It didn't pay to develop it. But for every copy sold through its store, it takes a share, and then another share of whatever those players buy inside it, for years.",
+      "visuals": [
+        "gamer playing console",
+        "friends playing videogame",
+        "city skyline night"
+      ],
+      "callouts": [
+        {
+          "at": "three point seven nine",
+          "text": "$3.79 billion",
+          "label": "GTA VI first-day sales, all platforms"
+        },
+        {
+          "at": "more than thirty-nine million",
+          "text": "39 million+",
+          "label": "PS5 players in four days"
+        }
+      ]
+    },
+    {
+      "chapter": "Can it last?",
+      "narration": "So here's how I read that price tag. It's a company that no longer needs to pay you to come in. Early on, every console sold cheaply buys years of future spending. Six years in, almost ninety-eight million have been shipped, and the crowd is already inside. But that's also the risk. Fewer new boxes today means fewer new players tomorrow. In May, a month after the hike, PlayStation 5 sales in America were down fifty-eight percent. And Sony says it hasn't decided when the next PlayStation comes, or what it will cost.",
+      "visuals": [
+        "electronics store shelf",
+        "friends playing videogame",
+        "teenager playing videogame"
+      ],
+      "images": [
+        "commons:PlayStation 5 console",
+        "commons:Sony headquarters Minato Tokyo"
+      ],
+      "callouts": [
+        {
+          "at": "almost ninety-eight million",
+          "text": "97.9 million",
+          "label": "PS5 consoles shipped by Sept 2026"
+        },
+        {
+          "at": "down fifty-eight percent",
+          "text": "-58%",
+          "label": "US PS5 units, May 2026 (Circana)"
+        }
+      ]
+    },
+    {
+      "chapter": "Your turn",
+      "narration": "So here's my question. Would you rather pay more for the console and less for the games, or get a cheap box and pay for it slowly, for years? Tell me in the comments, and tell me which company I should open up next. Because next time, we're looking at the most famous sneaker brand on earth, and why it's suddenly shrinking. See you there.",
+      "visuals": [
+        "hands game controller",
+        "running shoes",
+        "living room tv"
+      ],
+      "images": [
+        "commons:DualSense controller"
+      ]
+    }
+  ],
+  "fallback_images": [
+    "commons:PlayStation 5 console",
+    "commons:DualSense controller",
+    "commons:PlayStation 5 Digital Edition",
+    "commons:PlayStation 4 console",
+    "commons:DualShock 4 controller",
+    "commons:PlayStation console 1994",
+    "commons:PlayStation 2 console",
+    "commons:PlayStation VR2",
+    "commons:Sony headquarters Minato Tokyo"
+  ],
+  "sources": [
+    "Sony Group, Supplemental Information for Q2 FY2026 (Nov 5, 2026): sales by category, PS5 units, MAU, download ratio",
+    "Sony Group, Q2 FY2026 Consolidated Financial Results, SEC Form 6-K (Nov 5, 2026)",
+    "Sony Group, FY2025 Consolidated Financial Results, SEC Form 6-K (May 8, 2026)",
+    "Sony Group Form 20-F, fiscal year ended March 31, 2026 (risk factors: memory)",
+    "PlayStation Blog, 'New price changes for PS5, PS5 Pro and PlayStation Portal' (Mar 27, 2026)",
+    "PlayStation Blog, 'Physical disc production ending in January 2028' (Jul 1, 2026)",
+    "PlatPrices, 'PS5 Price History' (Nov 28, 2026)",
+    "Gaming Profile Viewer, 'Console prices in 2026' (Oct 7, 2026)",
+    "Sony Computer Entertainment America, PlayStation 4 price reduction (Oct 8, 2015)",
+    "GameSpot, 'PS5 No Longer Being Sold At A Loss' (Aug 4, 2021)",
+    "TalkEsport and TechBriefly on the UK Competition Appeal Tribunal ruling, Neill v Sony (Nov 17, 2026)",
+    "Thundertiger Europe, PlayStation Plus price changes (May 20, 2026)",
+    "Take-Two Interactive, Grand Theft Auto VI day-one sales (Nov 2026)",
+    "Latin Times, GTA VI PS5 players, citing Sony Interactive Entertainment (Nov 25, 2026)",
+    "Circana US May 2026 data, via Shattered (Jul 2026)"
+  ],
+  "shorts": [
+    {
+      "title": "The PS5 costs $150 more than when it launched",
+      "headline": "6 years older. $150 more.",
+      "narration": "The PlayStation 5 is six years old, and it costs a hundred and fifty dollars more than on day one. It launched at four ninety-nine. Today the list price is six forty-nine. The cheapest version is even worse: from three ninety-nine to five ninety-nine. That's fifty percent more. Old consoles did the opposite. The first PlayStation fell from two ninety-nine to ninety-nine dollars in about four years. So what changed? Memory chips got expensive. And Sony no longer needs a cheap box to pull you in, because a hundred and twenty-seven million people already play every month.",
+      "visuals": [
+        "video game controller",
+        "electronics store shelf",
+        "circuit board chip"
+      ],
+      "images": [
+        "commons:PlayStation 5 console",
+        "commons:PlayStation console 1994"
+      ],
+      "callouts": [
+        {
+          "at": "a hundred and fifty",
+          "text": "+$150",
+          "label": "standard PS5 since launch"
+        },
+        {
+          "at": "launched at four ninety-nine",
+          "text": "$499.99 → $649.99",
+          "label": "PS5 US list price"
+        },
+        {
+          "at": "from three ninety-nine",
+          "text": "$399.99 → $599.99",
+          "label": "PS5 Digital Edition"
+        },
+        {
+          "at": "from two ninety-nine",
+          "text": "$299 → $99",
+          "label": "first PlayStation"
+        },
+        {
+          "at": "hundred and twenty-seven",
+          "text": "127 million",
+          "label": "monthly PlayStation users"
+        }
+      ]
+    },
+    {
+      "title": "PlayStation sells more add-ons than consoles",
+      "headline": "Skins outsell the console",
+      "narration": "People spend more on extras inside PlayStation games than on PlayStations. In its last full year, PlayStation sold about six point three billion dollars of consoles. Add-ons, like outfits, coins and battle passes, came to nine billion. Sony doesn't keep all of that. Most goes to the game's maker, but a British court found Sony targets a margin of about thirty percent of the store price. No box, no shipping, no chips. That's why the console is only the front door. The real business starts after you plug it in.",
+      "visuals": [
+        "gamer headset playing",
+        "hands game controller",
+        "living room tv"
+      ],
+      "images": [
+        "commons:DualSense controller",
+        "commons:PlayStation 5 console"
+      ],
+      "callouts": [
+        {
+          "at": "about thirty percent of",
+          "text": "30%",
+          "label": "margin Sony targets on store sales"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "PlayStation sales in one year",
+        "subtitle": "Year to March 2026",
+        "labels": [
+          "Consoles",
+          "Add-ons"
+        ],
+        "values": [
+          6.3,
+          9.0
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Add-ons",
+        "source": "Sony FY26 Q2 supplement",
+        "at": "six point three billion"
+      }
+    },
+    {
+      "title": "PS5 sales fell 35%. Profit jumped 83%",
+      "headline": "Fewer consoles. More profit.",
+      "narration": "Sony sold thirty-five percent fewer PlayStation 5s, and PlayStation's profit jumped eighty-three percent. Between July and September, it shipped two point six million consoles, down from four million a year earlier. Part of the jump is easy: last year had big one-off charges. But without them, profit still grew about twenty-nine percent. How? Because the money isn't in the box. Subscriptions grew. Sony's own games grew. And the number of monthly players rose to a hundred and twenty-seven million. Sony can sell fewer doors, as long as the house is full.",
+      "visuals": [
+        "gamer playing console",
+        "electronics store shelf",
+        "friends playing videogame"
+      ],
+      "images": [
+        "commons:PlayStation 5 console",
+        "commons:Sony headquarters Minato Tokyo"
+      ],
+      "callouts": [
+        {
+          "at": "thirty-five percent fewer",
+          "text": "-35%",
+          "label": "PS5 shipments, Jul–Sep 2026"
+        },
+        {
+          "at": "eighty-three percent",
+          "text": "+83%",
+          "label": "operating profit"
+        },
+        {
+          "at": "two point six million",
+          "text": "4.0M → 2.6M",
+          "label": "PS5 consoles shipped"
+        },
+        {
+          "at": "about twenty-nine percent",
+          "text": "+29%",
+          "label": "profit growth without one-offs"
+        },
+        {
+          "at": "a hundred and twenty-seven",
+          "text": "127 million",
+          "label": "monthly players"
+        }
+      ]
+    }
+  ]
+}
