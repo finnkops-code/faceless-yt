@@ -1,0 +1,661 @@
+{
+  "slug": "012-how-nike-makes-money",
+  "title": "Nike Keeps Under $7 of Every $100. Who Gets the Rest?",
+  "title_options": [
+    "Nike Keeps Under $7 of Every $100. Who Gets the Rest?",
+    "Nike Has 6 Outlets for Every Normal Store",
+    "Who Really Gets the Money From a $100 Nike Shoe?",
+    "Nike's Logo Cost $35. Its Athletes Cost $15.5 Billion"
+  ],
+  "growth_notes": "Stats (snapshot 20-12-2026 12:22 UTC): 1 subscriber, 1,582 views, 8 public videos; nothing new public since 3-12. 003-011 are rendered as GitHub releases but absent from the channel stats, so their tests cannot be measured. Only 2 long-forms are live, so conclusions are weak. Shorts: Costco $1.50 hot dog 1,289 views, 54 views/day, 52.5% viewed; other Costco Shorts 69-71% viewed but 66-113 views; abstract Amazon Shorts 12-15% viewed. Long-form: Amazon 38.1% viewed, Costco 32.6%. 0 subscribers gained. Copy: one physical object with a price everybody knows. Avoid: segment talk without an object. Topic: Nike, news hook = fiscal Q2 2027 results of 17-12-2026 (sales -11%, profit -31%), and it pays off the tease at the end of 011. ONE test: a 'who gets the rest of your $100' money-split title and structure, versus the price-paradox question of 011 and the news title of 010. Compare CTR, average view % and views/day 7 days after publishing. Two different $100s are used on purpose and separated in the narration: $100 shelf price (2014 breakdown) and $100 of Nike's own sales (FY2026 10-K). Next run: 012 teases LEGO (record first half of 2026).",
+  "pinned_comment": "Be honest: when did you last pay full price for a pair of Nikes, and what would make you do it again?",
+  "description": "Nike kept less than $7 of every $100 in sales last year. We follow the money behind a pair of sneakers: what a Nike shoe costs to make, who makes it, the $15.5 billion promised to athletes and teams, why Nike runs six outlets for every regular store, and why it is now selling less on purpose. Numbers from Nike's fiscal 2026 annual report and its results of December 17, 2026. The $100 shoe breakdown is a 2014 figure reported by the Portland Business Journal; costs differ per model and have changed since.",
+  "tags": [
+    "how nike makes money",
+    "nike",
+    "how much does it cost to make nike shoes",
+    "nike shoe cost breakdown",
+    "air force 1",
+    "nike earnings",
+    "nike outlet",
+    "nike sales decline",
+    "why is nike struggling",
+    "sneaker industry",
+    "air jordan",
+    "nike business model",
+    "business explained",
+    "price tag physics"
+  ],
+  "category_id": "27",
+  "thumbnail": {
+    "text": "WHO GETS YOUR $100?",
+    "highlight": "$100?",
+    "photo_query": "Nike sneakers",
+    "variants": [
+      {
+        "style": "number",
+        "number": "$15.5 BILLION",
+        "label": "promised to athletes and teams"
+      },
+      {
+        "style": "band",
+        "text": "6 OUTLETS FOR EVERY STORE",
+        "highlight": "6 OUTLETS"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "chapter": "Who gets your $100?",
+      "narration": "Nike doesn't own a single shoe factory. You probably know somebody wearing a pair right now. And yet, out of every hundred dollars that came in last year, it kept less than seven. So who gets the other ninety-three? Some of it goes to factories in Vietnam. Some goes to athletes and teams, who have been promised more money than Nike earned in the last three years put together. And a surprising part of the answer is sitting in a clearance rack, marked down, in a store that Nike built itself.",
+      "visuals": [
+        "sneakers shoe store",
+        "running shoes runner",
+        "shoe store shelves"
+      ],
+      "images": [
+        "commons:Nike Air Force 1 sneakers",
+        "commons:Nike store exterior"
+      ],
+      "callouts": [
+        {
+          "at": "less than seven",
+          "text": "$6.70",
+          "label": "kept from every $100 of sales, FY2026"
+        },
+        {
+          "at": "the other ninety-three",
+          "text": "$93",
+          "label": "goes to someone else"
+        }
+      ]
+    },
+    {
+      "chart": {
+        "type": "bar",
+        "title": "Where a $100 sneaker goes",
+        "subtitle": "Typical Nike shoe, 2014 breakdown",
+        "labels": [
+          "Making and shipping",
+          "Nike's share",
+          "The shop's share"
+        ],
+        "values": [
+          28.5,
+          21.5,
+          50
+        ],
+        "prefix": "$",
+        "decimals": 2,
+        "highlight": "The shop's share",
+        "source": "Portland Business Journal, 2014"
+      },
+      "narration": "Let's start with the shoe itself. Back in twenty fourteen, the Portland Business Journal reported on a chart shared by a Nike manager at a university workshop. It broke down a typical hundred-dollar sneaker. Making it and shipping it cost Nike about twenty-eight dollars and fifty cents. Nike then sold it to a shop for fifty. And the shop sold it to you for a hundred. The numbers are old, and every model is different. But look at the shape. The biggest slice of that hundred dollars didn't go to Nike at all. It went to the shop.",
+      "visuals": [
+        "shoe store customer",
+        "sneakers shoe box",
+        "shoe factory production"
+      ],
+      "images": [
+        "commons:Nike shoe box",
+        "commons:Sneaker store interior"
+      ]
+    },
+    {
+      "narration": "Of course, the shop has rent, staff and discounts to pay for. And so does Nike. After marketing, salaries and taxes, that same chart left Nike with about four dollars and fifty cents. Four fifty, on a hundred-dollar shoe. So here's the obvious idea. If the shop takes half, why not get rid of the shop? Nike had exactly that idea. It turned into one of the most expensive lessons in retail. But to see why, you first need to know what Nike actually does with your money.",
+      "visuals": [
+        "shoe store cashier",
+        "shopping bags customer",
+        "sneakers shoe store"
+      ],
+      "images": [
+        "commons:Foot Locker store"
+      ],
+      "callouts": [
+        {
+          "at": "four dollars and fifty",
+          "text": "$4.50",
+          "label": "Nike's profit on a $100 shoe (2014)"
+        },
+        {
+          "at": "takes half",
+          "text": "50%",
+          "label": "of the shelf price went to the shop"
+        }
+      ]
+    },
+    {
+      "chart": {
+        "type": "hbar",
+        "title": "Where Nike shoes are made",
+        "subtitle": "Share of Nike Brand footwear, fiscal 2026",
+        "labels": [
+          "Vietnam",
+          "Indonesia",
+          "China",
+          "Everywhere else"
+        ],
+        "values": [
+          52,
+          27,
+          16,
+          5
+        ],
+        "suffix": "%",
+        "decimals": 0,
+        "highlight": "Vietnam",
+        "source": "Nike 10-K, fiscal 2026"
+      },
+      "chapter": "A shoe company with no shoe factories",
+      "narration": "Because it doesn't make shoes. Not in the way you'd think. Nike's annual report says it plainly: the company owns no footwear factories. Fifteen independent manufacturers make its shoes, in ninety-five factories, across eleven countries. About half of all Nike shoes come from Vietnam. Another quarter or so comes from Indonesia, and most of the rest from China. There is one exception. Nike does own the plants that make its famous air cushions, in Missouri and in Vietnam. The bubble is Nike's. The shoe around it is made by somebody else.",
+      "visuals": [
+        "shoe factory workers",
+        "sewing machine factory",
+        "container ship port"
+      ],
+      "images": [
+        "commons:Nike Air Max sole",
+        "commons:Shoe factory Vietnam"
+      ]
+    },
+    {
+      "chart": {
+        "type": "hbar",
+        "title": "Every $100 that reaches Nike",
+        "subtitle": "Fiscal year to May 2026",
+        "labels": [
+          "Making the products",
+          "Running the company",
+          "Marketing",
+          "Tax and other",
+          "Nike's profit"
+        ],
+        "values": [
+          57.1,
+          24.5,
+          10.2,
+          1.5,
+          6.7
+        ],
+        "prefix": "$",
+        "decimals": 2,
+        "highlight": "Nike's profit",
+        "source": "Calculated from Nike 10-K, fiscal 2026"
+      },
+      "chapter": "Where every $100 goes",
+      "narration": "So what does Nike do? It designs, it ships, and above all, it makes you want the thing. Here is where a hundred dollars of Nike's own sales went last year. Not the shelf price this time. This is the money that actually reaches Nike. Fifty-seven dollars went on the products themselves. Twenty-four fifty went on running the company: wages, rent, technology, research. Ten went on marketing. After tax and a few smaller items, Nike kept six dollars and seventy cents.",
+      "visuals": [
+        "warehouse boxes conveyor",
+        "office workers meeting",
+        "sneakers shoe box"
+      ],
+      "images": [
+        "commons:Nike World Headquarters Beaverton"
+      ]
+    },
+    {
+      "chart": {
+        "type": "bar",
+        "title": "Wanting costs more than winning",
+        "subtitle": "Fiscal year to May 2026",
+        "labels": [
+          "Marketing",
+          "Net profit"
+        ],
+        "values": [
+          4.8,
+          3.1
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Marketing",
+        "source": "Nike 10-K, fiscal 2026"
+      },
+      "narration": "Stay on that marketing slice, because it's bigger than it looks. Nike calls it demand creation. That might be the most honest name in accounting. Last year, demand creation cost four point eight billion dollars. Nike's whole profit was three point one billion. So Nike spent about half as much again on making you want its products as it earned from selling them. And that's only the bill for one year.",
+      "visuals": [
+        "stadium crowd cheering",
+        "billboard city street",
+        "basketball player dunk"
+      ],
+      "images": [
+        "commons:Nike advertisement billboard",
+        "commons:Niketown New York"
+      ]
+    },
+    {
+      "chapter": "The $15.5 billion promise",
+      "narration": "The bigger number is in the small print. Nike has signed contracts with athletes, teams and leagues that run for years into the future. Add up everything it has already promised to pay, and you get fifteen and a half billion dollars. That's five times what Nike earned last year. And those deals are signed years ahead, before anyone knows which shoes will sell. When you buy a pair of Nikes, a slice of the price is rent. Rent for space inside your head.",
+      "visuals": [
+        "football players stadium",
+        "runner athletics track",
+        "basketball court game"
+      ],
+      "images": [
+        "commons:Nike football boots",
+        "commons:Nike basketball shoes"
+      ],
+      "callouts": [
+        {
+          "at": "fifteen and a half",
+          "text": "$15.5 billion",
+          "label": "promised in endorsement contracts"
+        },
+        {
+          "at": "five times what",
+          "text": "5×",
+          "label": "Nike's fiscal 2026 profit"
+        }
+      ]
+    },
+    {
+      "title_card": "The Swoosh cost $35",
+      "kicker": "Nike's best deal",
+      "narration": "Now compare that with the logo all those athletes are paid to wear. In nineteen seventy-one, Phil Knight asked a design student called Carolyn Davidson to draw a stripe for his new shoe. She sent him an invoice for thirty-five dollars. Years later, Nike thanked her with a gold ring and company stock. But that first invoice says a lot about this business. The Swoosh cost almost nothing to draw. Making it mean something is what costs billions, every single year.",
+      "visuals": [
+        "designer drawing sketch",
+        "pencil sketch paper",
+        "running shoes track"
+      ],
+      "images": [
+        "commons:Nike Cortez shoes",
+        "commons:Nike Waffle Trainer"
+      ],
+      "callouts": [
+        {
+          "at": "nineteen seventy-one",
+          "text": "1971",
+          "label": "the year the Swoosh was drawn"
+        }
+      ]
+    },
+    {
+      "chapter": "Cutting out the middleman",
+      "narration": "Which brings us back to that expensive idea. In twenty seventeen, Nike announced a plan to sell more through its own stores, its own website and its own app. No more sharing half the price. It cut ties with many of the shops that carried its shoes, including names like Macy's and DSW. And for a while, it looked brilliant. Sales climbed to a record of about fifty-one billion dollars. Then two things went wrong, and Nike caused both of them.",
+      "visuals": [
+        "smartphone shopping online",
+        "shopping mall interior",
+        "shoe store shelves"
+      ],
+      "images": [
+        "commons:Macy's store exterior",
+        "commons:DSW store"
+      ],
+      "callouts": [
+        {
+          "at": "twenty seventeen",
+          "text": "2017",
+          "label": "Nike's plan to sell direct"
+        },
+        {
+          "at": "fifty-one billion dollars",
+          "text": "$51.4 billion",
+          "label": "record sales, fiscal 2024"
+        }
+      ]
+    },
+    {
+      "narration": "First, the empty shelves didn't stay empty. When Nike walked out of those shops, brands like Hoka and On walked in. Shoppers who came in for running shoes tried on something else, and liked it. Second, Nike leaned harder and harder on its old hits. The Air Force One, the Dunk, the Air Jordan One, and the Chuck Taylor from its sister brand, Converse. According to Fast Company, by twenty twenty-four those four sneakers brought in thirteen billion dollars. Great shoes. But once everybody owns them, there's nobody left to want them.",
+      "visuals": [
+        "running shoes runner",
+        "shoe store customer",
+        "sneakers street feet"
+      ],
+      "images": [
+        "commons:Nike Dunk Low",
+        "commons:Air Jordan 1",
+        "commons:Hoka running shoes"
+      ],
+      "callouts": [
+        {
+          "at": "thirteen billion dollars",
+          "text": "$13 billion",
+          "label": "from four classic sneakers, 2024"
+        }
+      ]
+    },
+    {
+      "chart": {
+        "type": "bar",
+        "title": "Nike's own stores worldwide",
+        "subtitle": "May 2026, Converse not included",
+        "labels": [
+          "Regular stores",
+          "Factory outlets"
+        ],
+        "values": [
+          125,
+          749
+        ],
+        "decimals": 0,
+        "highlight": "Factory outlets",
+        "source": "Nike 10-K, fiscal 2026"
+      },
+      "chapter": "Six outlets for every store",
+      "narration": "And what do you do with shoes nobody is queuing for? You mark them down. This is the part of Nike most people never notice. Count up the stores that Nike runs around the world under its own name. Not Converse, just Nike. A hundred and twenty-five of them are regular shops. The shiny ones, with the big screens. The other seven hundred and forty-nine are factory stores. Outlets. For every normal Nike store on the planet, Nike runs six that exist to sell for less.",
+      "visuals": [
+        "outlet mall shopping",
+        "sale sign store",
+        "shoe store shelves"
+      ],
+      "images": [
+        "commons:Nike Factory Store",
+        "commons:Nike outlet store"
+      ]
+    },
+    {
+      "narration": "So the company that spends billions making its shoes feel special has built a giant machine for making them feel cheap. If you enjoy finding the strange part of a familiar business, subscribe. That's what this channel is for. And you don't even need an outlet to see the problem. The weekend before Christmas, we looked at Nike's own American website. One women's Air Force One, normally a hundred and fifteen dollars, was going for under sixty-three. That's forty-five percent off, on one of the most famous shoes it makes.",
+      "visuals": [
+        "laptop online shopping",
+        "christmas shopping bags",
+        "sneakers white shoes"
+      ],
+      "images": [
+        "commons:Nike Air Force 1 white",
+        "commons:Nike Air Force 1 sneakers"
+      ],
+      "callouts": [
+        {
+          "at": "hundred and fifteen dollars",
+          "text": "$115 → $62.97",
+          "label": "one women's Air Force 1, Nike.com"
+        },
+        {
+          "at": "forty-five percent off",
+          "text": "-45%",
+          "label": "19 December 2026"
+        }
+      ]
+    },
+    {
+      "chapter": "When nobody pays full price",
+      "narration": "You can see where that road leads. Two years ago, Nike's yearly profit was five point seven billion dollars. Last year, it was three point one. Then came the results from just before Christmas. In three months, sales fell eleven percent. Profit fell thirty-one percent, partly because of a tax charge in China. Nike's marketing budget shrank, and it still had to discount more than the year before. When people wait for the sale, the full price stops being a price. It becomes a suggestion.",
+      "visuals": [
+        "sale sign store",
+        "shopping mall interior",
+        "shoe store shelves"
+      ],
+      "images": [
+        "commons:Nike store interior"
+      ],
+      "callouts": [
+        {
+          "at": "five point seven billion",
+          "text": "$5.7B → $3.1B",
+          "label": "yearly profit, fiscal 2024 to 2026"
+        },
+        {
+          "at": "fell eleven percent",
+          "text": "-11%",
+          "label": "sales, September–November 2026"
+        },
+        {
+          "at": "fell thirty-one percent",
+          "text": "-31%",
+          "label": "net profit, same quarter"
+        }
+      ]
+    },
+    {
+      "narration": "Tariffs made the story messier. Remember, almost every shoe is made abroad, so American import taxes hit Nike hard. Then, in February, the Supreme Court ruled that many of those tariffs had never been authorised by law. Nike booked nine hundred and eighty-six million dollars of tariff money coming back. That largely cancelled out what it had been charged during the year. Useful, but it doesn't fix the real issue. You can get a refund on a tariff. You can't get a refund on a brand.",
+      "visuals": [
+        "container ship port",
+        "shipping containers crane",
+        "cargo truck warehouse"
+      ],
+      "images": [
+        "commons:United States Supreme Court building",
+        "commons:Container ship port of Los Angeles"
+      ],
+      "callouts": [
+        {
+          "at": "nine hundred and eighty-six",
+          "text": "$986 million",
+          "label": "tariff money Nike booked as recoverable"
+        }
+      ]
+    },
+    {
+      "chapter": "Selling less on purpose",
+      "narration": "So Nike is now doing something that looks crazy. It's selling less on purpose. In China, where sales fell twenty-nine percent last quarter, its boss counted more than two thousand places selling Nike online, many of them pushing discounts. From January, he says, that number drops to five. Not five hundred. Five. Nike's own site and app, plus three big Chinese platforms. Fewer places to buy a Nike, so that fewer people buy it on sale.",
+      "visuals": [
+        "shanghai city street",
+        "smartphone shopping online",
+        "delivery parcels warehouse"
+      ],
+      "images": [
+        "commons:Nike store Shanghai",
+        "commons:Nike store Beijing"
+      ],
+      "callouts": [
+        {
+          "at": "fell twenty-nine percent",
+          "text": "-29%",
+          "label": "Greater China sales, last quarter"
+        },
+        {
+          "at": "more than two thousand",
+          "text": "2,000+ → 5",
+          "label": "places selling Nike online in China"
+        }
+      ]
+    },
+    {
+      "chart": {
+        "type": "bar",
+        "title": "Who sells Nike's products",
+        "subtitle": "Nike Brand sales, fiscal 2026",
+        "labels": [
+          "Other retailers",
+          "Nike's own stores and site"
+        ],
+        "values": [
+          27.5,
+          17.7
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "Other retailers",
+        "source": "Nike 10-K, fiscal 2026"
+      },
+      "narration": "And the middlemen? They're back. Under its current boss, Elliott Hill, Nike struck a new deal with Amazon and went back to the shops it had walked away from. Last year, Nike sold twenty-seven and a half billion dollars through other retailers. Its own stores and website sold seventeen point seven billion, and shrank. It turns out the shop that took half the price was doing something for that money. It put the shoe in front of people who weren't already looking for Nike.",
+      "visuals": [
+        "shoe store customer",
+        "shoe store shelves",
+        "shopping mall interior"
+      ],
+      "images": [
+        "commons:Foot Locker store",
+        "commons:JD Sports store"
+      ]
+    },
+    {
+      "chapter": "Can it work?",
+      "narration": "Can it work? There's a good case that it will. Nike's performance range, the gear people buy to actually run and play in, held steady last quarter, while its everyday sportswear fell sixteen percent. And a special Air Force One sold nearly a hundred thousand pairs in a week. But Nike itself doesn't expect to grow in line with the market until its twenty twenty-nine financial year. That's a long time to ask shoppers to forget the sale price.",
+      "visuals": [
+        "runner athletics track",
+        "marathon runners street",
+        "basketball court game"
+      ],
+      "images": [
+        "commons:Marathon runners shoes",
+        "commons:Nike Vaporfly"
+      ],
+      "callouts": [
+        {
+          "at": "fell sixteen percent",
+          "text": "-16%",
+          "label": "Nike Sportswear, last quarter"
+        },
+        {
+          "at": "nearly a hundred thousand",
+          "text": "~100,000 pairs",
+          "label": "special Air Force 1, one week"
+        },
+        {
+          "at": "twenty twenty-nine",
+          "text": "2029",
+          "label": "when Nike expects market-level growth"
+        }
+      ]
+    },
+    {
+      "chapter": "Who really gets paid",
+      "narration": "So, who gets your hundred dollars? The shop, the factory, the athletes, and the people whose job is to make you want it. Nike keeps the small slice at the end. And that slice only exists as long as somebody, somewhere, pays full price. So be honest: when did you last pay full price for a pair of Nikes? Tell me in the comments, and tell me which company to open up next. Because I've got my eye on a little plastic brick that costs more than you'd think, and keeps breaking sales records. See you there.",
+      "visuals": [
+        "sneakers street feet",
+        "shoe store customer",
+        "running shoes runner"
+      ],
+      "images": [
+        "commons:Nike Air Force 1 sneakers",
+        "commons:Lego bricks"
+      ]
+    }
+  ],
+  "fallback_images": [
+    "commons:Nike store interior",
+    "commons:Nike store exterior",
+    "commons:Nike Air Force 1",
+    "commons:Air Jordan 1 sneakers",
+    "commons:Nike Air Max 90",
+    "commons:Nike Factory Store",
+    "commons:Niketown London",
+    "commons:Nike World Headquarters Beaverton",
+    "commons:Nike running shoes",
+    "commons:Foot Locker store"
+  ],
+  "sources": [
+    "NIKE, Inc. Form 10-K for fiscal 2026 (year ended May 31, 2026), SEC",
+    "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results, December 17, 2026 (Exhibit 99.1, SEC)",
+    "NIKE, Inc. Q2 fiscal 2027 earnings call, December 17, 2026 (transcript via Benzinga)",
+    "NIKE, Inc. Investor Day release, November 17, 2026 (SEC)",
+    "Portland Business Journal (Matthew Kish), 2014 breakdown of a $100 sneaker, as reported by Complex and WearTesters",
+    "Nike: history of the Swoosh logo (about.nike.com)",
+    "CNBC, September 5, 2018: what Nike paid for its Swoosh logo",
+    "Fast Company, November 19, 2026: How did Nike lose the sneaker wars?",
+    "Retail TouchPoints, June 30, 2025: Nike ramps up embrace of wholesale channel",
+    "Nike.com US Air Force 1 sale page, viewed December 19, 2026"
+  ],
+  "shorts": [
+    {
+      "title": "Who gets the money from a $100 Nike shoe?",
+      "headline": "Where $100 of sneaker goes",
+      "narration": "When you buy a hundred-dollar Nike shoe, the biggest slice doesn't go to Nike. A breakdown shared by a Nike manager in twenty fourteen showed where the money goes. Making the shoe and shipping it cost about twenty-eight dollars and fifty cents. Nike sold it to the shop for fifty dollars. The shop sold it to you for a hundred. So the shop's share was half, before its rent and staff. And Nike? After marketing, wages and taxes, it was left with about four dollars and fifty cents. You bought the Swoosh. But mostly, you paid the shop.",
+      "visuals": [
+        "sneakers shoe store",
+        "shoe factory production",
+        "shoe store cashier"
+      ],
+      "images": [
+        "commons:Nike Air Force 1 sneakers",
+        "commons:Nike shoe box",
+        "commons:Foot Locker store"
+      ],
+      "callouts": [
+        {
+          "at": "twenty-eight dollars and fifty",
+          "text": "$28.50",
+          "label": "to make and ship"
+        },
+        {
+          "at": "for fifty dollars",
+          "text": "$50",
+          "label": "what the shop paid Nike"
+        },
+        {
+          "at": "share was half",
+          "text": "$50",
+          "label": "the shop's share"
+        },
+        {
+          "at": "four dollars and fifty",
+          "text": "$4.50",
+          "label": "left for Nike as profit"
+        }
+      ]
+    },
+    {
+      "title": "Nike has 6 outlets for every normal store",
+      "headline": "6 outlets for every store",
+      "narration": "For every normal Nike store in the world, Nike runs six outlets. It has a hundred and twenty-five regular shops. The shiny ones, with the big screens. And it has seven hundred and forty-nine factory stores, built to sell for less. That's a strange thing for a brand that spends almost five billion dollars a year making its shoes feel special. Because every discount teaches you something: don't pay full price, just wait. Last quarter, Nike's profit fell thirty-one percent, and it had to discount even more than the year before. Nike's toughest competitor might be its own clearance rack.",
+      "visuals": [
+        "outlet mall shopping",
+        "sale sign store",
+        "shoe store shelves"
+      ],
+      "images": [
+        "commons:Nike Factory Store",
+        "commons:Nike store exterior",
+        "commons:Nike outlet store"
+      ],
+      "callouts": [
+        {
+          "at": "almost five billion dollars",
+          "text": "$4.8 billion",
+          "label": "marketing, fiscal 2026"
+        },
+        {
+          "at": "fell thirty-one percent",
+          "text": "-31%",
+          "label": "net profit, Sep–Nov 2026"
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Nike's own stores worldwide",
+        "subtitle": "May 2026",
+        "labels": [
+          "Regular stores",
+          "Factory outlets"
+        ],
+        "values": [
+          125,
+          749
+        ],
+        "decimals": 0,
+        "highlight": "Factory outlets",
+        "source": "Nike 10-K, fiscal 2026",
+        "at": "hundred and twenty-five regular"
+      }
+    },
+    {
+      "title": "Nike's logo cost $35. Wearing it costs billions",
+      "headline": "The $35 logo",
+      "narration": "The most famous logo in sport cost thirty-five dollars. In nineteen seventy-one, a design student called Carolyn Davidson drew a stripe for a new shoe brand and sent an invoice for thirty-five bucks. That stripe became the Nike Swoosh. Years later, Nike thanked her with stock and a gold ring. Now look at what it costs to keep that logo famous. Nike has promised fifteen and a half billion dollars to athletes, teams and leagues in contracts it has already signed. That's five times what the whole company earned last year. Drawing the Swoosh was cheap. Making you care about it never will be.",
+      "visuals": [
+        "designer drawing sketch",
+        "runner athletics track",
+        "stadium crowd cheering"
+      ],
+      "images": [
+        "commons:Nike Cortez shoes",
+        "commons:Nike Waffle Trainer",
+        "commons:Nike football boots"
+      ],
+      "callouts": [
+        {
+          "at": "cost thirty-five dollars",
+          "text": "$35",
+          "label": "for the Nike Swoosh"
+        },
+        {
+          "at": "nineteen seventy-one",
+          "text": "1971",
+          "label": "the year it was drawn"
+        },
+        {
+          "at": "fifteen and a half",
+          "text": "$15.5 billion",
+          "label": "promised in endorsement deals"
+        },
+        {
+          "at": "five times what",
+          "text": "5×",
+          "label": "Nike's yearly profit"
+        }
+      ]
+    }
+  ]
+}
