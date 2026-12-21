@@ -1,12 +1,12 @@
 {
-  "taken": "2026-12-20T12:22:57.064477+00:00",
+  "taken": "2026-12-21T10:50:59.314060+00:00",
   "channel": {
     "viewCount": "1582",
     "subscriberCount": "1",
     "hiddenSubscriberCount": false,
     "videoCount": "8"
   },
-  "analytics_status": "ok",
+  "analytics_status": "error",
   "videos": [
     {
       "id": "A3XZz8UUadY",
@@ -19,17 +19,8 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
-      "views": 14,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 4,
-      "averageViewPercentage": 12.02,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "shares": 0,
       "is_short": true,
-      "views_per_day": 0.8,
-      "subs_per_1k_views": 0.0
+      "views_per_day": 0.8
     },
     {
       "id": "BSfjYu9bGqk",
@@ -42,17 +33,8 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
-      "views": 43,
-      "estimatedMinutesWatched": 1,
-      "averageViewDuration": 5,
-      "averageViewPercentage": 14.859999999999998,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "shares": 0,
       "is_short": true,
-      "views_per_day": 2.4,
-      "subs_per_1k_views": 0.0
+      "views_per_day": 2.3
     },
     {
       "id": "3mFLbA1Wh6o",
@@ -65,17 +47,8 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
-      "views": 19,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 6,
-      "averageViewPercentage": 15.45,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "shares": 0,
       "is_short": true,
-      "views_per_day": 1.0,
-      "subs_per_1k_views": 0.0
+      "views_per_day": 1.0
     },
     {
       "id": "ag5su5y8u7s",
@@ -88,17 +61,8 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 1,
-      "views": 6,
-      "estimatedMinutesWatched": 22,
-      "averageViewDuration": 222,
-      "averageViewPercentage": 38.07,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 1,
-      "shares": 0,
       "is_short": false,
-      "views_per_day": 0.3,
-      "subs_per_1k_views": 0.0
+      "views_per_day": 0.3
     },
     {
       "id": "P5GffN7bLus",
@@ -111,17 +75,8 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
-      "views": 66,
-      "estimatedMinutesWatched": 12,
-      "averageViewDuration": 22,
-      "averageViewPercentage": 68.96,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 1,
-      "shares": 0,
       "is_short": true,
-      "views_per_day": 2.9,
-      "subs_per_1k_views": 0.0
+      "views_per_day": 2.8
     },
     {
       "id": "a_d5UtHcAhY",
@@ -134,17 +89,8 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
-      "views": 1289,
-      "estimatedMinutesWatched": 129,
-      "averageViewDuration": 17,
-      "averageViewPercentage": 52.52,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 6,
-      "shares": 0,
       "is_short": true,
-      "views_per_day": 54.0,
-      "subs_per_1k_views": 0.0
+      "views_per_day": 51.9
     },
     {
       "id": "1rxAWSK_xIU",
@@ -157,17 +103,8 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0,
-      "views": 113,
-      "estimatedMinutesWatched": 27,
-      "averageViewDuration": 26,
-      "averageViewPercentage": 70.56,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 1,
-      "shares": 0,
       "is_short": true,
-      "views_per_day": 4.5,
-      "subs_per_1k_views": 0.0
+      "views_per_day": 4.4
     },
     {
       "id": "RO0t7iF2Epg",
@@ -180,17 +117,8 @@
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 1,
-      "views": 32,
-      "estimatedMinutesWatched": 74,
-      "averageViewDuration": 164,
-      "averageViewPercentage": 32.58,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 2,
-      "shares": 0,
       "is_short": false,
-      "views_per_day": 1.3,
-      "subs_per_1k_views": 0.0
+      "views_per_day": 1.2
     }
   ]
 }
