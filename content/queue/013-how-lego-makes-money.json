@@ -1,0 +1,665 @@
+{
+  "slug": "013-how-lego-makes-money",
+  "title": "Anyone Can Copy LEGO. So Why Is It Bigger Than Mattel?",
+  "title_options": [
+    "Anyone Can Copy LEGO. So Why Is It Bigger Than Mattel?",
+    "LEGO Outsells Mattel and Hasbro Combined. How?",
+    "How LEGO Went From Record Loss to Record Profit",
+    "The Brick Nobody Owns Made LEGO $12.6 Billion"
+  ],
+  "growth_notes": "Stats (snapshot 22-12-2026 14:06 UTC): 1 subscriber, 1,582 views, 8 public videos, unchanged since the last run. Videos 003-012 are rendered as GitHub releases but still not uploaded, so their title tests cannot be measured yet. Long-form: Amazon 38.1% viewed (0.3 views/day), Costco 32.6% (1.2 views/day, best long-form; its title was a paradox + rival-free number). Shorts: Costco $1.50 hot dog 1,289 views at 52.5% viewed is the only breakout: one physical object everyone knows with a price/fact that sounds impossible. Abstract Amazon Shorts (segment talk) 12-15% viewed. 0 subscribers from any video. Copy: a physical object everybody has held (the 2x4 brick), paradox in the first 15 s. The hook is kept evergreen (no Christmas wording) because the upload backlog means the publish date is uncertain. Avoid: segment talk without an object. Pays off the LEGO tease at the end of 012. ONE test: a rival-comparison title ('...So Why Is It Bigger Than Mattel?'), versus the money-split title of 012, the price paradox of 011 and the news title of 010. Compare CTR, average view % and views/day 7 days after publishing. Note: dollar figures for LEGO are converted at the 2025 average (EUR/USD 1.1300, EUR/DKK 7.4634 = 6.60 DKK per USD) and said as 'around/about'. The 100-kroner split uses the 2025 income statement (production 26,921; sales & distribution 25,709; admin & IT 6,565; other operating 2,301; financial items 347 and tax 4,977 grouped as Tax/Other; net profit 16,710 of revenue 83,530). Next run: 013 teases Ryanair.",
+  "pinned_comment": "Have you ever bought a cheaper brick that fits LEGO, and did it feel the same? And which company should we open up next?",
+  "description": "In 2010 Europe's highest court ruled that the LEGO brick can't be a trademark, so anyone can make bricks that fit. Yet LEGO's 2025 revenue of DKK 83.5 billion (about $12.6 billion) was more than Mattel and Hasbro combined, with a 26.4% operating margin. We break down how LEGO really makes money: the 2003-2004 crisis, licences like Star Wars, replacing half its products every year, adult fans, 1,112 stores, its private family and foundation ownership, and its record first half of 2026. Numbers from LEGO, Mattel and Hasbro annual results; LEGO dollar figures converted at the 2025 average exchange rate.",
+  "tags": [
+    "how lego makes money",
+    "lego business",
+    "lego vs mattel",
+    "lego revenue 2025",
+    "lego profit",
+    "why is lego so expensive",
+    "lego history",
+    "lego patent",
+    "lego foundation",
+    "toy industry",
+    "mattel hasbro",
+    "lego star wars",
+    "business explained",
+    "price tag physics"
+  ],
+  "category_id": "27",
+  "thumbnail": {
+    "text": "ANYONE CAN COPY THIS",
+    "highlight": "COPY",
+    "photo_query": "LEGO bricks",
+    "variants": [
+      {
+        "style": "number",
+        "number": "26.4%",
+        "label": "LEGO's margin. Mattel: 10.2%"
+      },
+      {
+        "style": "band",
+        "text": "FROM RECORD LOSS TO RECORD PROFIT",
+        "highlight": "RECORD PROFIT"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "chapter": "The brick nobody owns",
+      "narration": "There's a good chance there's a box of them somewhere in your home right now. Little plastic bricks with eight studs on top. Here's the strange part. Nobody owns that brick. In twenty ten, Europe's highest court ruled that its shape can't be protected as a trademark. Anyone can legally make a brick that clicks onto yours. And yet the company that sells the original took in more money last year than Mattel and Hasbro put together. The makers of Barbie, Hot Wheels, Monopoly and Transformers. Combined. So how do you build a fortress out of something anyone can copy?",
+      "visuals": [
+        "lego bricks colorful",
+        "children playing toys",
+        "toy bricks hands"
+      ],
+      "images": [
+        "commons:LEGO bricks",
+        "commons:Lego 2x4 brick"
+      ],
+      "callouts": [
+        {
+          "at": "In twenty ten,",
+          "text": "2010",
+          "label": "EU Court of Justice ruling"
+        }
+      ]
+    },
+    {
+      "title_card": "Anyone can copy this",
+      "kicker": "The court case",
+      "narration": "Start with the court case, because LEGO fought it for eleven years. The modern brick was launched in nineteen fifty-eight, and for decades patents kept the copycats away. When those ran out, LEGO tried to register the brick's shape as a trademark instead, which can last forever. On the fourteenth of September, twenty ten, the European Court of Justice said no. Every important part of that shape, the studs and the tubes underneath, exists to do a technical job: to click together. And a technical solution, the court said, can only be protected for a limited time.",
+      "visuals": [
+        "courthouse columns exterior",
+        "lego bricks building",
+        "judge gavel courtroom"
+      ],
+      "images": [
+        "commons:Court of Justice of the European Union Luxembourg",
+        "commons:LEGO bricks"
+      ],
+      "callouts": [
+        {
+          "at": "for eleven years.",
+          "text": "11 years",
+          "label": "LEGO's legal battle"
+        },
+        {
+          "at": "in nineteen fifty-eight,",
+          "text": "1958",
+          "label": "the modern brick is launched"
+        },
+        {
+          "at": "September, twenty ten,",
+          "text": "14 Sep 2010",
+          "label": "Court of Justice: no trademark"
+        }
+      ]
+    },
+    {
+      "chart": {
+        "type": "bar",
+        "title": "Toy sales in 2025",
+        "subtitle": "LEGO converted at the 2025 average of 6.6 kroner per dollar",
+        "labels": [
+          "LEGO",
+          "Mattel",
+          "Hasbro",
+          "Mattel + Hasbro"
+        ],
+        "values": [
+          12.6,
+          5.3,
+          4.7,
+          10.0
+        ],
+        "prefix": "$",
+        "suffix": " billion",
+        "decimals": 1,
+        "highlight": "LEGO",
+        "source": "LEGO, Mattel and Hasbro 2025 results; Bank of Finland"
+      },
+      "narration": "So the brick itself is fair game. Now look at what LEGO did with it last year. Revenue of eighty-three and a half billion Danish kroner. That's around twelve point six billion dollars. Mattel, with Barbie and Hot Wheels, made about five point three billion. Hasbro, with Monopoly, Transformers and Magic: The Gathering, about four point seven. Add those two together and you still come up more than two and a half billion dollars short of one family company from a small town in Denmark.",
+      "visuals": [
+        "toy store shelves",
+        "toy store aisle",
+        "lego bricks pile"
+      ],
+      "images": [
+        "commons:LEGO Store",
+        "commons:Billund Denmark"
+      ],
+      "callouts": [
+        {
+          "at": "eighty-three and a half",
+          "text": "DKK 83.5 billion",
+          "label": "LEGO revenue, 2025"
+        },
+        {
+          "at": "more than two and a half",
+          "text": "$2.5 billion+",
+          "label": "LEGO's lead over both"
+        }
+      ]
+    },
+    {
+      "chart": {
+        "type": "hbar",
+        "title": "Operating margin, 2025",
+        "subtitle": "Operating profit as a share of revenue",
+        "labels": [
+          "LEGO",
+          "Mattel"
+        ],
+        "values": [
+          26.4,
+          10.2
+        ],
+        "prefix": "",
+        "suffix": "%",
+        "decimals": 1,
+        "highlight": "LEGO",
+        "source": "LEGO 2025 Financial Highlights; Mattel FY2025 results"
+      },
+      "narration": "And size isn't even the impressive bit. Out of every hundred kroner LEGO took in, twenty-six point four were left as operating profit, after paying for factories, shops, staff and advertising. Mattel kept ten point two percent. That's a toy company running margins you'd expect from a luxury brand, selling a product anyone is allowed to copy. Which makes it even stranger that, twenty years ago, LEGO was losing money so fast it had to sell its own theme parks.",
+      "visuals": [
+        "toy factory production",
+        "lego bricks sorting",
+        "plastic toys factory"
+      ],
+      "images": [
+        "commons:LEGO factory Billund",
+        "commons:LEGO minifigures"
+      ]
+    },
+    {
+      "chapter": "The year LEGO broke",
+      "narration": "In twenty oh three, LEGO's sales fell by a quarter in a single year, and it posted a record loss of about one point five billion kroner before tax. The next year it lost another one point two billion. The company had spent the late nineties chasing everything that wasn't a brick: clothing, video games, theme parks, and toys that came with fewer and fewer pieces. Fortune magazine later summed it up in four words: Lego was broken.",
+      "visuals": [
+        "empty toy store",
+        "lego bricks scattered",
+        "office meeting serious"
+      ],
+      "images": [
+        "commons:Legoland Billund",
+        "commons:Legoland Windsor"
+      ],
+      "callouts": [
+        {
+          "at": "fell by a quarter",
+          "text": "-25%",
+          "label": "LEGO sales, 2003"
+        },
+        {
+          "at": "one point five billion",
+          "text": "DKK 1.5 billion",
+          "label": "pre-tax loss, 2003"
+        },
+        {
+          "at": "one point two billion.",
+          "text": "DKK 1.2 billion",
+          "label": "pre-tax loss, 2004"
+        }
+      ]
+    },
+    {
+      "narration": "The new boss, a former McKinsey consultant called Jørgen Vig Knudstorp, was the first outsider ever to run the company. To survive, LEGO sold its theme parks division for nearly five hundred million dollars and cut its workforce from seven thousand three hundred to five thousand three hundred. Then came a fix that sounds almost too simple: go back to the brick. Fewer unique pieces, fewer distractions, and every set judged on whether it made money. By twenty oh four, before one-off costs, LEGO was already back in the black. And over the last five years, the brick that nobody owns has turned into a growth machine.",
+      "visuals": [
+        "lego bricks building",
+        "office desk planning",
+        "toy bricks hands"
+      ],
+      "images": [
+        "commons:LEGO House Billund",
+        "commons:LEGO bricks"
+      ],
+      "callouts": [
+        {
+          "at": "nearly five hundred million",
+          "text": "~$500 million",
+          "label": "theme parks division sold"
+        },
+        {
+          "at": "seven thousand three hundred",
+          "text": "7,300 → 5,300",
+          "label": "LEGO employees, 2004 → 2006"
+        },
+        {
+          "at": "twenty oh four,",
+          "text": "2004",
+          "label": "back to an operating profit"
+        }
+      ]
+    },
+    {
+      "chart": {
+        "type": "line",
+        "title": "LEGO revenue",
+        "subtitle": "Billion Danish kroner",
+        "labels": [
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "values": [
+          55.3,
+          64.6,
+          65.9,
+          74.3,
+          83.5
+        ],
+        "prefix": "DKK ",
+        "suffix": " bn",
+        "decimals": 1,
+        "highlight": "2025",
+        "source": "LEGO Group 2025 Financial Highlights"
+      },
+      "narration": "Look at the line. Fifty-five billion kroner of revenue in twenty twenty-one. Eighty-three and a half billion in twenty twenty-five. That's growth of about half in four years, in a toy market that LEGO itself says it has been growing far ahead of. So if the brick isn't protected, something else must be. I count five locks around LEGO's business, and the first one is hiding in plain sight on every box.",
+      "visuals": [
+        "lego bricks colorful",
+        "toy store shelves",
+        "children building toys"
+      ],
+      "images": [
+        "commons:LEGO Store interior",
+        "commons:LEGO boxes on shelf"
+      ]
+    },
+    {
+      "chapter": "Five locks on a free brick",
+      "narration": "Lock number one: LEGO doesn't really sell bricks. It sells stories you can't copy. In nineteen ninety-nine it signed one of the first big licensing deals in toys, for Star Wars. A rival can make a brick that fits. It can't make an X-wing with that name on the box. This year the bestsellers included Star Wars, Formula One cars, and sets tied to the twenty twenty-six World Cup. The brick is a commodity. The Millennium Falcon is not.",
+      "visuals": [
+        "toy spaceship model",
+        "race car model toy",
+        "football stadium crowd"
+      ],
+      "images": [
+        "commons:LEGO Star Wars set",
+        "commons:LEGO Speed Champions"
+      ],
+      "callouts": [
+        {
+          "at": "In nineteen ninety-nine",
+          "text": "1999",
+          "label": "first Star Wars sets"
+        },
+        {
+          "at": "twenty twenty-six World",
+          "text": "2026",
+          "label": "FIFA World Cup sets"
+        }
+      ]
+    },
+    {
+      "narration": "Lock number two is speed. Last year LEGO sold eight hundred and sixty-eight different products, and about half of them were new. Think about what that does to you as a customer. The set you're looking at probably won't be on the shelf in two years. So you don't wait for a discount. You buy it now. A copycat that needs months to clone a set is always chasing something that's about to disappear.",
+      "visuals": [
+        "toy store shelves",
+        "shopping cart toys",
+        "lego bricks box"
+      ],
+      "images": [
+        "commons:LEGO set box",
+        "commons:LEGO Technic"
+      ],
+      "callouts": [
+        {
+          "at": "eight hundred and sixty-eight",
+          "text": "868",
+          "label": "LEGO products in 2025"
+        },
+        {
+          "at": "about half of them",
+          "text": "~50%",
+          "label": "new that year"
+        }
+      ]
+    },
+    {
+      "narration": "Lock number three is a customer most toy companies ignore: the grown-up. Look at this year's list of top sellers again. Botanicals, which are flowers made of bricks that sit on an office desk. Icons, which are big display models. Technic, which builds working gearboxes. None of those are really aimed at young children. And adults don't just buy at Christmas. They buy all year, and they buy the expensive sets.",
+      "visuals": [
+        "flowers vase desk",
+        "adult building model",
+        "office desk decoration"
+      ],
+      "images": [
+        "commons:Lego Botanical Collection",
+        "commons:LEGO Icons set"
+      ]
+    },
+    {
+      "chart": {
+        "type": "hbar",
+        "title": "Where 100 kroner of LEGO sales go",
+        "subtitle": "2025, share of revenue",
+        "labels": [
+          "Making it",
+          "Selling & shipping it",
+          "Profit after tax",
+          "Admin & IT",
+          "Tax",
+          "Other"
+        ],
+        "values": [
+          32.2,
+          30.8,
+          20.0,
+          7.9,
+          6.0,
+          3.1
+        ],
+        "prefix": "DKK ",
+        "suffix": "",
+        "decimals": 1,
+        "highlight": "Selling & shipping it",
+        "source": "LEGO Group Annual Report 2025, income statement"
+      },
+      "narration": "But here's where it gets interesting. For every hundred kroner LEGO earns, making the product, the plastic, the factories, the packaging, costs about thirty-two. And selling it costs almost exactly the same: about thirty-one kroner for shops, shipping, marketing and distribution. LEGO spends nearly as much getting a box into your hands as it does making what's inside. And that tells you where lock number four is.",
+      "visuals": [
+        "warehouse boxes conveyor",
+        "delivery truck loading",
+        "shop window display"
+      ],
+      "images": [
+        "commons:LEGO Store",
+        "commons:LEGO distribution centre"
+      ]
+    },
+    {
+      "chapter": "Owning the moment you buy",
+      "narration": "Lock number four: LEGO owns the moment you buy. There are now one thousand one hundred and twelve LEGO-branded stores in fifty-four countries, most of them run by partners under LEGO's rules. This year it went further and paid one point nine billion kroner for twenty-nine LEGOLAND Discovery Centres, which draw about five million visitors a year. A copycat can sell you a bucket of bricks online. It can't give your kid a birthday party inside one.",
+      "visuals": [
+        "shopping mall crowd",
+        "toy store children",
+        "family indoor play"
+      ],
+      "images": [
+        "commons:LEGO Store",
+        "commons:Legoland Discovery Centre"
+      ],
+      "callouts": [
+        {
+          "at": "one thousand one hundred",
+          "text": "1,112",
+          "label": "LEGO stores, 54 countries"
+        },
+        {
+          "at": "one point nine billion",
+          "text": "DKK 1.9 billion",
+          "label": "for 29 Discovery Centres"
+        },
+        {
+          "at": "about five million",
+          "text": "5 million",
+          "label": "visitors a year"
+        }
+      ]
+    },
+    {
+      "chapter": "Who gets the money",
+      "narration": "Lock number five is the one almost nobody knows about. LEGO has no stock market shareholders asking for next quarter's numbers. It is private. Seventy-five percent belongs to the founding Kirk Kristiansen family's holding company. The other twenty-five percent belongs to the LEGO Foundation, a charity focused on learning through play. In both of the last two years, LEGO paid out nine billion kroner in dividends. A quarter of every one of those payouts goes to the foundation.",
+      "visuals": [
+        "family dinner table",
+        "children playing toys",
+        "classroom children learning"
+      ],
+      "images": [
+        "commons:LEGO House Billund",
+        "commons:Billund Denmark"
+      ],
+      "callouts": [
+        {
+          "at": "Seventy-five percent belongs",
+          "text": "75%",
+          "label": "founding family's holding"
+        },
+        {
+          "at": "other twenty-five percent",
+          "text": "25%",
+          "label": "LEGO Foundation"
+        },
+        {
+          "at": "nine billion kroner",
+          "text": "DKK 9 billion",
+          "label": "dividends, 2024 and 2025 each"
+        }
+      ]
+    },
+    {
+      "narration": "That's the part that changes how LEGO plays the game. A company owned by one family and a foundation can think in decades. It can build a factory in Vietnam, another in Virginia, and pour around nine billion kroner a year into new buildings and machines, without worrying about a bad quarter. If you like seeing the hidden machinery behind the things you buy, that's what this channel does every week, so subscribe.",
+      "visuals": [
+        "factory construction site",
+        "toy factory production",
+        "robot arm factory"
+      ],
+      "images": [
+        "commons:LEGO factory Nyíregyháza",
+        "commons:LEGO factory Monterrey"
+      ],
+      "callouts": [
+        {
+          "at": "around nine billion kroner",
+          "text": "DKK 9.2 billion",
+          "label": "invested in 2025"
+        },
+        {
+          "at": "factory in Vietnam,",
+          "text": "Vietnam",
+          "label": "150,000 m² factory, opened 2025"
+        }
+      ]
+    },
+    {
+      "chapter": "Can it last?",
+      "narration": "And the machine is speeding up. In the first half of twenty twenty-six, revenue rose twenty-one percent to forty-one point nine billion kroner. Net profit jumped thirty-two percent to eight point six billion. At the start of the year LEGO had told everyone to expect single-digit growth. By August, its boss was talking about double digits. As he put it, when you grow faster, there are opportunities to use your factories better. More sales through the same machines means even more profit per brick.",
+      "visuals": [
+        "toy factory production",
+        "lego bricks pile",
+        "warehouse boxes stacked"
+      ],
+      "images": [
+        "commons:LEGO factory Billund",
+        "commons:LEGO bricks"
+      ],
+      "callouts": [
+        {
+          "at": "rose twenty-one percent",
+          "text": "+21%",
+          "label": "revenue, H1 2026"
+        },
+        {
+          "at": "forty-one point nine billion",
+          "text": "DKK 41.9 billion",
+          "label": "revenue, first half 2026"
+        },
+        {
+          "at": "eight point six billion.",
+          "text": "DKK 8.6 billion",
+          "label": "net profit, +32%"
+        }
+      ]
+    },
+    {
+      "narration": "So can it last? There are cracks. LEGO's operating margin was thirty point eight percent in twenty twenty-one. Last year it was twenty-six point four. Its gross margin is lower than it was back then, too. The company is switching to recycled and renewable plastic, and its boss says of the extra cost: we take on that cost ourselves. In China, he admits, the market is just very difficult. And the licences cut both ways. If a big licence goes cold, LEGO feels it.",
+      "visuals": [
+        "recycling plastic bottles",
+        "city skyline night",
+        "lego bricks scattered"
+      ],
+      "images": [
+        "commons:LEGO bricks",
+        "commons:LEGO Store Shanghai"
+      ],
+      "callouts": [
+        {
+          "at": "thirty point eight percent",
+          "text": "30.8%",
+          "label": "operating margin, 2021"
+        },
+        {
+          "at": "it was twenty-six point four.",
+          "text": "26.4%",
+          "label": "operating margin, 2025"
+        }
+      ]
+    },
+    {
+      "narration": "But notice what LEGO lost in that courtroom in twenty ten, and what it kept. It lost the brick. It kept the stories, the speed, the grown-up fans, the shops, and the owners who don't need to sell. The plastic was never the product. The system around it is. That's why a brick anyone can copy still made more money than the two biggest toy companies in America combined.",
+      "visuals": [
+        "lego bricks building",
+        "children building toys",
+        "toy store shelves"
+      ],
+      "images": [
+        "commons:LEGO minifigures",
+        "commons:LEGO House Billund"
+      ]
+    },
+    {
+      "narration": "So here's my question for you. Have you ever bought a cheaper brick that fits LEGO, and did it feel the same? Tell me in the comments, along with the company you want opened up next. Next time, we're flying with an airline that sells seats for less than a pizza, and still makes a fortune doing it. See you there.",
+      "visuals": [
+        "children building toys",
+        "airplane cabin passengers",
+        "lego bricks colorful"
+      ],
+      "images": [
+        "commons:LEGO bricks"
+      ]
+    }
+  ],
+  "fallback_images": [
+    "commons:LEGO bricks",
+    "commons:LEGO Store",
+    "commons:LEGO House Billund",
+    "commons:Legoland Billund",
+    "commons:LEGO minifigures",
+    "commons:LEGO Technic",
+    "commons:LEGO Star Wars set",
+    "commons:LEGO factory Billund",
+    "commons:Billund Denmark",
+    "commons:Lego 2x4 brick"
+  ],
+  "sources": [
+    "The LEGO Group, 'The LEGO Group delivers record results in 2025' (March 2026)",
+    "The LEGO Group, 2025 Financial Highlights (five-year table, 2021-2025)",
+    "The LEGO Group, Annual Report 2025 (income statement, statement of changes in equity, stores, factories, products, ownership note)",
+    "The LEGO Group H1 2026 results, via Retail Times (25 Aug 2026) and Toys n Playthings (26 Aug 2026)",
+    "AFP via The Peninsula, 'Lego net profit up 32% in first half' (25 Aug 2026), CEO Niels B. Christiansen quotes",
+    "Mattel, Fourth Quarter and Full Year 2025 Financial Results (Business Wire, Feb 10, 2026)",
+    "Hasbro, Fourth Quarter and Full Year 2025 Financial Results (Feb 10, 2026)",
+    "Court of Justice of the European Union, press release 91/10, Case C-48/09 P Lego Juris v OHIM (14 Sep 2010)",
+    "Marketing Week, 'Lego bricks can't be trademarked, court rules' (14 Sep 2010)",
+    "LEGO Company, 2003 results announcement (8 Jan 2004) and Annual Report 2004 (6 Apr 2005)",
+    "Fortune, 'One brick at a time' (12 Jun 2006)",
+    "The LEGO Group, The LEGO Group history",
+    "Bank of Finland, average annual exchange rates 2025 (ECB reference rates)"
+  ],
+  "shorts": [
+    {
+      "title": "Anyone can copy a LEGO brick. It still beats Mattel",
+      "headline": "Nobody owns this brick",
+      "narration": "Anyone is allowed to copy a LEGO brick. In twenty ten, Europe's highest court ruled that its shape can't be a trademark, because the studs and tubes only exist to click together. So rivals can make bricks that fit yours. And yet last year LEGO took in about twelve point six billion dollars. Mattel, the maker of Barbie, made about five point three billion. Hasbro, the maker of Monopoly, about four point seven. LEGO outsold both of them combined. Because what you're really buying isn't the brick. It's the Star Wars ship on the box.",
+      "visuals": [
+        "lego bricks colorful",
+        "toy store shelves",
+        "courthouse columns exterior"
+      ],
+      "images": [
+        "commons:LEGO bricks",
+        "commons:LEGO Star Wars set"
+      ],
+      "callouts": [
+        {
+          "at": "In twenty ten,",
+          "text": "2010",
+          "label": "EU court: no trademark"
+        },
+        {
+          "at": "twelve point six billion",
+          "text": "$12.6 billion",
+          "label": "LEGO revenue, 2025"
+        },
+        {
+          "at": "five point three billion.",
+          "text": "$5.3 billion",
+          "label": "Mattel"
+        },
+        {
+          "at": "about four point seven.",
+          "text": "$4.7 billion",
+          "label": "Hasbro"
+        }
+      ]
+    },
+    {
+      "title": "LEGO went from record loss to record profit",
+      "headline": "LEGO was broken",
+      "narration": "Twenty years ago, LEGO was falling apart. In twenty oh three its sales dropped by a quarter, and it lost about one point five billion kroner before tax. It had chased clothes, video games and theme parks instead of bricks. So it sold most of its LEGOLAND parks, cut thousands of jobs, and went back to the brick. Last year, LEGO made a net profit of sixteen point seven billion kroner. That's more than ten times the loss that almost broke it.",
+      "visuals": [
+        "lego bricks scattered",
+        "empty toy store",
+        "lego bricks building"
+      ],
+      "images": [
+        "commons:Legoland Billund",
+        "commons:LEGO bricks",
+        "commons:LEGO House Billund"
+      ],
+      "callouts": [
+        {
+          "at": "by a quarter,",
+          "text": "-25%",
+          "label": "LEGO sales, 2003"
+        },
+        {
+          "at": "one point five billion",
+          "text": "DKK 1.5 billion",
+          "label": "pre-tax loss, 2003"
+        },
+        {
+          "at": "sixteen point seven billion",
+          "text": "DKK 16.7 billion",
+          "label": "net profit, 2025"
+        },
+        {
+          "at": "more than ten times",
+          "text": "10x+",
+          "label": "the 2003 loss"
+        }
+      ]
+    },
+    {
+      "title": "A quarter of LEGO's dividends go to a charity",
+      "headline": "Who actually owns LEGO?",
+      "narration": "LEGO has no shareholders on the stock market. Seventy-five percent of it belongs to the founding Kirk Kristiansen family's holding company. The other twenty-five percent belongs to the LEGO Foundation, a charity focused on learning through play. In each of the last two years, LEGO paid out nine billion kroner in dividends. So every time you buy a set, a slice of the profit ends up with a foundation that funds play and learning for children. And with no quarterly pressure, the family can plan in decades.",
+      "visuals": [
+        "children playing toys",
+        "lego bricks colorful",
+        "classroom children learning"
+      ],
+      "images": [
+        "commons:LEGO House Billund",
+        "commons:Billund Denmark",
+        "commons:LEGO minifigures"
+      ],
+      "callouts": [
+        {
+          "at": "Seventy-five percent of",
+          "text": "75%",
+          "label": "founding family's holding"
+        },
+        {
+          "at": "other twenty-five percent",
+          "text": "25%",
+          "label": "LEGO Foundation"
+        },
+        {
+          "at": "nine billion kroner",
+          "text": "DKK 9 billion",
+          "label": "dividends per year, 2024 and 2025"
+        }
+      ]
+    }
+  ]
+}
