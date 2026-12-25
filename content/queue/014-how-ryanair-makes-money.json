@@ -1,0 +1,638 @@
+{
+ "slug": "014-how-ryanair-makes-money",
+ "title": "Your Ryanair Fare Doesn't Pay for Your Flight. So Who Does?",
+ "title_options": [
+  "Your Ryanair Fare Doesn't Pay for Your Flight. So Who Does?",
+  "Ryanair Loses Money on Your Ticket. It Still Made €2.26B",
+  "Without the Extras, Ryanair's Record Year Is a Loss",
+  "How Ryanair Makes Money on a €51 Seat"
+ ],
+ "growth_notes": "Stats (snapshot 24-12-2026 13:57 UTC): 1 subscriber, 1,582 views, 8 public videos, unchanged since 3 Dec. Videos 003-013 are rendered as GitHub releases but still not on YouTube, so none of the title tests since 003 can be measured yet; the upload backlog is the channel's biggest growth blocker, not the scripts. Long-form: Costco 1.1 views/day at 32.6% viewed (best; paradox title + number), Amazon 0.3 views/day at 38.1%. Shorts: Costco $1.50 hot dog 46.1 views/day at 52.5% viewed is the only breakout (one physical object everyone knows + a price that sounds impossible); the two other Costco Shorts hold 69-71% viewed, while abstract Amazon segment Shorts hold 12-15%. 0 subscribers from any video. Copy: a physical object everyone has seen (the bag sizer at the gate) in the first sentence, a price paradox in the first 15 s (fare EUR 51 vs cost EUR 63), concrete per-passenger numbers instead of segment talk. Short 3 is deliberately the object Short (the cage), mirroring the hot-dog formula. Pays off the Ryanair tease at the end of 013. ONE test: a second-person title about the viewer's own purchase ('Your Ryanair Fare Doesn't Pay for Your Flight. So Who Does?'), versus the rival comparison of 013, money split of 012, price paradox of 011 and news title of 010. Compare CTR, average view % and views/day 7 days after publishing. Per-passenger figures are calculated from Ryanair's FY26 income statement (year to 31 Mar 2026): scheduled revenue 10,556.0m / 208.4m pax = EUR 50.65; ancillary 4,988.3m = EUR 23.94 (Ryanair states EUR 24); operating costs pre-exceptional 13,085.1m = EUR 62.78; fuel 5,418.6 (26.00), staff 1,856.5 (8.91), airport & handling 1,762.3 (8.46), depreciation 1,373.4 (6.59), route charges 1,318.2 (6.33), maintenance 552.6 + marketing/other 803.5 (6.51); operating profit pre-exceptional 2,374.2 + 85.0 = 2,459.2m; minus ancillary = -2,529m; PAT pre-exceptional 2,258.7m / 208.4m = EUR 10.84. Ryanair reports in euros, so all money is said in euros (no conversion). Next run: 014 teases Disney (parks out-earn the films).",
+ "pinned_comment": "What's the most you've ever paid in extras on a cheap flight, and was it more than the ticket? And which company should we open up next?",
+ "description": "The average Ryanair fare last year was about €51, but flying each passenger cost about €63. So how did Ryanair make a record €2.26 billion profit? We break down how Ryanair really makes money: €4.99 billion from extras like bags and seats, the bag sizer at the gate, its load-active/yield-passive strategy, an owned Boeing 737 fleet with no debt, fuel hedging, the fuel shock in its latest results, the Spanish and Italian fines, and why fares are about to rise. All numbers from Ryanair's official results; per-passenger figures calculated from its income statement.",
+ "tags": [
+  "how ryanair makes money",
+  "ryanair business model",
+  "ryanair profit",
+  "ryanair baggage fees",
+  "ryanair cheap flights",
+  "budget airlines explained",
+  "ryanair results 2026",
+  "ryanair ancillary revenue",
+  "ryanair bag size",
+  "low cost airline",
+  "michael o'leary",
+  "airline business",
+  "business explained",
+  "price tag physics"
+ ],
+ "category_id": "27",
+ "thumbnail": {
+  "text": "€51 TICKET, €63 COST",
+  "highlight": "€63 COST",
+  "photo_query": "Ryanair Boeing 737",
+  "variants": [
+   {
+    "style": "number",
+    "number": "€24",
+    "label": "extras per passenger, on top of the fare"
+   },
+   {
+    "style": "band",
+    "text": "THIS CAGE IS THE BUSINESS",
+    "highlight": "CAGE"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "chapter": "The €51 seat",
+   "narration": "Almost every Ryanair gate in Europe has the same little metal cage. Your bag goes in, and if it doesn't fit, you pay. Most people think that cage is just Ryanair being stingy. It's actually the most important piece of equipment the airline owns. Here's why. Last year, the average Ryanair fare was about fifty-one euros. But flying each passenger cost Ryanair about sixty-three. On the ticket alone, it's losing money on you. And yet it just made a record profit of two point two six billion euros. So who pays for the rest of your seat?",
+   "visuals": [
+    "airport gate boarding",
+    "suitcase airport luggage",
+    "airplane cabin passengers"
+   ],
+   "images": [
+    "commons:Ryanair Boeing 737-800",
+    "commons:Ryanair bag sizer"
+   ],
+   "callouts": [
+    {
+     "at": "about fifty-one euros.",
+     "text": "€51",
+     "label": "average fare per passenger"
+    },
+    {
+     "at": "cost Ryanair about sixty-three.",
+     "text": "€63",
+     "label": "cost to fly each passenger"
+    },
+    {
+     "at": "two point two six",
+     "text": "€2.26 billion",
+     "label": "record profit, year to March 2026"
+    }
+   ]
+  },
+  {
+   "title_card": "Your fare doesn't pay for your flight",
+   "kicker": "Ryanair, year to March 2026",
+   "narration": "The answer is you. Just not at the moment you think. To see how, look at the size of this machine first. In the year to March twenty twenty-six, Ryanair flew two hundred and eight point four million passengers, on a fleet of six hundred and forty-seven aircraft. At that scale, tiny amounts get huge. Charge every passenger just one extra euro, and that's more than two hundred million euros a year.",
+   "visuals": [
+    "airplane takeoff runway",
+    "airport departures board",
+    "airplane landing runway"
+   ],
+   "images": [
+    "commons:Ryanair aircraft Dublin Airport",
+    "commons:London Stansted Airport"
+   ],
+   "callouts": [
+    {
+     "at": "two hundred and eight point four million",
+     "text": "208.4 million",
+     "label": "passengers in one year"
+    },
+    {
+     "at": "six hundred and forty-seven aircraft.",
+     "text": "647",
+     "label": "aircraft in the fleet"
+    },
+    {
+     "at": "just one extra euro,",
+     "text": "€1 × 208 million",
+     "label": "= over €200 million a year"
+    }
+   ]
+  },
+  {
+   "chapter": "Where the €63 goes",
+   "narration": "So where do those sixty-three euros go? The biggest slice by far is fuel: twenty-six euros for every passenger, about four in every ten euros Ryanair spends. Then come the people, pilots, crew and engineers, at about nine euros. Airports and ground handling take another eight and a half. The aircraft wear out, which costs six sixty in depreciation. Air traffic control charges add about six thirty. And maintenance, marketing and everything else, six fifty. Notice what's missing. There's no big line for interest or leasing. Hold on to that, because it comes back later.",
+   "visuals": [
+    "jet fuel truck airplane",
+    "airplane refueling",
+    "airport ground crew"
+   ],
+   "images": [
+    "commons:Ryanair aircraft refuelling",
+    "commons:Ryanair Boeing 737 MAX 8-200"
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "What it costs to fly one passenger",
+    "subtitle": "Ryanair, year to March 2026, per passenger",
+    "labels": [
+     "Fuel",
+     "Staff",
+     "Airports & handling",
+     "Depreciation",
+     "Air traffic control",
+     "Maintenance & other"
+    ],
+    "values": [
+     26.0,
+     8.9,
+     8.5,
+     6.6,
+     6.3,
+     6.5
+    ],
+    "prefix": "€",
+    "suffix": "",
+    "decimals": 1,
+    "highlight": "Fuel",
+    "source": "Ryanair FY26 results (calculated per passenger)"
+   }
+  },
+  {
+   "narration": "Now the other side. Ryanair's revenue last year was fifteen point five four billion euros. Ten point five six billion of that came from fares, the price you see when you search. The other four point nine nine billion came from something Ryanair calls ancillary revenue. Bags, seats, priority boarding, insurance, car hire, food and drink on board. Almost a third of all the money Ryanair makes has nothing to do with the ticket. But the extras are only half the trick. The other half is something most people never notice.",
+   "visuals": [
+    "airplane overhead locker",
+    "airplane cabin passengers",
+    "airport check in counter"
+   ],
+   "images": [
+    "commons:Ryanair cabin interior"
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Where Ryanair's money came from",
+    "subtitle": "Year to March 2026",
+    "labels": [
+     "Fares",
+     "Extras (ancillary)",
+     "Total revenue"
+    ],
+    "values": [
+     10.56,
+     4.99,
+     15.54
+    ],
+    "prefix": "€",
+    "suffix": " billion",
+    "decimals": 2,
+    "highlight": "Extras (ancillary)",
+    "source": "Ryanair FY26 results"
+   }
+  },
+  {
+   "chapter": "The bag sizer",
+   "narration": "Back to the metal cage. Every Ryanair fare includes one small personal bag, forty by thirty by twenty centimetres, small enough to slide under the seat in front of you. Recently, that free bag even got a little bigger. But a proper ten kilo wheelie bag, fifty-five by forty by twenty, needs a paid add-on called Priority and two cabin bags. Add a checked bag, a seat next to your partner, or a coffee, and on average each passenger spent twenty-four euros on top of the fare.",
+   "visuals": [
+    "backpack under seat",
+    "suitcase airport luggage",
+    "airport gate boarding"
+   ],
+   "images": [
+    "commons:Ryanair bag sizer",
+    "commons:Ryanair boarding stairs"
+   ],
+   "callouts": [
+    {
+     "at": "forty by thirty by twenty",
+     "text": "40 × 30 × 20 cm",
+     "label": "the free bag"
+    },
+    {
+     "at": "fifty-five by forty by twenty,",
+     "text": "55 × 40 × 20 cm",
+     "label": "10 kg bag: paid add-on"
+    },
+    {
+     "at": "twenty-four euros on top",
+     "text": "€24",
+     "label": "extras per passenger"
+    }
+   ]
+  },
+  {
+   "narration": "Put those numbers together and the business finally makes sense. The fare brings in about fifty-one euros. The extras add about twenty-four. That's roughly seventy-five euros per passenger. Take away the sixty-three it costs to fly you, and what's left is the whole business. The fare gets you on the plane. The extras turn a loss into a profit. That's why the cage at the gate matters so much. It isn't there to annoy you. It's there to make sure the second payment actually happens.",
+   "visuals": [
+    "airplane wing window",
+    "airplane cabin passengers",
+    "airport terminal walking"
+   ],
+   "images": [
+    "commons:Ryanair Boeing 737-800",
+    "commons:Ryanair Boeing 737 MAX 8-200"
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "One Ryanair passenger, on average",
+    "subtitle": "Year to March 2026",
+    "labels": [
+     "Fare",
+     "Extras",
+     "Total revenue",
+     "Cost to fly you"
+    ],
+    "values": [
+     50.65,
+     23.94,
+     74.58,
+     62.78
+    ],
+    "prefix": "€",
+    "suffix": "",
+    "decimals": 0,
+    "highlight": "Extras",
+    "source": "Ryanair FY26 results (calculated per passenger)"
+   }
+  },
+  {
+   "title_card": "No extras, no profit",
+   "kicker": "The biggest reveal",
+   "narration": "Here's how big that is. Before a one-off legal charge, Ryanair's operating profit last year was about two point four six billion euros. The extras brought in four point nine nine billion. Take the extras away and keep everything else the same, and Ryanair's record year turns into an operating loss of about two and a half billion euros. The best year in the airline's history would be a loss. After tax, what's left is about eleven euros of profit for every passenger it flies. If you like seeing the business behind the things you buy every day, that's what this channel does every week.",
+   "visuals": [
+    "airplane takeoff runway",
+    "airport departures board",
+    "airplane landing runway"
+   ],
+   "images": [
+    "commons:Ryanair Boeing 737 MAX 8-200",
+    "commons:Ryanair aircraft Dublin Airport"
+   ],
+   "callouts": [
+    {
+     "at": "two point four six billion",
+     "text": "€2.46 billion",
+     "label": "operating profit, pre-exceptional"
+    },
+    {
+     "at": "two and a half billion",
+     "text": "–€2.5 billion",
+     "label": "operating result without extras"
+    },
+    {
+     "at": "about eleven euros",
+     "text": "€11",
+     "label": "profit after tax per passenger"
+    }
+   ]
+  },
+  {
+   "chapter": "Fill the plane first",
+   "narration": "But if the extras are where the money is, why not just charge more for the ticket? Because an empty seat earns nothing at all. No fare, no bag, no coffee. Ryanair's own name for its strategy is load-active, yield-passive. In plain English: fill the plane first, worry about the price later. If seats aren't selling, the fare drops until they do. And it works. Last year Ryanair's planes were ninety-four percent full. Every one of those passengers is another chance to sell a bag. But low fares only work if your costs are even lower. And that's where Ryanair gets ruthless.",
+   "visuals": [
+    "airplane cabin passengers",
+    "airplane seats rows",
+    "airport gate boarding"
+   ],
+   "images": [
+    "commons:Ryanair cabin interior"
+   ],
+   "callouts": [
+    {
+     "at": "ninety-four percent full.",
+     "text": "94%",
+     "label": "of seats filled, year to March 2026"
+    }
+   ]
+  },
+  {
+   "chapter": "The cheapest seat to fly",
+   "narration": "Remember the missing line? Ryanair flies almost only one aircraft type, the Boeing seven thirty-seven: six hundred and twenty-one of its six hundred and forty-seven planes. One type means one kind of pilot training, one set of spare parts, one way of doing everything. And six hundred and twenty of those Boeings are owned outright, with no debt on them. In May twenty twenty-six, Ryanair repaid its last one point two billion euro bond and called itself effectively debt free. Its rivals pay lenders and lessors. Ryanair mostly doesn't.",
+   "visuals": [
+    "airplane hangar maintenance",
+    "airplane parked airport",
+    "pilot cockpit controls"
+   ],
+   "images": [
+    "commons:Ryanair Boeing 737 MAX 8-200",
+    "commons:Ryanair Boeing 737-800"
+   ],
+   "callouts": [
+    {
+     "at": "six hundred and twenty-one",
+     "text": "621 of 647",
+     "label": "aircraft are Boeing 737s"
+    },
+    {
+     "at": "six hundred and twenty of",
+     "text": "620",
+     "label": "Boeings owned with no debt"
+    },
+    {
+     "at": "one point two billion",
+     "text": "€1.2 billion",
+     "label": "last bond, repaid May 2026"
+    }
+   ]
+  },
+  {
+   "narration": "Then there's fuel, the biggest cost of all at five point four two billion euros last year. Airlines can lock in the price of fuel months ahead, a trick called hedging. Going into this financial year, Ryanair had locked in eighty percent of its fuel at around sixty-seven dollars a barrel. That turned out to be one of the best bets in the airline's history. Because the price of the fuel it hadn't locked in roughly doubled, to around a hundred and thirty dollars a barrel.",
+   "visuals": [
+    "jet fuel truck airplane",
+    "airplane refueling",
+    "oil refinery industrial"
+   ],
+   "images": [
+    "commons:Ryanair aircraft refuelling"
+   ],
+   "callouts": [
+    {
+     "at": "five point four two",
+     "text": "€5.42 billion",
+     "label": "fuel bill, year to March 2026"
+    },
+    {
+     "at": "eighty percent of its",
+     "text": "80% at ~$67",
+     "label": "fuel locked in, per barrel"
+    },
+    {
+     "at": "a hundred and thirty",
+     "text": "~$130",
+     "label": "unhedged fuel, per barrel"
+    }
+   ]
+  },
+  {
+   "chapter": "The fuel shock",
+   "narration": "You can see it in the latest results. In the six months to September twenty twenty-six, Ryanair flew one hundred and twenty-five point eight million passengers, six percent more than a year earlier. The planes were ninety-five percent full. Yet the average fare fell four percent, to fifty-five euros seventy, and profit fell fifteen percent, to two point one five billion euros. Even the best-protected airline in Europe felt the fuel shock. And the part it hasn't protected yet is coming.",
+   "visuals": [
+    "airport departures board",
+    "airplane takeoff runway",
+    "airport terminal walking"
+   ],
+   "images": [
+    "commons:Ryanair Boeing 737-800"
+   ],
+   "callouts": [
+    {
+     "at": "one hundred and twenty-five point eight",
+     "text": "125.8 million",
+     "label": "passengers, April–Sept 2026"
+    },
+    {
+     "at": "to fifty-five euros seventy,",
+     "text": "€55.70 (–4%)",
+     "label": "average fare"
+    },
+    {
+     "at": "fell fifteen percent,",
+     "text": "€2.15 billion (–15%)",
+     "label": "profit, April–Sept 2026"
+    }
+   ]
+  },
+  {
+   "narration": "For the year starting April twenty twenty-seven, only about a quarter of Ryanair's fuel is locked in, at around ninety-five dollars a barrel. Ryanair estimates that at today's prices, its fuel bill that year will be about two billion euros higher. Two billion euros spread over the two hundred and twenty million passengers it hopes to fly is roughly nine euros each. Ryanair has already warned that short-haul fares in Europe will have to rise. So the cheap seat is about to get less cheap. Which raises the real question: can this model last?",
+   "visuals": [
+    "jet fuel truck airplane",
+    "airplane wing window",
+    "airport departures board"
+   ],
+   "images": [
+    "commons:Ryanair aircraft Dublin Airport"
+   ],
+   "callouts": [
+    {
+     "at": "only about a quarter",
+     "text": "25% at ~$95",
+     "label": "next year's fuel locked in"
+    },
+    {
+     "at": "about two billion euros",
+     "text": "+€2 billion",
+     "label": "estimated extra fuel bill"
+    },
+    {
+     "at": "roughly nine euros each.",
+     "text": "~€9",
+     "label": "per passenger, on 220 million"
+    }
+   ]
+  },
+  {
+   "chapter": "Can it last?",
+   "narration": "The extras that make Ryanair profitable are exactly what regulators keep going after. In November twenty twenty-four, Spain's consumer ministry upheld a fine of one hundred and eight million euros against Ryanair for charging for larger cabin bags, seat selection and printing boarding passes. Ryanair says its bag policy is legal and is appealing. Then, in December twenty twenty-five, Italy's competition authority fined it about two hundred and fifty-six million euros for blocking bookings made through online travel agencies. Ryanair calls that fine baseless too.",
+   "visuals": [
+    "courthouse columns exterior",
+    "judge gavel courtroom",
+    "suitcase airport luggage"
+   ],
+   "images": [
+    "commons:Ryanair check-in Spain airport"
+   ],
+   "callouts": [
+    {
+     "at": "one hundred and eight million",
+     "text": "€108 million",
+     "label": "Spain fine, Nov 2024"
+    },
+    {
+     "at": "two hundred and fifty-six million",
+     "text": "€256 million",
+     "label": "Italy fine, Dec 2025"
+    }
+   ]
+  },
+  {
+   "narration": "Why would Ryanair fight so hard over travel agents? Because a passenger who books through a website somewhere else is a passenger Ryanair can't easily sell a bag, a seat or a car to. The extras only work if you're on Ryanair's own app. And the profits swing hard with fares. In the year to March twenty twenty-five, fares fell seven percent and profit was one point six one billion. The next year fares rose ten percent and profit jumped forty percent. A few euros on a fifty-euro ticket changes everything.",
+   "visuals": [
+    "smartphone booking app",
+    "laptop typing hands",
+    "airplane cabin passengers"
+   ],
+   "images": [
+    "commons:Ryanair cabin interior"
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Ryanair profit after tax",
+    "subtitle": "Before exceptional items, years to March. Profit +40%",
+    "labels": [
+     "2025 (fares –7%)",
+     "2026 (fares +10%)"
+    ],
+    "values": [
+     1.61,
+     2.26
+    ],
+    "prefix": "€",
+    "suffix": " billion",
+    "decimals": 2,
+    "highlight": "2026 (fares +10%)",
+    "source": "Ryanair FY26 results"
+   }
+  },
+  {
+   "chapter": "The bigger machine",
+   "narration": "Still, the plan is to get bigger. Ryanair has ordered up to three hundred Boeing seven thirty-seven MAX ten jets, due between twenty twenty-seven and twenty thirty-four, with twenty percent more seats and twenty percent less fuel burn than older models. The target is more than three hundred million passengers a year by twenty thirty-four. More seats per flight means a lower cost for every passenger, which means fares can stay low, which fills the planes, which sells more extras. Same machine, just bigger.",
+   "visuals": [
+    "airplane factory assembly",
+    "airplane takeoff runway",
+    "airplane parked airport"
+   ],
+   "images": [
+    "commons:Boeing 737 MAX 10",
+    "commons:Ryanair Boeing 737 MAX 8-200"
+   ],
+   "callouts": [
+    {
+     "at": "up to three hundred",
+     "text": "up to 300",
+     "label": "737 MAX 10s, due 2027–2034"
+    },
+    {
+     "at": "twenty percent more seats",
+     "text": "+20% seats, –20% fuel",
+     "label": "MAX 10 vs older 737s"
+    },
+    {
+     "at": "three hundred million passengers",
+     "text": "300 million+",
+     "label": "passenger target, FY2034"
+    }
+   ]
+  },
+  {
+   "narration": "So what does that mean for you? It means a Ryanair ticket is a deal only if you fly the way Ryanair hopes you won't. Pack into the free forty by thirty by twenty bag, skip the seat selection, print nothing, buy nothing on board, and you really are flying for less than it costs to carry you. Ryanair's own advice for the summer was simple: book early. The cheapest seat on the plane belongs to the passenger who says no to everything else.",
+   "visuals": [
+    "backpack under seat",
+    "airplane window seat",
+    "airport terminal walking"
+   ],
+   "images": [
+    "commons:Ryanair boarding stairs"
+   ],
+   "callouts": [
+    {
+     "at": "forty by thirty by twenty",
+     "text": "40 × 30 × 20 cm",
+     "label": "the free bag"
+    }
+   ]
+  },
+  {
+   "narration": "So here's my question for you. What's the most you've ever paid in extras on a cheap flight, and was it more than the ticket? Tell me in the comments, along with the company you want opened up next. Next time, we're looking at a company everybody thinks of as a movie studio, that makes far more money from something else entirely. See you there.",
+   "visuals": [
+    "airplane window clouds",
+    "airplane landing runway",
+    "airport terminal walking"
+   ],
+   "images": [
+    "commons:Ryanair aircraft Dublin Airport"
+   ]
+  }
+ ],
+ "fallback_images": [
+  "commons:Ryanair Boeing 737-800",
+  "commons:Ryanair Boeing 737 MAX 8-200",
+  "commons:Ryanair aircraft Dublin Airport",
+  "commons:Ryanair cabin interior",
+  "commons:Ryanair boarding stairs",
+  "commons:London Stansted Airport",
+  "commons:Ryanair check-in",
+  "commons:Ryanair headquarters Swords",
+  "commons:Boeing 737 MAX 10",
+  "commons:Ryanair aircraft refuelling"
+ ],
+ "sources": [
+  "Ryanair Holdings plc, FY26 Results (18 May 2026), incl. income statement, fleet note and outlook (investor.ryanair.com)",
+  "Ryanair, 'Ryanair 2025-26 PAT rises 40% to €2.26bn (pre-except.); traffic grows 4% to 208m despite Boeing delays' (18 May 2026)",
+  "Ryanair, 'Ryanair H1 PAT falls 15% to €2.15bn as unhedged oil doubles; traffic grows 6% at lower fares' (2 Nov 2026)",
+  "Travel Extra, 'Ryanair full year results shows average fare €50 & ancillary revenue €24 per passenger' (18 May 2026)",
+  "Ryanair Help Centre, 'Ryanair's Bag Policy'",
+  "Irish Examiner, 'Ryanair increases free carry-on bag size by 33% across all European airports' (4 Sep 2025)",
+  "Irish Times, 'Ryanair fined €108m for applying cabin luggage fees among other practices' (22 Nov 2024)",
+  "Autorità Garante della Concorrenza e del Mercato (AGCM), press release A568 (23 Dec 2025)"
+ ],
+ "shorts": [
+  {
+   "title": "Your Ryanair fare doesn't cover your flight",
+   "headline": "The ticket loses money",
+   "narration": "Your Ryanair ticket doesn't pay for your flight. Last year, the average fare was about fifty-one euros. But flying each passenger cost Ryanair about sixty-three. So on the ticket alone, it loses money on you. The difference comes from what you buy after you book. Bags, seats, priority boarding, insurance, the coffee on board. On average, every passenger spent twenty-four euros on extras. Fifty-one plus twenty-four is about seventy-five euros, against a cost of sixty-three. The fare gets you on the plane. The extras pay for the flight.",
+   "visuals": [
+    "airplane cabin passengers",
+    "airport gate boarding",
+    "suitcase airport luggage"
+   ],
+   "images": [
+    "commons:Ryanair Boeing 737-800",
+    "commons:Ryanair cabin interior"
+   ],
+   "callouts": [
+    {
+     "at": "about fifty-one euros.",
+     "text": "€51",
+     "label": "average fare"
+    },
+    {
+     "at": "cost Ryanair about sixty-three.",
+     "text": "€63",
+     "label": "cost per passenger"
+    },
+    {
+     "at": "spent twenty-four euros",
+     "text": "€24",
+     "label": "extras per passenger"
+    }
+   ]
+  },
+  {
+   "title": "Without the extras, Ryanair's record year is a loss",
+   "headline": "No extras, no profit",
+   "narration": "Ryanair just had a record year, and almost none of it came from tickets. Before a one-off legal charge, it made an operating profit of about two point four six billion euros. Now look at the extras. Bags, seats, priority boarding, car hire. Those brought in four point nine nine billion euros. Take the extras away and keep everything else the same, and this record-breaking airline makes an operating loss of about two and a half billion euros. That's why the free bag is so small. The airline isn't really selling seats. It's selling everything around them.",
+   "visuals": [
+    "airplane takeoff runway",
+    "airplane overhead locker",
+    "airport departures board"
+   ],
+   "images": [
+    "commons:Ryanair Boeing 737 MAX 8-200",
+    "commons:Ryanair aircraft Dublin Airport"
+   ],
+   "callouts": [
+    {
+     "at": "two point four six billion",
+     "text": "€2.46 billion",
+     "label": "operating profit"
+    },
+    {
+     "at": "four point nine nine",
+     "text": "€4.99 billion",
+     "label": "revenue from extras"
+    },
+    {
+     "at": "two and a half billion",
+     "text": "–€2.5 billion",
+     "label": "result without extras"
+    }
+   ]
+  },
+  {
+   "title": "The metal cage that makes Ryanair its money",
+   "headline": "The most important thing at the gate",
+   "narration": "The most important thing Ryanair owns might be this metal cage at the gate. Every fare includes one free bag, forty by thirty by twenty centimetres, small enough to fit under the seat. Anything bigger, like a ten kilo wheelie bag, needs a paid add-on. And it adds up. Ryanair carried two hundred and eight million passengers last year, and they spent four point nine nine billion euros on extras. Spain fined Ryanair one hundred and eight million euros over its bag and seat fees. Ryanair is appealing. Because that cage is the business.",
+   "visuals": [
+    "suitcase airport luggage",
+    "backpack under seat",
+    "airport gate boarding"
+   ],
+   "images": [
+    "commons:Ryanair bag sizer",
+    "commons:Ryanair boarding stairs"
+   ],
+   "callouts": [
+    {
+     "at": "forty by thirty by twenty",
+     "text": "40 × 30 × 20 cm",
+     "label": "the free bag"
+    },
+    {
+     "at": "two hundred and eight million",
+     "text": "208 million",
+     "label": "passengers last year"
+    },
+    {
+     "at": "one hundred and eight million",
+     "text": "€108 million",
+     "label": "Spain fine, 2024"
+    }
+   ]
+  }
+ ]
+}
