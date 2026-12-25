@@ -1,5 +1,5 @@
 # Growth scoreboard (auto-generated)
-Taken: 2026-12-25T10:25 UTC
+Taken: 2026-12-25T13:52 UTC
 
 **Subscribers:** 1  |  **Total views:** 1582  |  **Videos:** 8
 
@@ -12,7 +12,7 @@ Taken: 2026-12-25T10:25 UTC
 ## Shorts
 | Title | Views/day | Views | Watch min | Avg view % | Subs + | Subs/1k |
 |---|---|---|---|---|---|---|
-| Why Costco's $1.50 hot dog never gets more expensive #Shorts | 44.7 | 1289 | 129 | 52.52 | 0 | 0.0 |
+| Why Costco's $1.50 hot dog never gets more expensive #Shorts | 44.5 | 1289 | 129 | 52.52 | 0 | 0.0 |
 | Costco barely profits from the stuff it sells #Shorts | 3.8 | 113 | 27 | 70.56 | 0 | 0.0 |
 | 84 million people pay Costco before buying anything #Shorts | 2.4 | 66 | 12 | 68.96 | 0 | 0.0 |
 | Those 'sponsored' results earn Amazon $68 billion #Shorts | 1.9 | 43 | 1 | 14.859999999999998 | 0 | 0.0 |
