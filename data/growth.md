@@ -1,5 +1,5 @@
 # Growth scoreboard (auto-generated)
-Taken: 2026-12-27T13:23 UTC
+Taken: 2026-12-28T16:44 UTC
 
 **Subscribers:** 1  |  **Total views:** 1582  |  **Videos:** 8
 
@@ -12,10 +12,10 @@ Taken: 2026-12-27T13:23 UTC
 ## Shorts
 | Title | Views/day | Views | Watch min | Avg view % | Subs + | Subs/1k |
 |---|---|---|---|---|---|---|
-| Why Costco's $1.50 hot dog never gets more expensive #Shorts | 41.7 | 1289 | 129 | 52.52 | 0 | 0.0 |
-| Costco barely profits from the stuff it sells #Shorts | 3.5 | 113 | 27 | 70.56 | 0 | 0.0 |
-| 84 million people pay Costco before buying anything #Shorts | 2.2 | 66 | 12 | 68.96 | 0 | 0.0 |
-| Those 'sponsored' results earn Amazon $68 billion #Shorts | 1.7 | 43 | 1 | 14.859999999999998 | 0 | 0.0 |
+| Why Costco's $1.50 hot dog never gets more expensive #Shorts | 40.2 | 1289 | 129 | 52.52 | 0 | 0.0 |
+| Costco barely profits from the stuff it sells #Shorts | 3.4 | 113 | 27 | 70.56 | 0 | 0.0 |
+| 84 million people pay Costco before buying anything #Shorts | 2.1 | 66 | 12 | 68.96 | 0 | 0.0 |
+| Those 'sponsored' results earn Amazon $68 billion #Shorts | 1.6 | 43 | 1 | 14.859999999999998 | 0 | 0.0 |
 | Amazon's real profit doesn't come from the store #Shorts | 0.7 | 19 | 0 | 15.45 | 0 | 0.0 |
 | Amazon makes $172 billion from other people's products #Shor | 0.6 | 14 | 0 | 12.02 | 0 | 0.0 |
 
